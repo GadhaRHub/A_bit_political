@@ -13,11 +13,16 @@
 
     <header>
       <h1>How Parliament works</h1>
-      <p class="subtitle">A short card game about India's parliamentary system. Five chapters, a few minutes each.</p>
+      <p class="subtitle">A short card game about India's parliamentary system. Five chapters, a few minutes each, then a final test. Plus a special chapter on delimitation.</p>
     </header>
 
-    <section id="home"></section>
-    <section id="deck" hidden></section>
+    <div class="learn-layout">
+      <div class="learn-main">
+        <section id="home"></section>
+        <section id="deck" hidden></section>
+      </div>
+      <aside id="revision" class="revision" aria-label="Revision cards"></aside>
+    </div>
 
     <footer>
       Facts checked against Wikipedia. Each chapter lists its sources at the end.
@@ -27,6 +32,7 @@
 
   <script src="nav.js"></script>
   <script src="data/learn.js"></script>
+  <script src="data/delimitation.js"></script>
   <script src="learn.js"></script>
 </body>
 </html>
