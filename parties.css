@@ -49,3 +49,8 @@
 .rs-note { font-size: 14px; }
 .pchart .halo { paint-order: stroke; stroke: var(--surface-1); stroke-width: 3px; }
 .lg-line.thin { border-top-width: 1px; border-color: var(--text-secondary); }
+.rs-board circle.faded { opacity: 0.14; }
+.legend-wrap li.dim { opacity: 0.45; }
+.rs-sub { font-size: 15px; margin: 22px 0 4px; }
+.estimate { font-size: 13px; color: var(--text-secondary); border-left: 3px solid var(--axis); padding: 6px 10px; margin: 0 0 12px; background: var(--hover); border-radius: 0 6px 6px 0; }
+.swatch.ring { background: none !important; border: 1.5px dashed var(--axis); box-sizing: border-box; }

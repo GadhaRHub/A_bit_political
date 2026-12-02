@@ -8,6 +8,7 @@
   const NDA = window.NDA_LS;
   const INC = new Set(window.INC_NAMES);
   const RS = window.RAJYA_SABHA_NOW;
+  const RSH = (window.RS_HISTORY || []).filter((x) => x.date.endsWith("-08-01"));  // one snapshot a year
   const SVG = "http://www.w3.org/2000/svg";
   const YEARS = Object.keys(LS).map(Number).sort((a, b) => a - b);
   const LABEL = { 1951: "1951–52" };
@@ -47,15 +48,27 @@
   }
 
   // ---------- All parties: stacked columns ----------
-  function stacked(host) {
-    host.innerHTML = `<ul class="legend legend-wrap">${CATS.map((c) => `<li><span class="swatch sq" style="background:${c.color}"></span>${c.label}</li>`).join("")}${PAGE === "seats" ? '<li><span class="lg-line dash thin"></span>272: majority of 543</li>' : ""}</ul>
+  // Data sources for the stacked chart: Lok Sabha elections, or yearly Rajya Sabha snapshots.
+  const LS_SRC = {
+    keys: YEARS, parties: (k) => LS[k].parties, label: yl, tick: (k, i, w) => (w < 700 ? "'" + String(k).slice(2) : yl(k)),
+    every: (w) => (w < 560 ? 3 : 1), title: (k) => `${yl(k)} · ${PAGE === "seats" ? `${LS[k].seats} seats filled` : "vote share"}`,
+    yMax: PAGE === "seats" ? 550 : 100, step: PAGE === "seats" ? 100 : 20, majority: PAGE === "seats" ? 272 : null,
+  };
+  const RS_SRC = {
+    keys: RSH.map((x, i) => i), parties: (k) => Object.entries(RSH[k].parties).map(([party, seats]) => ({ party, seats })),
+    label: (k) => RSH[k].date.slice(0, 4), tick: (k) => RSH[k].date.slice(0, 4), every: (w) => (w < 560 ? 20 : 10),
+    title: (k) => `1 August ${RSH[k].date.slice(0, 4)} · about ${RSH[k].total} members`, yMax: 260, step: 50, majority: null,
+  };
+
+  function stacked(host, src = LS_SRC) {
+    host.innerHTML = `<ul class="legend legend-wrap">${CATS.map((c) => `<li><span class="swatch sq" style="background:${c.color}"></span>${c.label}</li>`).join("")}${src.majority ? '<li><span class="lg-line dash thin"></span>272: majority of 543</li>' : ""}</ul>
       <div class="pchart"></div><div class="tooltip ptip" hidden></div>`;
     const box = host.querySelector(".pchart"), tip = host.querySelector(".ptip"), card = host.closest(".card");
     const width = Math.max(box.clientWidth, 340), height = width < 560 ? 320 : 400;
     const m = { top: 14, right: 8, bottom: 34, left: 40 };
     const iw = width - m.left - m.right, ih = height - m.top - m.bottom;
-    const yMax = PAGE === "seats" ? 550 : 100, step = PAGE === "seats" ? 100 : 20;
-    const band = iw / YEARS.length, bw = Math.min(30, band * 0.7);
+    const yMax = src.yMax, step = src.step;
+    const band = iw / src.keys.length, bw = Math.min(30, band * 0.7);
     const y = (v) => m.top + ih - (v / yMax) * ih;
     const svg = el("svg", { viewBox: `0 0 ${width} ${height}`, role: "img",
       "aria-label": `Stacked columns of ${PAGE === "seats" ? "Lok Sabha seats" : "vote share"} by party, 1951 to 2024` }, box);
@@ -63,13 +76,13 @@
       el("line", { class: v ? "gridline" : "baseline", x1: m.left, x2: width - m.right, y1: y(v), y2: y(v) }, svg);
       el("text", { x: m.left - 6, y: y(v) + 4, "text-anchor": "end" }, svg, PAGE === "seats" ? v : v + "%");
     }
-    YEARS.forEach((yr, i) => {
-      const d = LS[yr];
+    src.keys.forEach((yr, i) => {
+      const d = { parties: src.parties(yr) };
       const cx = m.left + band * (i + 0.5);
       const sums = CATS.map((c) => d.parties.filter((p) => catOf(p) === c).reduce((a, p) => a + val(p), 0));
       let acc = 0;
       const g = el("g", { class: "pcol", tabindex: 0, role: "img",
-        "aria-label": `${yl(yr)}: ${CATS.map((c, k) => `${c.label} ${fmt(sums[k])}`).join(", ")}` }, svg);
+        "aria-label": `${src.label(yr)}: ${CATS.map((c, k) => `${c.label} ${fmt(sums[k])}`).join(", ")}` }, svg);
       sums.forEach((v, k) => {
         if (v <= 0) return;
         const y0 = y(acc), y1 = y(acc + v);
@@ -77,8 +90,8 @@
         acc += v;
       });
       el("rect", { class: "phit", x: cx - band / 2, y: m.top, width: band, height: ih }, g);
-      if (i % (width < 560 ? 3 : 1) === 0 || i === YEARS.length - 1) {
-        el("text", { x: cx, y: height - 14, "text-anchor": "middle", class: width < 700 ? "small-tick" : "" }, svg, width < 700 ? "'" + String(yr).slice(2) : yl(yr));
+      if (i % src.every(width) === 0 || (src === LS_SRC && i === src.keys.length - 1)) {
+        el("text", { x: cx, y: height - 14, "text-anchor": "middle", class: width < 700 ? "small-tick" : "" }, svg, src.tick(yr, i, width));
       }
       const show = (ev) => {
         const top = d.parties.filter((p) => val(p) > 0 && !p.small).slice().sort((a, b) => val(b) - val(a));
@@ -87,7 +100,7 @@
           return `<div class="tt-row"><span class="swatch sq" style="background:${c.color}"></span>${esc(p.party)}<b>${fmt(val(p))}</b></div>`;
         }).join("");
         const more = top.length > 10 ? `<div class="tt-sub">+ ${top.length - 10} more ${PAGE === "seats" ? "with seats" : "parties"}</div>` : "";
-        tip.innerHTML = `<div class="tt-title">${yl(yr)} · ${PAGE === "seats" ? `${d.seats} seats filled` : "vote share"}</div>${rows}${more}`;
+        tip.innerHTML = `<div class="tt-title">${src.title(yr)}</div>${rows}${more}`;
         const r = (ev.currentTarget || g).getBoundingClientRect();
         placeTip(tip, card, r.left + r.width / 2, r.top + r.height / 3);
         g.classList.add("on");
@@ -98,17 +111,24 @@
       g.addEventListener("mouseleave", () => { tip.hidden = true; g.classList.remove("on"); });
       g.addEventListener("blur", () => { tip.hidden = true; g.classList.remove("on"); });
     });
-    if (PAGE === "seats") {
-      el("line", { class: "majority-line", x1: m.left, x2: width - m.right, y1: y(272), y2: y(272) }, svg);
+    if (src.majority) {
+      el("line", { class: "majority-line", x1: m.left, x2: width - m.right, y1: y(src.majority), y2: y(src.majority) }, svg);
     }
     // table
     const t = host.closest(".view").querySelector(".ptable");
     if (t) t.innerHTML = `<table><thead><tr><th>Election</th>${CATS.map((c) => `<th>${c.label}</th>`).join("")}</tr></thead><tbody>${
-      YEARS.map((yr) => `<tr><td>${yl(yr)}</td>${CATS.map((c) => `<td>${fmt(LS[yr].parties.filter((p) => catOf(p) === c).reduce((a, p) => a + val(p), 0))}</td>`).join("")}</tr>`).join("")
+      src.keys.map((yr) => `<tr><td>${src.label(yr)}</td>${CATS.map((c) => `<td>${fmt(src.parties(yr).filter((p) => catOf(p) === c).reduce((a, p) => a + val(p), 0))}</td>`).join("")}</tr>`).join("")
     }</tbody></table>`;
   }
 
   // ---------- Line chart (NDA & BJP, INC) ----------
+  function rsSeries(test) {
+    return RSH.map((x) => {
+      const hits = Object.entries(x.parties).filter(([n]) => test(n));
+      const v = hits.reduce((a, [, c]) => a + c, 0);
+      return v > 0 ? { year: +x.date.slice(0, 4), value: v } : null;
+    }).filter(Boolean);
+  }
   function series(test) {
     return YEARS.map((yr) => {
       const ps = LS[yr].parties.filter((p) => test(nameOf(p)));
@@ -124,7 +144,7 @@
     const m = { top: 18, right: 16, bottom: 30, left: 40 };
     const iw = width - m.left - m.right, ih = height - m.top - m.bottom;
     const maxV = Math.max(...defs.flatMap((d) => d.points.map((p) => p.value)));
-    const step = PAGE === "seats" ? 50 : 10;
+    const step = PAGE === "seats" ? (maxV <= 25 ? 5 : maxV <= 70 ? 10 : 50) : 10;
     const yMax = Math.ceil((maxV * 1.08) / step) * step;
     const x = (yr) => m.left + ((yr - 1950) / (2026 - 1950)) * iw;
     const y = (v) => m.top + ih - (v / yMax) * ih;
@@ -134,7 +154,7 @@
       el("text", { x: m.left - 6, y: y(v) + 4, "text-anchor": "end" }, svg, PAGE === "seats" ? v : v + "%");
     }
     for (let yr = 1950; yr <= 2020; yr += 10) el("text", { x: x(yr), y: height - 8, "text-anchor": "middle" }, svg, yr);
-    if (PAGE === "seats" && yMax >= 272) {
+    if (PAGE === "seats" && yMax >= 272 && !opts.rs) {
       el("line", { class: "majority-line", x1: m.left, x2: width - m.right, y1: y(272), y2: y(272) }, svg);
       el("text", { class: "majority-label", x: m.left + 4, y: y(272) - 5 }, svg, "272: majority of 543");
     }
@@ -143,14 +163,14 @@
       // break the line where years are missing from the series
       let path = "", prev = null;
       for (const p of d.points) {
-        const gap = prev && YEARS.indexOf(p.year) !== YEARS.indexOf(prev.year) + 1;
+        const gap = prev && (opts.rs ? p.year - prev.year > 1 : YEARS.indexOf(p.year) !== YEARS.indexOf(prev.year) + 1);
         path += `${!prev || gap ? "M" : "L"}${x(p.year)},${y(p.value)}`;
         prev = p;
       }
       el("path", { class: "series-line", d: path, stroke: d.color, "stroke-dasharray": d.dash ? "6 4" : "none" }, svg);
-      for (const p of d.points) el("circle", { class: "marker", cx: x(p.year), cy: y(p.value), r: 4.5, fill: d.color }, svg);
+      if (!opts.rs) for (const p of d.points) el("circle", { class: "marker", cx: x(p.year), cy: y(p.value), r: 4.5, fill: d.color }, svg);
       const last = d.points[d.points.length - 1];
-      if (d.endLabel !== false) el("text", { class: "label", x: x(last.year) - 6, y: y(last.value) - 10, "text-anchor": "end" }, svg, `${d.short} ${fmt(last.value)}`);
+      if (d.endLabel !== false && !opts.rs) el("text", { class: "label", x: x(last.year) - 6, y: y(last.value) - 10, "text-anchor": "end" }, svg, `${d.short} ${fmt(last.value)}`);
     }
     const allYears = [...new Set(defs.flatMap((d) => d.points.map((p) => p.year)))].sort((a, b) => a - b);
     svg.addEventListener("pointermove", (ev) => {
@@ -162,7 +182,7 @@
         const p = d.points.find((q) => q.year === yr);
         return `<div class="tt-row"><span class="lg-line ${d.dash ? "dash" : ""}" style="border-color:${d.color}"></span>${d.short}${p && p.name && d.showName ? ` <span class="tt-note">(${esc(p.name)})</span>` : ""}<b>${p ? fmt(p.value) : "—"}</b></div>`;
       }).join("");
-      tip.innerHTML = `<div class="tt-title">${yl(yr)} general election</div>${rows}`;
+      tip.innerHTML = `<div class="tt-title">${opts.rs ? `1 August ${yr}` : `${yl(yr)} general election`}</div>${rows}`;
       placeTip(tip, card, r.left + (x(yr) / width) * r.width, ev.clientY);
     });
     svg.addEventListener("pointerleave", () => { tip.hidden = true; cross.setAttribute("visibility", "hidden"); });
@@ -200,7 +220,7 @@
   ];
   const rsCat = (n, g) => RS_CATS.find((c) => c.test(n, g));
 
-  function hemicycle(counts, colors, n, W, H) {
+  function hemicycle(counts, colors, n, W, H, faded) {
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, class: "rs-board", role: "img" });
     const rows = 8, R = Math.min(W / 2, H) - 16, r0 = R * 0.4;
     const radii = Array.from({ length: rows }, (_, i) => r0 + ((R - r0) * i) / (rows - 1));
@@ -213,25 +233,49 @@
     seats.sort((p, q) => q.a - p.a);
     const dot = ((R - r0) / (rows - 1)) * 0.42;
     let k = 0;
-    counts.forEach((c, i) => { for (let j = 0; j < c && k < seats.length; j++, k++) el("circle", { cx: seats[k].x.toFixed(1), cy: seats[k].y.toFixed(1), r: dot.toFixed(2), fill: colors[i] }, svg); });
+    const ring = (x, y) => el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (dot - 1).toFixed(2), fill: "none", stroke: "var(--axis)", "stroke-width": 1.5, "stroke-dasharray": "2 2", class: faded ? "faded" : "" }, svg);
+    counts.forEach((c, i) => { for (let j = 0; j < c && k < seats.length; j++, k++) el("circle", { cx: seats[k].x.toFixed(1), cy: seats[k].y.toFixed(1), r: dot.toFixed(2), fill: colors[i], class: faded && faded[i] ? "faded" : "" }, svg); });
+    for (; k < seats.length; k++) ring(seats[k].x, seats[k].y);  // seats the source doesn't account for
     return svg;
   }
 
-  function rsAll(host) {
+  // Today's Rajya Sabha as a half-circle. `highlight` lists RS_CATS labels to show at full strength (others fade).
+  function rsBoard(host, highlight) {
     const flat = RS.groups.flatMap((g) => g.parties.map(([n, s]) => ({ n, s, g: g.name })));
     const counts = RS_CATS.map((c) => flat.filter((p) => rsCat(p.n, p.g) === c).reduce((a, p) => a + p.s, 0));
-    host.innerHTML = `<ul class="legend legend-wrap">${RS_CATS.map((c, i) => `<li><span class="swatch" style="background:${c.color}"></span>${c.label} <b>${counts[i]}</b></li>`).join("")}</ul>`;
+    const faded = highlight ? RS_CATS.map((c) => !highlight.includes(c.label)) : null;
+    const unlisted = RS.total - counts.reduce((a, b) => a + b, 0);
+    const legend = RS_CATS.map((c, i) => `<li class="${faded && faded[i] ? "dim" : ""}"><span class="swatch" style="background:${c.color}"></span>${c.label} <b>${counts[i]}</b></li>`).join("")
+      + (unlisted > 0 ? `<li class="${highlight ? "dim" : ""}"><span class="swatch ring"></span>Not listed in source <b>${unlisted}</b></li>` : "");
+    host.insertAdjacentHTML("beforeend", `<h3 class="rs-sub">Today (${RS.asOf})</h3><ul class="legend legend-wrap">${legend}</ul>`);
     const wrap = document.createElement("div");
     wrap.className = "rs-wrap";
-    wrap.appendChild(hemicycle(counts, RS_CATS.map((c) => c.color), RS.total, 620, 320));
+    wrap.appendChild(hemicycle(counts, RS_CATS.map((c) => c.color), RS.total, 620, 320, faded));
     wrap.insertAdjacentHTML("beforeend", `<div class="rs-centre"><b>${RS.total}</b><span>seats · majority ${RS.majority}</span></div>`);
     host.appendChild(wrap);
+  }
+
+  const ESTIMATE = `<p class="estimate">Rajya Sabha history is <b>reconstructed</b> from Wikipedia's member lists for each state, one snapshot a year (1 August). It is an estimate: lists are incomplete in places, so yearly totals can be a few seats off. Today's half-circle uses the official party position.</p>`;
+
+  function rsAll(host) {
+    host.innerHTML = ESTIMATE + `<div class="rs-hist"></div>`;
+    stacked(host.querySelector(".rs-hist"), RS_SRC);
+    rsBoard(host);
     host.insertAdjacentHTML("beforeend", `<div class="rs-groups">${RS.groups.map((g) => {
       const tot = g.parties.reduce((a, [, s]) => a + s, 0);
       return `<div class="rs-group"><h3>${g.label} <span>${tot}</span></h3><ul>${g.parties.map(([n, s]) =>
         `<li><span class="swatch" style="background:${rsCat(n, g.name).color}"></span><span>${esc(n)}</span><b>${s}</b></li>`).join("")}</ul></div>`;
     }).join("")}</div>`);
   }
+
+  function rsParty(host, defs, highlight, tiles, note) {
+    host.innerHTML = ESTIMATE + `<div class="rs-hist"></div>`;
+    lines(host.querySelector(".rs-hist"), defs, { rs: true, aria: "Rajya Sabha members over time (estimate)" });
+    rsBoard(host, highlight);
+    host.insertAdjacentHTML("beforeend", `<div class="rs-tiles">${tiles.map((t) => `<div class="rs-tile"><span class="swatch" style="background:${t.color}"></span><b>${t.value}</b><span>${t.label}</span></div>`).join("")}</div>
+      <p class="muted rs-note">${note}</p>`);
+  }
+
   function rsTiles(host, items, note) {
     host.innerHTML = `<div class="rs-tiles">${items.map((t) => `<div class="rs-tile"><span class="swatch" style="background:${t.color}"></span><b>${t.value}</b><span>${t.label}</span></div>`).join("")}</div>
       <p class="muted rs-note">${note}</p>`;
@@ -243,18 +287,25 @@
   const RENDER = {
     "ls-all": (h) => stacked(h), "ls-nda": ndaView, "ls-inc": incView,
     "rs-all": rsAll,
-    "rs-left": (h) => rsTiles(h, [
-      { value: rsSeats("Communist Party of India (Marxist)"), label: "CPI(M) members", color: "var(--series-cpim)" },
-      { value: rsSeats("Communist Party of India"), label: "CPI members", color: "var(--series-cpi)" },
-      { value: `${rsSeats("Communist Party of India (Marxist)") + rsSeats("Communist Party of India")} / ${RS.total}`, label: "together, of the whole house", color: "var(--border)" },
+    "rs-left": (h) => rsParty(h, [
+      { label: "CPI(M)", short: "CPI(M)", color: "var(--series-cpim)", points: rsSeries((n) => n === "Communist Party of India (Marxist)") },
+      { label: "CPI", short: "CPI", color: "var(--series-cpi)", points: rsSeries((n) => n === "Communist Party of India") },
+    ], ["CPI(M)", "CPI"], [
+      { value: rsSeats("Communist Party of India (Marxist)"), label: "CPI(M) members today", color: "var(--series-cpim)" },
+      { value: rsSeats("Communist Party of India"), label: "CPI members today", color: "var(--series-cpi)" },
     ], "Both sit with the opposition INDIA bloc."),
-    "rs-nda": (h) => rsTiles(h, [
-      { value: rsSeats("Bharatiya Janata Party"), label: "BJP members", color: "var(--series-bjp)" },
+    "rs-nda": (h) => rsParty(h, [
+      { label: "BJP (from 1980)", short: "BJP", color: "var(--series-bjp)", points: rsSeries((n) => n === "Bharatiya Janata Party") },
+      { label: "Bharatiya Jana Sangh (BJP's predecessor)", short: "Jana Sangh", color: "var(--series-ind)", points: rsSeries((n) => n === "Bharatiya Jana Sangh") },
+    ], ["BJP", "Other NDA (incl. nominated)"], [
+      { value: rsSeats("Bharatiya Janata Party"), label: "BJP members today", color: "var(--series-bjp)" },
       { value: rsGroup("NDA"), label: `NDA in total (including ${rsSeats("Nominated")} nominated and ${RS.groups[0].parties.find(([n]) => n === "Independents")[1]} independents)`, color: "color-mix(in srgb, var(--series-bjp) 45%, var(--surface-1))" },
       { value: RS.majority, label: "needed for a majority", color: "var(--border)" },
-    ], `With ${rsGroup("NDA")} of ${RS.total}, the NDA has a majority in the Rajya Sabha.`),
-    "rs-inc": (h) => rsTiles(h, [
-      { value: rsSeats("Indian National Congress"), label: "INC members", color: "var(--series-inc)" },
+    ], `With ${rsGroup("NDA")} of ${RS.total}, the NDA has a majority in the Rajya Sabha. The history line shows the BJP alone: alliance membership over time isn't in the member lists.`),
+    "rs-inc": (h) => rsParty(h, [
+      { label: "INC", short: "INC", color: "var(--series-inc)", points: rsSeries((n) => n === "Indian National Congress") },
+    ], ["INC", "Other INDIA"], [
+      { value: rsSeats("Indian National Congress"), label: "INC members today", color: "var(--series-inc)" },
       { value: rsGroup("INDIA"), label: "INDIA bloc in total", color: "color-mix(in srgb, var(--series-inc) 45%, var(--surface-1))" },
       { value: RS.majority, label: "needed for a majority", color: "var(--border)" },
     ], "The INC is the largest opposition party; its leader is the Leader of the Opposition in the Rajya Sabha."),
