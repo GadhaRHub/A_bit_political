@@ -4,6 +4,15 @@
   const DATA = window.LOK_SABHA;
   const DETAILS = window.ELECTION_DETAILS || {};
   const MPS = window.LOK_SABHA_MPS || {};
+  // The chart plots seats won or vote share, set by <div id="chart" data-metric="...">.
+  const METRICS = {
+    seats: { val: (r) => r.won, fmt: (v) => `${v} seats`, tick: (v) => v, step: 10, peakLabel: (v) => v,
+      aria: "Line chart of Lok Sabha seats won by CPI and CPI(M) from 1951 to 2024" },
+    votes: { val: (r) => r.voteShare, fmt: (v) => `${v.toFixed(2)}%`, tick: (v) => v + "%", step: 2, peakLabel: (v) => v.toFixed(2) + "%",
+      aria: "Line chart of national vote share of CPI and CPI(M) from 1951 to 2024" },
+  };
+  const METRIC = METRICS[document.getElementById("chart").dataset.metric || "seats"];
+  const val = METRIC.val;
   const SERIES = [
     { key: "CPI", name: "Communist Party of India", color: "var(--series-cpi)" },
     { key: "CPI(M)", name: "Communist Party of India (Marxist)", color: "var(--series-cpim)" },
@@ -47,20 +56,21 @@
     const innerH = height - m.top - m.bottom;
 
     const x0 = 1950, x1 = 2026;
-    const maxSeats = Math.max(...SERIES.flatMap((s) => DATA[s.key].map((r) => r.won)));
-    const yMax = Math.ceil(maxSeats / 10) * 10;
+    const maxVal = Math.max(...SERIES.flatMap((s) => DATA[s.key].map(val)));
+    // Leave ~10% headroom so the peak labels clear the annotation at the top.
+    const yMax = Math.ceil((maxVal * 1.1) / METRIC.step) * METRIC.step;
     const x = (yr) => m.left + ((yr - x0) / (x1 - x0)) * innerW;
     const y = (v) => m.top + innerH - (v / yMax) * innerH;
     scale = { x, y, m, innerW, innerH, width, height };
 
     const svg = el("svg", { viewBox: `0 0 ${width} ${height}`, role: "img",
-      "aria-label": "Line chart of Lok Sabha seats won by CPI and CPI(M) from 1951 to 2024" }, chartEl);
+      "aria-label": METRIC.aria }, chartEl);
 
     // Grid + y axis
-    for (let v = 0; v <= yMax; v += 10) {
+    for (let v = 0; v <= yMax; v += METRIC.step) {
       el("line", { class: v === 0 ? "baseline" : "gridline", x1: m.left, x2: width - m.right, y1: y(v), y2: y(v) }, svg);
       const t = el("text", { x: m.left - 8, y: y(v) + 4, "text-anchor": "end" }, svg);
-      t.textContent = v;
+      t.textContent = METRIC.tick(v);
     }
     // X axis ticks: every decade
     for (let yr = 1950; yr <= 2020; yr += 10) {
@@ -79,26 +89,26 @@
 
     // Lines
     for (const s of SERIES) {
-      const d = DATA[s.key].map((r, i) => `${i ? "L" : "M"}${x(r.year)},${y(r.won)}`).join("");
+      const d = DATA[s.key].map((r, i) => `${i ? "L" : "M"}${x(r.year)},${y(val(r))}`).join("");
       el("path", { class: "series-line", d, stroke: s.color }, svg);
     }
 
     // Direct labels above each party's peak
     for (const s of SERIES) {
-      const peak = DATA[s.key].reduce((a, b) => (b.won > a.won ? b : a));
-      const t = el("text", { class: "label", x: x(peak.year), y: y(peak.won) - 14, "text-anchor": "middle" }, svg);
-      t.textContent = `${s.key} · ${peak.won}`;
+      const peak = DATA[s.key].reduce((a, b) => (val(b) > val(a) ? b : a));
+      const t = el("text", { class: "label", x: x(peak.year), y: y(val(peak)) - 14, "text-anchor": "middle" }, svg);
+      t.textContent = `${s.key} · ${METRIC.peakLabel(val(peak))}`;
     }
 
     // Markers (visible dot + larger invisible hit target)
     for (const s of SERIES) {
       for (const r of DATA[s.key]) {
         const g = el("g", { class: "marker-group" }, svg);
-        const cx = x(r.year), cy = y(r.won);
+        const cx = x(r.year), cy = y(val(r));
         el("circle", { class: "marker", cx, cy, r: 5, fill: s.color }, g);
         const hit = el("circle", { class: "hit", cx, cy, r: 12, tabindex: 0, role: "button",
           "aria-haspopup": "menu",
-          "aria-label": `${s.key}, ${r.label}: ${r.won} seats. Open options.` }, g);
+          "aria-label": `${s.key}, ${r.label}: ${METRIC.fmt(val(r))}. Open options.` }, g);
         el("circle", { class: "focus-ring", cx, cy, r: 9 }, g);
         const open = (ev) => { ev.stopPropagation(); openMenu(s, r, g, cx, cy); };
         hit.addEventListener("click", open);
@@ -150,11 +160,11 @@
   function showTooltip(year) {
     const rows = SERIES.map((s) => {
       const r = rowFor(s.key, year);
-      return `<div class="tt-row"><span class="swatch" style="background:${s.color}"></span>${s.key}<b>${r ? r.won + " seats" : "—"}</b></div>`;
+      return `<div class="tt-row"><span class="swatch" style="background:${s.color}"></span>${s.key}<b>${r ? METRIC.fmt(val(r)) : "—"}</b></div>`;
     }).join("");
     tooltip.innerHTML = `<div class="tt-title">${labelFor(year)} general election</div>${rows}`;
     tooltip.hidden = false;
-    const ys = SERIES.map((s) => rowFor(s.key, year)).filter(Boolean).map((r) => r.won);
+    const ys = SERIES.map((s) => rowFor(s.key, year)).filter(Boolean).map(val);
     place(tooltip, scale.x(year), scale.y(Math.max(...ys)));
   }
 
@@ -162,7 +172,7 @@
   function overlapping(series, row, cy) {
     return SERIES.map((s) => {
       const r = rowFor(s.key, row.year);
-      return r && Math.abs(scale.y(r.won) - cy) < 20 ? { series: s, row: r } : null;
+      return r && Math.abs(scale.y(val(r)) - cy) < 20 ? { series: s, row: r } : null;
     }).filter(Boolean);
   }
 
@@ -179,7 +189,7 @@
       const title = document.createElement("div");
       title.className = "menu-title";
       if (current) {
-        title.innerHTML = `<strong>${current.series.key} · ${current.row.label}</strong><span>${current.row.won} seats won of ${current.row.contested} contested</span>`;
+        title.innerHTML = `<strong>${current.series.key} · ${current.row.label}</strong><span>${current.row.won} seats won of ${current.row.contested} contested · ${current.row.voteShare}% of votes</span>`;
       } else {
         title.innerHTML = `<strong>${row.label}</strong><span>These markers overlap. Which party?</span>`;
       }
@@ -189,7 +199,7 @@
           const b = document.createElement("button");
           b.type = "button";
           b.setAttribute("role", "menuitem");
-          b.innerHTML = `<span class="swatch" style="background:${c.series.color}"></span> ${c.series.key} <span class="soon">${c.row.won} seats</span>`;
+          b.innerHTML = `<span class="swatch" style="background:${c.series.color}"></span> ${c.series.key} <span class="soon">${METRIC.fmt(val(c.row))}</span>`;
           b.addEventListener("click", (ev) => { ev.stopPropagation(); current = c; draw(); });
           menu.appendChild(b);
         }

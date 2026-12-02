@@ -1,14 +1,12 @@
 # A bit political
 
-An interactive chart of Lok Sabha seats won by the **CPI** and the **CPI(M)** in every Indian general election from 1951–52 to 2024.
+A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 1951–52 to 2024, plus a card game that explains the parliamentary system. It has five tabs:
 
-- Hover over the chart to compare both parties in a given election.
-- Click any marker to open a menu:
-  - **Election summary**: seats won and contested, votes, vote share, change from the previous election.
-  - **MPs elected**: every MP the party returned, with constituency and state. By-election winners are marked.
-  - **Notable events**: what happened around that election and during the Lok Sabha term that followed, each with a link to its Wikipedia source.
-- Where the two parties' markers overlap (for example 1971, 2019, 2024), the menu first asks which party you mean.
-- "Show data as a table" lists every number on the chart.
+- **Home** (`index.html`): title page.
+- **Seats won** (`seats.html`): interactive line chart of seats per election. Hover to compare; click a marker for an election summary, the MPs elected and notable events. Where the two parties' markers overlap, the menu first asks which party you mean.
+- **Seats by state** (`states.html`): grid of MPs elected per state and election, for CPI, CPI(M) or both. Hover or tap a cell to see the MPs. Built from the MP lists, counting general-election winners only. States keep their names from the time, except that Orissa is shown as Odisha and "Madras"/"Madras State" are merged.
+- **Vote share** (`votes.html`): the same chart for share of the national vote.
+- **How Parliament works** (`learn.html`): the card game, described below.
 
 ## How Parliament works (card game)
 
@@ -32,7 +30,11 @@ https://gadharhub.github.io/A_bit_political/ (GitHub Pages, served from the repo
 
 | File | Purpose |
 |---|---|
-| `index.html`, `style.css`, `app.js` | The page and the SVG chart |
+| `index.html` | Home page |
+| `nav.js` | The shared tab bar: add or rename tabs here |
+| `seats.html`, `votes.html`, `app.js` | The two line charts (one engine; `data-metric` picks seats or vote share) |
+| `states.html`, `states.js`, `states.css` | The seats-by-state grid |
+| `style.css` | Shared styles |
 | `data/lok_sabha.js` | Seats, votes and vote share per election, generated from Wikipedia |
 | `data/mps.js` | MPs per party and Lok Sabha, generated from Wikipedia |
 | `learn.html`, `learn.css`, `learn.js` | The card game page and engine |

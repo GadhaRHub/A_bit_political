@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPI and CPI(M) MPs by state, 1951–2024</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="states.css">
+</head>
+<body>
+  <main class="viz-root">
+    <nav id="tabs"></nav>
+
+    <header>
+      <h1>Where the Left won</h1>
+      <p class="subtitle">Lok Sabha MPs elected by state, for every general election from 1951–52 to 2024</p>
+    </header>
+
+    <section class="card">
+      <div class="card-head">
+        <h2 id="grid-title">MPs elected by state</h2>
+        <div class="segmented" role="group" aria-label="Party">
+          <button type="button" data-party="both" aria-pressed="true">Both</button>
+          <button type="button" data-party="CPI" aria-pressed="false">CPI</button>
+          <button type="button" data-party="CPI(M)" aria-pressed="false">CPI(M)</button>
+        </div>
+      </div>
+      <p class="hint">Darker means more MPs. Hover or tap a cell to see who was elected.</p>
+      <div class="heat-legend" aria-hidden="true"></div>
+      <div class="heat-scroll">
+        <table id="heat" class="heat"></table>
+      </div>
+      <div id="heat-tip" class="tooltip" role="status" hidden></div>
+      <div id="heat-notes" class="heat-notes"></div>
+    </section>
+
+    <footer>
+      Built from Wikipedia's "List of members of the Nth Lok Sabha" pages (see <code>data/mps.js</code>). Only MPs elected in
+      the general election are counted, not by-election winners. States are named as they were at the time. In 1951–52,
+      Madras State also covered most of today's Andhra Pradesh and the Malabar region of Kerala, and Travancore–Cochin is
+      today's southern Kerala. "Orissa" is shown under its current name, Odisha.
+    </footer>
+  </main>
+
+  <script src="nav.js"></script>
+  <script src="data/lok_sabha.js"></script>
+  <script src="data/mps.js"></script>
+  <script src="states.js"></script>
+</body>
+</html>

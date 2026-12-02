@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPI and CPI(M) vote share, 1951–2024</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="viz-root">
+    <nav id="tabs"></nav>
+
+    <header>
+      <h1>The Left in the Lok Sabha</h1>
+      <p class="subtitle">Share of the national vote won by the Communist Party of India (CPI) and the Communist Party of India (Marxist) in every general election, 1951–52 to 2024</p>
+    </header>
+
+    <section class="card" aria-labelledby="chart-title">
+      <div class="card-head">
+        <h2 id="chart-title">Share of the national vote</h2>
+        <ul class="legend" aria-label="Legend">
+          <li><span class="swatch" style="background: var(--series-cpi)"></span>CPI</li>
+          <li><span class="swatch" style="background: var(--series-cpim)"></span>CPI(M)</li>
+        </ul>
+      </div>
+      <p class="hint">Hover to compare. Click a marker for more about that election.</p>
+      <div id="chart" class="chart" data-metric="votes"></div>
+      <div id="tooltip" class="tooltip" role="status" hidden></div>
+      <div id="menu" class="menu" role="menu" hidden></div>
+    </section>
+
+    <section id="details" class="card details" aria-live="polite" hidden></section>
+
+    <details class="card table-view">
+      <summary>Show data as a table</summary>
+      <div id="table"></div>
+    </details>
+
+    <footer>
+      Source: Wikipedia,
+      <a href="https://en.wikipedia.org/wiki/Electoral_history_of_the_Communist_Party_of_India">Electoral history of the CPI</a> and
+      <a href="https://en.wikipedia.org/wiki/Electoral_history_of_the_Communist_Party_of_India_(Marxist)">Electoral history of the CPI(M)</a>,
+      citing Election Commission of India reports. MP lists: Wikipedia's "List of members of the Nth Lok Sabha" pages. The CPI(M) was formed in the 1964 split of the CPI, so its record starts in 1967.
+    </footer>
+  </main>
+
+  <script src="nav.js"></script>
+  <script src="data/lok_sabha.js"></script>
+  <script src="data/mps.js"></script>
+  <script src="data/details.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

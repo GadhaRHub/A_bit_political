@@ -41,10 +41,14 @@ body {
 }
 .viz-root > * { max-width: 960px; margin-left: auto; margin-right: auto; }
 
-.tabs { display: flex; gap: 4px; margin-bottom: 24px; border-bottom: 1px solid var(--border); }
-.tabs a { padding: 8px 14px; color: var(--text-secondary); text-decoration: none; font-size: 14px; font-weight: 600; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs { display: flex; gap: 4px; margin-bottom: 24px; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a { white-space: nowrap; padding: 8px 14px; color: var(--text-secondary); text-decoration: none; font-size: 14px; font-weight: 600; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .tabs a:hover { color: var(--text-primary); }
 .tabs a[aria-current="page"] { color: var(--text-primary); border-bottom-color: var(--text-primary); }
+
+header.home { padding: 18vh 0; text-align: center; }
+header.home h1 { font-size: clamp(32px, 6vw, 56px); }
 
 header h1 { font-size: 28px; margin: 0 0 6px; }
 .subtitle { margin: 0 0 24px; color: var(--text-secondary); }
