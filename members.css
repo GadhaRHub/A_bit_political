@@ -75,9 +75,15 @@ table.list td.empty a { color: inherit; font-weight: 600; }
 .gchart .baseline { stroke: var(--axis); }
 .gchart .third { stroke: var(--text-secondary); stroke-dasharray: 2 4; }
 .gchart .third-label { font-size: 11px; }
-.gchart .gline { fill: none; stroke: var(--g-female); stroke-width: 2; }
-.gchart .gdot { fill: var(--g-female); stroke: var(--surface-1); stroke-width: 2; }
-.gchart .gdot.hollow { fill: var(--surface-1); stroke: var(--g-female); stroke-width: 1.5; }
+.filters[hidden], .table-wrap[hidden] { display: none; }
+.viz-root { --g-ls: var(--g-female); --g-rs: var(--series-cpi); }
+.gchart .gline { fill: none; stroke: var(--g-ls); stroke-width: 2; }
+.gchart .gline.rs { stroke: var(--g-rs); }
+.gchart .gdot { fill: var(--g-ls); stroke: var(--surface-1); stroke-width: 2; }
+.gchart .gdot.rs { fill: var(--g-rs); }
+.gchart .glabel.rs { fill: var(--g-rs); }
+.gchart .gdot.now { fill: var(--surface-1); stroke: var(--text-primary); stroke-width: 2; }
+.lg-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--text-primary); vertical-align: middle; margin-right: 4px; }
 .gchart .glabel { fill: var(--text-primary); font-weight: 600; font-size: 13px; }
 .gchart .crosshair { stroke: var(--axis); pointer-events: none; }
 .gtip { padding: 8px 10px; min-width: 220px; pointer-events: none; }

@@ -32,6 +32,23 @@ RS_OFFICIAL = [
     (2012, 26, 10.65), (2014, 31, 12.76), (2016, 27, 11.07), (2018, 28, 11.48), (2019, 26, 10.83),
 ]
 
+# Women elected to the Lok Sabha at each general election (number, % of seats). Source: Election Commission of India,
+# Atlas 2024, Annexure II "Participation of Women in General Elections to Lok Sabha [1971 - 2024]"; 1957 from the
+# ECI/PIB General Election 2024 book, ch. 35. Published figures for 1952, 1962 and 1967 disagree, so they are left out.
+LS_OFFICIAL = [
+    (1957, 22, 4.45), (1971, 29, 5.6), (1977, 19, 3.5), (1980, 28, 5.3), (1984, 43, 7.9), (1989, 29, 5.5), (1991, 39, 7.3),
+    (1996, 40, 7.4), (1998, 43, 7.9), (1999, 49, 9.0), (2004, 45, 8.3), (2009, 59, 10.9), (2014, 62, 11.4), (2019, 78, 14.4),
+    (2024, 74, 13.6),
+]
+
+# Wikidata items with a wrong "sex or gender" value (checked against each member's Lok Sabha profile, December 2026).
+# Keyed by Wikipedia article title; these override Wikidata.
+FIX = {
+    "Byreddy Shabari": "female", "Bijuli Kalita Medhi": "female", "Shobhanaben Baraiya": "female",
+    "Krishna Devi Shivshanker Patel": "female", "Bag Mitali": "female", "Sudama Prasad": "male",
+}
+CACHE = os.environ.get("GENDER_CACHE")  # optional JSON file caching article -> Wikidata item lookups
+
 
 def get(url, data=None, headers=None):
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
@@ -48,8 +65,8 @@ def get(url, data=None, headers=None):
 
 
 def qids(titles):
-    out = {}
-    titles = sorted(set(titles))
+    out = json.load(open(CACHE)) if CACHE and os.path.exists(CACHE) else {}
+    titles = sorted(set(titles) - set(out))
     for i in range(0, len(titles), 50):
         batch = titles[i:i + 50]
         p = {"action": "query", "format": "json", "formatversion": "2", "redirects": "1", "prop": "pageprops",
@@ -66,6 +83,8 @@ def qids(titles):
                 out[t] = item[alias[t]]
         time.sleep(2)
         print(f"qids {min(i + 50, len(titles))}/{len(titles)}", file=sys.stderr)
+        if CACHE:
+            json.dump(out, open(CACHE, "w"))
     return out
 
 
@@ -98,7 +117,7 @@ def main(src):
     titles += [m["page"] for rows in history.values() for m in rows if m.get("page")]
     t2q = qids(titles)
     q2g = genders(t2q.values())
-    g = lambda page: q2g.get(t2q.get(page), "unknown") if page else "unknown"
+    g = lambda page: FIX.get(page) or q2g.get(t2q.get(page), "unknown") if page else "unknown"
 
     def tally(rows):
         c = {"male": 0, "female": 0, "transgender": 0, "other": 0, "unknown": 0}
@@ -112,6 +131,7 @@ def main(src):
         "current": {k: tally(current[k]) for k in ("lokSabha", "rajyaSabha", "ministers")},
         "byPage": {m["page"]: g(m["page"]) for k in ("lokSabha", "rajyaSabha", "ministers") for m in current[k] if m.get("page")},
         "lokSabhaHistory": [{"year": years[i - 1], "ls": i, **tally(rows)} for i, rows in history.items()],
+        "lokSabhaOfficial": [{"year": y, "women": n, "pct": p} for y, n, p in LS_OFFICIAL],
         "rajyaSabhaOfficial": [{"year": y, "women": n, "pct": p} for y, n, p in RS_OFFICIAL],
     }
     return out
