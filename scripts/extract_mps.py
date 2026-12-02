@@ -91,18 +91,54 @@ def heading_before(table):
     return clean(h.get_text(" ")) if h else ""
 
 
-def extract(path):
+def party_any(cell):
+    """Any party: the linked party page's name, else the cell text (for the all-party extraction)."""
+    for a in cell.find_all("a", href=True):
+        if "/wiki/" not in a["href"]:
+            continue
+        page = unquote(a["href"].split("/wiki/")[-1].split("#")[0]).replace("_", " ")
+        if page.startswith(("File:", "Help:", "Wikipedia:")):
+            continue
+        return "Independent" if page.startswith("Independent politician") else page
+    t = clean(cell.get_text(" "))
+    return t if t and not t.isdigit() else None
+
+
+def extract(path, party_of=party_of):
     soup = BeautifulSoup(open(path, encoding="utf-8").read(), "lxml")
     out = []
     for table in soup.select("table.wikitable"):
         rows = grid(table)
         if not rows:
             continue
-        hdr_idx = 0
-        headers = [clean(c.get_text(" ")) for c in rows[hdr_idx]]
+        # Header: leading rows made only of <th> cells, combined per column (some tables stack two rows,
+        # e.g. "Constituency" over "No. | Name"); a one-cell summary row above them is skipped.
+        hrows = []
+        for r in rows:
+            if r and all(c.name == "th" for c in r):
+                if len({id(c) for c in r}) > 1:
+                    hrows.append(r)
+                continue
+            break
+        if not hrows:
+            hrows = [rows[0]]  # mixed <th>/<td> header row (e.g. the 2nd Lok Sabha page)
+        hdr_idx = rows.index(hrows[-1])
+        width = max(len(r) for r in hrows)
+        headers = []
+        for i in range(width):
+            parts = []
+            for r in hrows:
+                if i < len(r):
+                    t = clean(r[i].get_text(" "))
+                    if t and t not in parts:
+                        parts.append(t)
+            headers.append(" ".join(parts))
         c_party = find_cols(headers, r"\bparty\b")
-        c_name = find_cols(headers, r"name", r"member", r"^m\.?p", r"elected", r"winner")
-        c_const = find_cols(headers, r"constituency", r"^seat")
+        # The MP's name column: never one that belongs to "Constituency" (stacked headers give "Constituency Name").
+        member_headers = [h if not re.search(r"constituenc", h, re.I) else "" for h in headers]
+        c_name = find_cols(member_headers, r"member", r"^m\.?p", r"elected", r"winner", r"name")
+        # All constituency columns; text() prefers the one holding a name over a number.
+        c_const = [i for i, h in enumerate(headers) if re.search(r"constituency|^seat", h, re.I)]
         c_state = find_cols(headers, r"^state")
         if not c_party or not c_name:
             continue

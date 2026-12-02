@@ -239,27 +239,90 @@
     return svg;
   }
 
-  // Today's Rajya Sabha as a half-circle. `highlight` lists RS_CATS labels to show at full strength (others fade).
-  function rsBoard(host, highlight) {
-    const flat = RS.groups.flatMap((g) => g.parties.map(([n, s]) => ({ n, s, g: g.name })));
-    const counts = RS_CATS.map((c) => flat.filter((p) => rsCat(p.n, p.g) === c).reduce((a, p) => a + p.s, 0));
-    const faded = highlight ? RS_CATS.map((c) => !highlight.includes(c.label)) : null;
-    const unlisted = RS.total - counts.reduce((a, b) => a + b, 0);
-    const legend = RS_CATS.map((c, i) => `<li class="${faded && faded[i] ? "dim" : ""}"><span class="swatch" style="background:${c.color}"></span>${c.label} <b>${counts[i]}</b></li>`).join("")
-      + (unlisted > 0 ? `<li class="${highlight ? "dim" : ""}"><span class="swatch ring"></span>Not listed in source <b>${unlisted}</b></li>` : "");
-    host.insertAdjacentHTML("beforeend", `<h3 class="rs-sub">Today (${RS.asOf})</h3><ul class="legend legend-wrap">${legend}</ul>`);
-    const wrap = document.createElement("div");
-    wrap.className = "rs-wrap";
-    wrap.appendChild(hemicycle(counts, RS_CATS.map((c) => c.color), RS.total, 620, 320, faded));
-    wrap.insertAdjacentHTML("beforeend", `<div class="rs-centre"><b>${RS.total}</b><span>seats · majority ${RS.majority}</span></div>`);
-    host.appendChild(wrap);
+  // Party groups for past years (alliances aren't known for them).
+  const HIST_CATS = [
+    { id: "bjp", label: "BJP (Jana Sangh before 1980)", color: "var(--series-bjp)", test: (n) => n === "Bharatiya Janata Party" || n === "Bharatiya Jana Sangh" },
+    { id: "janata", label: "Janata Party / Janata Dal", color: "var(--series-janata)", test: (n) => n === "Janata Party" || n === "Janata Dal" },
+    { id: "inc", label: "INC", color: "var(--series-inc)", test: (n) => n === "Indian National Congress" },
+    { id: "cpim", label: "CPI(M)", color: "var(--series-cpim)", test: (n) => n === "Communist Party of India (Marxist)" },
+    { id: "cpi", label: "CPI", color: "var(--series-cpi)", test: (n) => n === "Communist Party of India" },
+    { id: "other", label: "Other parties", color: "var(--series-other)", test: (n) => !["Independent", "Nominated"].includes(n) },
+    { id: "ind", label: "Independents", color: "var(--series-ind)", test: (n) => n === "Independent" },
+    { id: "nom", label: "Nominated", color: "color-mix(in srgb, var(--series-ind) 45%, var(--surface-1))", test: () => true },
+  ];
+  const histCat = (n) => HIST_CATS.find((c) => c.test(n));
+
+  // The Rajya Sabha as a half-circle, with a year slider (1952 … today).
+  // `highlight` = RS_CATS labels for today's board; `histHighlight` = HIST_CATS ids for past years.
+  function rsBoard(host, highlight, histHighlight) {
+    const last = RSH.length; // slider position RSH.length = today (official)
+    host.insertAdjacentHTML("beforeend", `<div class="rs-boardhead">
+        <h3 class="rs-sub">The house in <span class="rs-year"></span></h3>
+        <div class="rs-slider">
+          <button type="button" class="btn secondary sm rs-play" aria-label="Play through the years">▶ Play</button>
+          <input type="range" min="0" max="${last}" value="${last}" step="1" aria-label="Year">
+          <span class="rs-ends">${RSH.length ? RSH[0].date.slice(0, 4) : ""}–today</span>
+        </div>
+      </div>
+      <p class="muted small rs-note2"></p>
+      <ul class="legend legend-wrap rs-legend"></ul>
+      <div class="rs-wrap"></div>`);
+    const blocks = host.querySelectorAll(".rs-boardhead");
+    const head = blocks[blocks.length - 1];
+    const range = head.querySelector("input"), yearEl = head.querySelector(".rs-year"), play = head.querySelector(".rs-play");
+    const note = head.nextElementSibling, legendEl = note.nextElementSibling, wrap = legendEl.nextElementSibling;
+
+    function draw(i) {
+      let counts, colors, labels, total, faded, extra = "", centre;
+      if (i >= last) {
+        const flat = RS.groups.flatMap((g) => g.parties.map(([n, s]) => ({ n, s, g: g.name })));
+        counts = RS_CATS.map((c) => flat.filter((p) => rsCat(p.n, p.g) === c).reduce((a, p) => a + p.s, 0));
+        colors = RS_CATS.map((c) => c.color); labels = RS_CATS.map((c) => c.label); total = RS.total;
+        faded = highlight ? RS_CATS.map((c) => !highlight.includes(c.label)) : null;
+        const unlisted = total - counts.reduce((a, b) => a + b, 0);
+        if (unlisted > 0) extra = `<li class="${highlight ? "dim" : ""}"><span class="swatch ring"></span>Not listed in source <b>${unlisted}</b></li>`;
+        yearEl.textContent = `today (${RS.asOf})`;
+        note.textContent = "Official party position, grouped by alliance.";
+        centre = `<b>${total}</b><span>seats · majority ${RS.majority}</span>`;
+      } else {
+        const snap = RSH[i];
+        counts = HIST_CATS.map((c) => Object.entries(snap.parties).filter(([n]) => histCat(n) === c).reduce((a, [, s]) => a + s, 0));
+        colors = HIST_CATS.map((c) => c.color); labels = HIST_CATS.map((c) => c.label); total = snap.total;
+        faded = histHighlight ? HIST_CATS.map((c) => !histHighlight.includes(c.id)) : null;
+        yearEl.textContent = snap.date.slice(0, 4);
+        note.textContent = `Estimated members on 1 August ${snap.date.slice(0, 4)}, grouped by party (alliances aren't known for past years).`;
+        centre = `<b>~${total}</b><span>members (estimate)</span>`;
+      }
+      legendEl.innerHTML = labels.map((l, k) => counts[k] ? `<li class="${faded && faded[k] ? "dim" : ""}"><span class="swatch" style="background:${colors[k]}"></span>${l} <b>${counts[k]}</b></li>` : "").join("") + extra;
+      wrap.innerHTML = "";
+      wrap.appendChild(hemicycle(counts, colors, total, 620, 320, faded));
+      wrap.insertAdjacentHTML("beforeend", `<div class="rs-centre">${centre}</div>`);
+    }
+
+    let timer = null;
+    const stop = () => { clearInterval(timer); timer = null; play.textContent = "▶ Play"; };
+    range.addEventListener("input", () => { stop(); draw(+range.value); });
+    play.addEventListener("click", () => {
+      if (timer) return stop();
+      if (+range.value >= last) range.value = 0;
+      play.textContent = "❚❚ Pause";
+      timer = setInterval(() => {
+        const v = +range.value + 1;
+        range.value = v; draw(v);
+        if (v >= last) stop();
+      }, 350);
+    });
+    if (!RSH.length) { range.disabled = true; play.disabled = true; }
+    draw(last);
   }
+
+  const NO_DATA = `<p class="estimate">The Rajya Sabha history file didn't load, so the chart is empty. Please refresh the page; if it persists, your browser may be holding an old copy (a hard refresh, Ctrl+Shift+R, clears it).</p>`;
 
   const ESTIMATE = `<p class="estimate">Rajya Sabha history is <b>reconstructed</b> from Wikipedia's member lists for each state, one snapshot a year (1 August). It is an estimate: lists are incomplete in places, so yearly totals can be a few seats off. Today's half-circle uses the official party position.</p>`;
 
   function rsAll(host) {
-    host.innerHTML = ESTIMATE + `<div class="rs-hist"></div>`;
-    stacked(host.querySelector(".rs-hist"), RS_SRC);
+    host.innerHTML = (RSH.length ? ESTIMATE : NO_DATA) + `<div class="rs-hist"></div>`;
+    if (RSH.length) stacked(host.querySelector(".rs-hist"), RS_SRC);
     rsBoard(host);
     host.insertAdjacentHTML("beforeend", `<div class="rs-groups">${RS.groups.map((g) => {
       const tot = g.parties.reduce((a, [, s]) => a + s, 0);
@@ -268,10 +331,10 @@
     }).join("")}</div>`);
   }
 
-  function rsParty(host, defs, highlight, tiles, note) {
-    host.innerHTML = ESTIMATE + `<div class="rs-hist"></div>`;
-    lines(host.querySelector(".rs-hist"), defs, { rs: true, aria: "Rajya Sabha members over time (estimate)" });
-    rsBoard(host, highlight);
+  function rsParty(host, defs, highlight, tiles, note, histHighlight) {
+    host.innerHTML = (RSH.length ? ESTIMATE : NO_DATA) + `<div class="rs-hist"></div>`;
+    if (RSH.length) lines(host.querySelector(".rs-hist"), defs, { rs: true, aria: "Rajya Sabha members over time (estimate)" });
+    rsBoard(host, highlight, histHighlight);
     host.insertAdjacentHTML("beforeend", `<div class="rs-tiles">${tiles.map((t) => `<div class="rs-tile"><span class="swatch" style="background:${t.color}"></span><b>${t.value}</b><span>${t.label}</span></div>`).join("")}</div>
       <p class="muted rs-note">${note}</p>`);
   }
@@ -293,7 +356,7 @@
     ], ["CPI(M)", "CPI"], [
       { value: rsSeats("Communist Party of India (Marxist)"), label: "CPI(M) members today", color: "var(--series-cpim)" },
       { value: rsSeats("Communist Party of India"), label: "CPI members today", color: "var(--series-cpi)" },
-    ], "Both sit with the opposition INDIA bloc."),
+    ], "Both sit with the opposition INDIA bloc.", ["cpim", "cpi"]),
     "rs-nda": (h) => rsParty(h, [
       { label: "BJP (from 1980)", short: "BJP", color: "var(--series-bjp)", points: rsSeries((n) => n === "Bharatiya Janata Party") },
       { label: "Bharatiya Jana Sangh (BJP's predecessor)", short: "Jana Sangh", color: "var(--series-ind)", points: rsSeries((n) => n === "Bharatiya Jana Sangh") },
@@ -301,14 +364,14 @@
       { value: rsSeats("Bharatiya Janata Party"), label: "BJP members today", color: "var(--series-bjp)" },
       { value: rsGroup("NDA"), label: `NDA in total (including ${rsSeats("Nominated")} nominated and ${RS.groups[0].parties.find(([n]) => n === "Independents")[1]} independents)`, color: "color-mix(in srgb, var(--series-bjp) 45%, var(--surface-1))" },
       { value: RS.majority, label: "needed for a majority", color: "var(--border)" },
-    ], `With ${rsGroup("NDA")} of ${RS.total}, the NDA has a majority in the Rajya Sabha. The history line shows the BJP alone: alliance membership over time isn't in the member lists.`),
+    ], `With ${rsGroup("NDA")} of ${RS.total}, the NDA has a majority in the Rajya Sabha. The history line shows the BJP alone: alliance membership over time isn't in the member lists.`, ["bjp"]),
     "rs-inc": (h) => rsParty(h, [
       { label: "INC", short: "INC", color: "var(--series-inc)", points: rsSeries((n) => n === "Indian National Congress") },
     ], ["INC", "Other INDIA"], [
       { value: rsSeats("Indian National Congress"), label: "INC members today", color: "var(--series-inc)" },
       { value: rsGroup("INDIA"), label: "INDIA bloc in total", color: "color-mix(in srgb, var(--series-inc) 45%, var(--surface-1))" },
       { value: RS.majority, label: "needed for a majority", color: "var(--border)" },
-    ], "The INC is the largest opposition party; its leader is the Leader of the Opposition in the Rajya Sabha."),
+    ], "The INC is the largest opposition party; its leader is the Leader of the Opposition in the Rajya Sabha.", ["inc"]),
   };
   if (PAGE === "votes") { RENDER["all"] = RENDER["ls-all"]; RENDER["nda"] = ndaView; RENDER["inc"] = incView; }
 
@@ -330,8 +393,11 @@
     if (/left$/.test(id) && !id.startsWith("rs")) window.dispatchEvent(new Event("resize"));
   }
   window.addEventListener("hashchange", route);
-  let rt;
+  let rt, lastWidth = window.innerWidth;
   window.addEventListener("resize", () => {
+    // Only redraw when the width changes: phones fire resize on scroll (address bar), which would reset the slider.
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
     clearTimeout(rt);
     rt = setTimeout(() => {
       const v = views.find((x) => !x.hidden);

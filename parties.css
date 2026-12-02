@@ -54,3 +54,11 @@
 .rs-sub { font-size: 15px; margin: 22px 0 4px; }
 .estimate { font-size: 13px; color: var(--text-secondary); border-left: 3px solid var(--axis); padding: 6px 10px; margin: 0 0 12px; background: var(--hover); border-radius: 0 6px 6px 0; }
 .swatch.ring { background: none !important; border: 1.5px dashed var(--axis); box-sizing: border-box; }
+.rs-boardhead { display: flex; justify-content: space-between; align-items: center; gap: 10px 16px; flex-wrap: wrap; margin-top: 22px; }
+.rs-boardhead .rs-sub { margin: 0; }
+.rs-slider { display: flex; align-items: center; gap: 10px; flex: 1 1 320px; max-width: 520px; }
+.rs-slider input[type=range] { flex: 1; }
+.rs-ends { font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
+.rs-play { white-space: nowrap; }
+.rs-note2 { margin: 4px 0 4px !important; }
+.btn.sm { font: inherit; font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); cursor: pointer; }
