@@ -6,6 +6,7 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
 - **Seats won** (`seats.html`): interactive line chart of seats per election. Hover to compare; click a marker for an election summary, the MPs elected and notable events. Where the two parties' markers overlap, the menu first asks which party you mean.
 - **Seats by state** (`states.html`): grid of MPs elected per state and election, for CPI, CPI(M) or both. Hover or tap a cell to see the MPs. Built from the MP lists, counting general-election winners only. States keep their names from the time, except that Orissa is shown as Odisha and "Madras"/"Madras State" are merged.
 - **Vote share** (`votes.html`): the same chart for share of the national vote.
+- **Delimitation** (`delimitation.html`): every state's and UT's Lok Sabha seats today and after delimitation, under the 2026 bill (+50%, 824 seats) or shared by 2011 population (an illustration). Sort by seats, seats added or % increase; hover a state for its share of the house and people per MP.
 - **How Parliament works** (`learn.html`): the card game, described below.
 
 ## How Parliament works (card game)
@@ -17,7 +18,7 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
 - **Final test**: unlocked after all five chapters. 12 new, harder questions, with answers and explanations shown at the end.
 - **Special chapter: Delimitation** (as of 2 December 2026): what delimitation is, the 1976 freeze, and the 2026 bills, plus three activities:
   - *Draw the lines*: split a district into four constituencies within ±10% of equal population.
-  - *The parliament game*: group the states four ways (South vs the rest; East vs the rest; South vs UP + Bihar vs the rest; South vs UP + Bihar vs other north vs east), then place the seats on a parliament board, before delimitation and after it (under the bill, or shared by 2011 population). Reveal the result, see your score and compare versions.
+  - *The parliament game*: group the states four ways (South vs the rest; Northeast vs the rest; South vs UP + Bihar vs the rest; South vs UP + Bihar vs Northeast vs the rest), where South is Andhra Pradesh, Karnataka, Kerala, Tamil Nadu and Telangana, and Northeast is the Seven Sisters (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura), then place the seats on a parliament board, before delimitation and after it (under the bill, or shared by 2011 population). Reveal the result, see your score and compare versions.
   - *Share the seats*: a state-by-state table of seats and people per MP under each rule.
 
 Progress is saved in the browser. All content is in `data/learn.js` (card types are explained at the top); state seats, 2011 populations and the region groupings are in `data/delimitation.js`. The "by 2011 population" split is this site's own illustration (largest remainder, at least one seat per state/UT), not an official proposal.
@@ -42,12 +43,13 @@ https://gadharhub.github.io/A_bit_political/ (GitHub Pages, served from the repo
 | `nav.js` | The shared tab bar: add or rename tabs here |
 | `seats.html`, `votes.html`, `app.js` | The two line charts (one engine; `data-metric` picks seats or vote share) |
 | `states.html`, `states.js`, `states.css` | The seats-by-state grid |
+| `delimitation.html`, `delim.js`, `delim.css` | The Delimitation tab |
 | `style.css` | Shared styles |
 | `data/lok_sabha.js` | Seats, votes and vote share per election, generated from Wikipedia |
 | `data/mps.js` | MPs per party and Lok Sabha, generated from Wikipedia |
 | `learn.html`, `learn.css`, `learn.js` | The card game page and engine |
 | `data/learn.js` | The card game's chapters, revision cards and final test |
-| `data/delimitation.js` | Seats per state/UT, 2011 census populations, and the region groupings for the parliament game |
+| `data/delimitation.js` | Seats per state/UT, 2011 census populations, the region groupings for the parliament game, and the seat rules (bill and by-population) used by both the game and the Delimitation tab |
 | `data/details.js` | Notable events per party and year, hand-written from Wikipedia, each citing its source page |
 | `scripts/extract_lok_sabha.py` | Regenerates `data/lok_sabha.js` from Wikipedia wikitext |
 | `scripts/extract_mps.py` | Regenerates `data/mps.js` from the rendered "List of members of the Nth Lok Sabha" pages (needs `beautifulsoup4` and `lxml`) |

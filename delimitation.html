@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delimitation: seats per state before and after</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="delim.css">
+</head>
+<body>
+  <main class="viz-root">
+    <nav id="tabs"></nav>
+
+    <header>
+      <h1>Delimitation: who gets how many seats</h1>
+      <p class="subtitle">Lok Sabha seats for every state and union territory today, and after delimitation. As of 2 December 2026, the bill has passed the Lok Sabha and awaits the Rajya Sabha.</p>
+    </header>
+
+    <section class="card">
+      <div class="card-head">
+        <h2 id="d-title">Seats today and after</h2>
+        <div class="d-controls">
+          <div class="segmented" role="group" aria-label="After delimitation, by which rule">
+            <button type="button" data-rule="bill" aria-pressed="true">After: the 2026 bill</button>
+            <button type="button" data-rule="pop" aria-pressed="false">After: by 2011 population</button>
+          </div>
+          <label class="d-sort">Sort by
+            <select id="d-sort">
+              <option value="after">Seats after</option>
+              <option value="gain">Seats added</option>
+              <option value="pct">% increase</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p id="d-note" class="hint"></p>
+      <div class="d-legend" aria-hidden="true">
+        <span><i class="today"></i>Today (543)</span>
+        <span><i class="after"></i><span id="d-after-label">After</span></span>
+        <span><i class="lost"></i>Seats lost</span>
+      </div>
+      <div class="d-summary" id="d-summary"></div>
+      <div id="d-chart" class="d-chart" role="list"></div>
+      <div id="d-tip" class="tooltip" role="status" hidden></div>
+    </section>
+
+    <details class="card table-view">
+      <summary>Show data as a table</summary>
+      <div id="d-table"></div>
+    </details>
+
+    <footer>
+      Seats today: Wikipedia, "Lok Sabha" (fixed on the 1971 census since 1976). The 2026 bill's rule (every state's seats × 1.5,
+      odd numbers rounded up, 824 in total) is from <a href="https://prsindia.org/billtrack/the-delimitation-second-bill-2026">PRS Legislative Research</a>.
+      "By 2011 population" is this site's illustration: the same 824 seats shared by 2011 census population (Wikipedia, "List of states and
+      union territories of India by population"), largest remainder, at least one seat each. It is not an official proposal.
+    </footer>
+  </main>
+
+  <script src="nav.js"></script>
+  <script src="data/delimitation.js"></script>
+  <script src="delim.js"></script>
+</body>
+</html>

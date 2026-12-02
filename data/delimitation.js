@@ -44,17 +44,16 @@ window.DELIMITATION_STATES = [
 // Groupings for the parliament board game. Each mode lists its groups in order; a group with
 // `rest: true` takes every state or UT not named in another group of that mode.
 (function () {
-  const SOUTH = ["Andhra Pradesh", "Karnataka", "Kerala", "Tamil Nadu", "Telangana", "Puducherry", "Lakshadweep"];
-  const NORTHEAST = ["Assam", "Arunachal Pradesh", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Sikkim", "Tripura"];
-  const EAST_NO_BIHAR = ["West Bengal", "Odisha", "Jharkhand", ...NORTHEAST, "Andaman and Nicobar Islands"];
+  const SOUTH = ["Andhra Pradesh", "Karnataka", "Kerala", "Tamil Nadu", "Telangana"];
+  const SEVEN_SISTERS = ["Arunachal Pradesh", "Assam", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Tripura"];
   const UPB = ["Uttar Pradesh", "Bihar"];
   window.DELIMITATION_MODES = [
     { id: "ns", label: "South vs the rest", groups: [
       { name: "South", states: SOUTH },
-      { name: "Rest of India", rest: true, note: "North, central, west and east" },
+      { name: "Rest of India", rest: true },
     ] },
-    { id: "east", label: "East vs the rest", groups: [
-      { name: "East", states: ["Bihar", ...EAST_NO_BIHAR] },
+    { id: "ne", label: "Northeast (Seven Sisters) vs the rest", groups: [
+      { name: "Northeast (Seven Sisters)", states: SEVEN_SISTERS },
       { name: "Rest of India", rest: true },
     ] },
     { id: "three", label: "South vs UP + Bihar vs the rest", groups: [
@@ -62,11 +61,29 @@ window.DELIMITATION_STATES = [
       { name: "UP + Bihar", states: UPB },
       { name: "Rest of India", rest: true },
     ] },
-    { id: "four", label: "South vs UP + Bihar vs other north vs east", groups: [
+    { id: "four", label: "South vs UP + Bihar vs Northeast vs the rest", groups: [
       { name: "South", states: SOUTH },
       { name: "UP + Bihar", states: UPB },
-      { name: "Other north, central and west", rest: true },
-      { name: "East", states: EAST_NO_BIHAR },
+      { name: "Rest of India", rest: true },
+      { name: "Northeast (Seven Sisters)", states: SEVEN_SISTERS },
     ] },
   ];
+})();
+
+// Seat rules shared by the card game and the Delimitation tab.
+//   bill(state): the 2026 bill's rule, today's seats x 1.5 with odd numbers rounded up.
+//   pop(state):  an illustration, the same total shared by 2011 population
+//                (largest remainder, at least one seat each). Not an official proposal.
+window.DELIMITATION_RULES = (function () {
+  const STATES = window.DELIMITATION_STATES;
+  const bill = (st) => Math.ceil(st.seats * 1.5);
+  const billTotal = STATES.reduce((a, st) => a + bill(st), 0);
+  const popTotal = STATES.reduce((a, st) => a + st.pop2011, 0);
+  const quota = STATES.map((st) => (billTotal * st.pop2011) / popTotal);
+  const alloc = quota.map((q) => Math.max(1, Math.floor(q)));
+  const order = quota.map((q, i) => i).sort((a, b) => (quota[b] % 1) - (quota[a] % 1));
+  let k = 0;
+  while (alloc.reduce((a, b) => a + b, 0) < billTotal) alloc[order[k++ % order.length]]++;
+  const popByName = new Map(STATES.map((st, i) => [st.name, alloc[i]]));
+  return { bill, billTotal, popTotal, pop: (st) => popByName.get(st.name) };
 })();

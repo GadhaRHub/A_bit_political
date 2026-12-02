@@ -13,20 +13,8 @@
 
   const core = chapters.filter((c) => !c.special);
 
-  // Seat rules shared by the delimitation cards.
-  const SEAT_RULES = (() => {
-    const bill = (st) => Math.ceil(st.seats * 1.5);
-    const billTotal = STATES.reduce((a, st) => a + bill(st), 0);
-    const popTotal = STATES.reduce((a, st) => a + st.pop2011, 0);
-    // Largest-remainder split of billTotal by 2011 population, at least one seat each.
-    const quota = STATES.map((st) => (billTotal * st.pop2011) / popTotal);
-    const alloc = quota.map((q) => Math.max(1, Math.floor(q)));
-    const order = quota.map((q, i) => i).sort((a, b) => (quota[b] % 1) - (quota[a] % 1));
-    let k = 0;
-    while (alloc.reduce((a, b) => a + b, 0) < billTotal) alloc[order[k++ % order.length]]++;
-    const popByName = new Map(STATES.map((st, i) => [st.name, alloc[i]]));
-    return { bill, billTotal, popTotal, pop: (st) => popByName.get(st.name) };
-  })();
+  // Seat rules shared by the delimitation cards (defined in data/delimitation.js).
+  const SEAT_RULES = window.DELIMITATION_RULES;
   const progress = load();
   let state = null; // { chapter (object), index, correct, answered, test }
   let rev = { filter: "all", index: 0, order: null, flipped: false };

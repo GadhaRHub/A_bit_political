@@ -5,6 +5,7 @@
     ["seats.html", "Seats won"],
     ["states.html", "Seats by state"],
     ["votes.html", "Vote share"],
+    ["delimitation.html", "Delimitation"],
     ["learn.html", "How Parliament works"],
   ];
   const nav = document.getElementById("tabs");
