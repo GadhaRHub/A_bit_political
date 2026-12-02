@@ -41,3 +41,16 @@ table.heat { border-collapse: separate; border-spacing: 2px; margin: 0; font-siz
 #heat-tip li span { color: var(--text-secondary); font-size: 12px; }
 
 footer code { font-size: 11px; }
+
+/* Party picker */
+.party-pick { font-size: 13px; color: var(--text-secondary); display: flex; gap: 6px; align-items: center; }
+.party-pick select { font: inherit; font-size: 13px; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); max-width: 320px; }
+.party-pick[hidden] { display: none; }
+
+/* Largest-party cells */
+.heat td.lp { width: 46px; min-width: 46px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; }
+.heat td.tie { background: repeating-linear-gradient(135deg, var(--grid) 0 4px, var(--border) 4px 8px); color: var(--text-primary); }
+.heat-legend i.tie-sw { background: repeating-linear-gradient(135deg, var(--grid) 0 3px, var(--border) 3px 6px); }
+#heat-tip .lp-list { list-style: none; padding: 0; }
+#heat-tip .lp-list li { display: flex; align-items: center; gap: 6px; }
+#heat-tip .lp-list li b { margin-left: auto; padding-left: 10px; }

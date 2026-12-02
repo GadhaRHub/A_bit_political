@@ -4,7 +4,7 @@
     ["index.html", "Home"],
     ["seats.html", "Seats"],
     ["votes.html", "Vote share"],
-    ["states.html", "CPI & CPI(M) by state"],
+    ["states.html", "Seats by state"],
     ["delimitation.html", "Delimitation"],
     ["learn.html", "How Parliament works"],
   ];

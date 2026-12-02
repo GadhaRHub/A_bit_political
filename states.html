@@ -3,30 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CPI and CPI(M) MPs by state, 1951–2024</title>
-  <link rel="stylesheet" href="style.css?v=202612021418">
-  <link rel="stylesheet" href="states.css?v=202612021418">
+  <title>Lok Sabha seats by state and party, 1951–2024</title>
+  <link rel="stylesheet" href="style.css?v=202612021420">
+  <link rel="stylesheet" href="parties.css?v=202612021420">
+  <link rel="stylesheet" href="states.css?v=202612021420">
 </head>
 <body>
   <main class="viz-root">
     <nav id="tabs"></nav>
 
     <header>
-      <h1>Where the Left won</h1>
-      <p class="subtitle">Lok Sabha MPs elected by state, for every general election from 1951–52 to 2024</p>
+      <h1>Seats by state</h1>
+      <p class="subtitle">Lok Sabha MPs elected in each state, for every general election from 1951–52 to 2024</p>
     </header>
+
+    <div class="subtabs" role="tablist" aria-label="View">
+      <a href="#party" role="tab" data-view="party">One party</a>
+      <a href="#largest" role="tab" data-view="largest">Largest party</a>
+    </div>
 
     <section class="card">
       <div class="card-head">
         <h2 id="grid-title">MPs elected by state</h2>
-        <div class="segmented" role="group" aria-label="Party">
-          <button type="button" data-party="both" aria-pressed="true">Both</button>
-          <button type="button" data-party="CPI" aria-pressed="false">CPI</button>
-          <button type="button" data-party="CPI(M)" aria-pressed="false">CPI(M)</button>
-        </div>
+        <label class="party-pick">Party
+          <select id="party"></select>
+        </label>
       </div>
-      <p class="hint">Darker means more MPs. Hover or tap a cell to see who was elected.</p>
-      <div class="heat-legend" aria-hidden="true"></div>
+      <p class="hint" id="hint"></p>
+      <div class="heat-legend" id="legend" aria-hidden="true"></div>
       <div class="heat-scroll">
         <table id="heat" class="heat"></table>
       </div>
@@ -35,16 +39,20 @@
     </section>
 
     <footer>
-      Built from Wikipedia's "List of members of the Nth Lok Sabha" pages (see <code>data/mps.js</code>). Only MPs elected in
-      the general election are counted, not by-election winners. States are named as they were at the time. In 1951–52,
-      Madras State also covered most of today's Andhra Pradesh and the Malabar region of Kerala, and Travancore–Cochin is
-      today's southern Kerala. "Orissa" is shown under its current name, Odisha.
+      Built from Wikipedia's "List of members of the Nth Lok Sabha" pages (<code>data/mps_all.js</code>, via
+      <code>scripts/extract_all_mps.py</code>). Only MPs elected in the general election are counted, not by-election winners.
+      The lists show each member's party as Wikipedia records it, which for recent Lok Sabhas can be their <b>current</b> party:
+      for example, 20 MPs elected for the Trinamool Congress in 2024 are listed under the Nationalist Citizens Party of India,
+      which they joined in June 2026, and the Shiv Sena and NCP splits show up the same way. Totals per party are checked
+      against the official results and differences are flagged under the grid.
+      States are named as they were at the time; only pure renames and spellings are merged (for example Orissa as Odisha).
+      In 1951–52, Madras State also covered most of today's Andhra Pradesh and the Malabar region of Kerala.
     </footer>
   </main>
 
-  <script src="nav.js?v=202612021418"></script>
-  <script src="data/lok_sabha.js?v=202612021418"></script>
-  <script src="data/mps.js?v=202612021418"></script>
-  <script src="states.js?v=202612021418"></script>
+  <script src="nav.js?v=202612021420"></script>
+  <script src="data/ls_parties.js?v=202612021420"></script>
+  <script src="data/mps_all.js?v=202612021420"></script>
+  <script src="states.js?v=202612021420"></script>
 </body>
 </html>
