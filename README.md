@@ -14,6 +14,7 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
   - *One party*: pick CPI & CPI(M) (default), CPI, CPI(M), BJP (with the Jana Sangh), INC, Janata Party & Janata Dal, or any of about 180 parties; darker cells mean more MPs, hover for their names. Years where the lists don't match the official totals are flagged.
   - *Largest party*: each cell shows the party that won most seats in that state, coloured by party group, with the full result on hover.
   - The lists record members' party as Wikipedia does, which for recent Lok Sabhas can be their current party (e.g. TMC MPs who joined the NCPI in 2026). States keep their names from the time; only renames and spellings are merged.
+- **Members** (`members.html`): today's MPs and ministers, in three searchable lists: the **Lok Sabha** (sitting members, vacancies and by-election winners marked), the **Rajya Sabha**, and the **Union Council of Ministers** (rank, portfolios, party, and the house and seat each minister sits in). Filter by state or party; click a column to sort. Built by `scripts/extract_current.py` into `data/current.js` from Wikipedia's current member lists and the "Third Modi ministry" page.
 - **Delimitation** (`delimitation.html`), as of 2 December 2026, in three sub-tabs:
   - *Theory*: what delimitation is, the 1976 freeze and its extension, the 2026 bills, and the debate.
   - *The game*: draw-the-lines, the parliament game, the state-by-state seat table and three check-yourself questions, with their own revision cards.

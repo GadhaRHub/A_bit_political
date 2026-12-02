@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Current MPs and ministers</title>
+  <link rel="stylesheet" href="style.css?v=202612021451">
+  <link rel="stylesheet" href="members.css?v=202612021451">
+</head>
+<body>
+  <main class="viz-root">
+    <nav id="tabs"></nav>
+
+    <header>
+      <h1>Members of Parliament and ministers today</h1>
+      <p class="subtitle" id="asof"></p>
+    </header>
+
+    <div class="subtabs" role="tablist" aria-label="Which list">
+      <a href="#ls" role="tab" data-view="ls">Lok Sabha</a>
+      <a href="#rs" role="tab" data-view="rs">Rajya Sabha</a>
+      <a href="#ministers" role="tab" data-view="ministers">Ministers</a>
+    </div>
+
+    <section class="card">
+      <div class="summary" id="summary"></div>
+      <div class="filters">
+        <input type="search" id="q" placeholder="Search name, constituency or portfolio" aria-label="Search">
+        <select id="f-state" aria-label="State"></select>
+        <select id="f-party" aria-label="Party"></select>
+        <span class="count" id="count" aria-live="polite"></span>
+      </div>
+      <div class="table-wrap"><table id="list" class="list"></table></div>
+      <div id="notes" class="notes"></div>
+    </section>
+
+    <footer>
+      Source: Wikipedia, "List of members of the 18th Lok Sabha", "List of current members of the Rajya Sabha" and
+      "Third Modi ministry" (the incumbent Union Council of Ministers), via <code>scripts/extract_current.py</code>.
+      Parties are as Wikipedia lists them today, so members who have changed party since they were elected appear under
+      their new party. Ministers are matched to their house by name.
+    </footer>
+  </main>
+
+  <script src="nav.js?v=202612021451"></script>
+  <script src="data/current.js?v=202612021451"></script>
+  <script src="members.js?v=202612021451"></script>
+</body>
+</html>
