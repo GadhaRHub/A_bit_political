@@ -10,6 +10,12 @@ An interactive chart of Lok Sabha seats won by the **CPI** and the **CPI(M)** in
 - Where the two parties' markers overlap (for example 1971, 2019, 2024), the menu first asks which party you mean.
 - "Show data as a table" lists every number on the chart.
 
+## How Parliament works (card game)
+
+`learn.html` is a short card game, linked from the tab bar, that explains India's parliamentary system in five chapters: your vote, forming a government (with a build-a-majority mini-game using the real 2024 results), who's who, how a law is made, and holding the government to account. It has read cards, flip cards, quizzes and an ordering puzzle. Progress is saved in the browser.
+
+All its content is in `data/learn.js`, which explains the card types at the top. Each chapter lists the Wikipedia pages its facts were checked against.
+
 ## Run it
 
 It is a static site with no build step and no dependencies. Open `index.html` in a browser, or serve the folder:
@@ -29,6 +35,8 @@ https://gadharhub.github.io/A_bit_political/ (GitHub Pages, served from the repo
 | `index.html`, `style.css`, `app.js` | The page and the SVG chart |
 | `data/lok_sabha.js` | Seats, votes and vote share per election, generated from Wikipedia |
 | `data/mps.js` | MPs per party and Lok Sabha, generated from Wikipedia |
+| `learn.html`, `learn.css`, `learn.js` | The card game page and engine |
+| `data/learn.js` | The card game's chapters and cards |
 | `data/details.js` | Notable events per party and year, hand-written from Wikipedia, each citing its source page |
 | `scripts/extract_lok_sabha.py` | Regenerates `data/lok_sabha.js` from Wikipedia wikitext |
 | `scripts/extract_mps.py` | Regenerates `data/mps.js` from the rendered "List of members of the Nth Lok Sabha" pages (needs `beautifulsoup4` and `lxml`) |
