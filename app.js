@@ -3,6 +3,7 @@
 
   const DATA = window.LOK_SABHA;
   const DETAILS = window.ELECTION_DETAILS || {};
+  const MPS = window.LOK_SABHA_MPS || {};
   const SERIES = [
     { key: "CPI", name: "Communist Party of India", color: "var(--series-cpi)" },
     { key: "CPI(M)", name: "Communist Party of India (Marxist)", color: "var(--series-cpim)" },
@@ -10,7 +11,7 @@
   // Options offered when a marker is clicked. `ready: false` marks ones still to be built.
   const MENU_OPTIONS = [
     { id: "summary", label: "Election summary", ready: true },
-    { id: "mps", label: "MPs elected", ready: false },
+    { id: "mps", label: "MPs elected", ready: true },
     { id: "events", label: "Notable events", ready: false },
   ];
   const ANNOTATIONS = [{ year: 1964, label: "1964: CPI splits, CPI(M) formed" }];
@@ -157,23 +158,57 @@
     place(tooltip, scale.x(year), scale.y(Math.max(...ys)));
   }
 
+  // Markers of the other party close enough to be covered by this one's hit target.
+  function overlapping(series, row, cy) {
+    return SERIES.map((s) => {
+      const r = rowFor(s.key, row.year);
+      return r && Math.abs(scale.y(r.won) - cy) < 20 ? { series: s, row: r } : null;
+    }).filter(Boolean);
+  }
+
   function openMenu(series, row, group, cx, cy) {
     tooltip.hidden = true;
     const ch = chartEl.querySelector(".crosshair");
     if (ch) ch.setAttribute("visibility", "hidden");
     setActive(group);
-    menu.innerHTML = `<div class="menu-title"><strong>${series.key} · ${row.label}</strong><span>${row.won} seats won of ${row.contested} contested</span></div>`;
-    for (const opt of MENU_OPTIONS) {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.setAttribute("role", "menuitem");
-      b.innerHTML = opt.label + (opt.ready ? "" : '<span class="soon">coming soon</span>');
-      b.addEventListener("click", () => { closeMenu(); showDetails(opt.id, series, row); });
-      menu.appendChild(b);
-    }
-    menu.hidden = false;
-    place(menu, cx, cy);
-    menu.querySelector("button").focus();
+    const choices = overlapping(series, row, cy);
+    let current = choices.length > 1 ? null : { series, row };
+
+    const draw = () => {
+      menu.innerHTML = "";
+      const title = document.createElement("div");
+      title.className = "menu-title";
+      if (current) {
+        title.innerHTML = `<strong>${current.series.key} · ${current.row.label}</strong><span>${current.row.won} seats won of ${current.row.contested} contested</span>`;
+      } else {
+        title.innerHTML = `<strong>${row.label}</strong><span>These markers overlap. Which party?</span>`;
+      }
+      menu.appendChild(title);
+      if (!current) {
+        for (const c of choices) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.setAttribute("role", "menuitem");
+          b.innerHTML = `<span class="swatch" style="background:${c.series.color}"></span> ${c.series.key} <span class="soon">${c.row.won} seats</span>`;
+          b.addEventListener("click", (ev) => { ev.stopPropagation(); current = c; draw(); });
+          menu.appendChild(b);
+        }
+      } else {
+        for (const opt of MENU_OPTIONS) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.setAttribute("role", "menuitem");
+          b.innerHTML = opt.label + (opt.ready ? "" : '<span class="soon">coming soon</span>');
+          const pick = current;
+          b.addEventListener("click", () => { closeMenu(); showDetails(opt.id, pick.series, pick.row); });
+          menu.appendChild(b);
+        }
+      }
+      menu.hidden = false;
+      place(menu, cx, cy);
+      menu.querySelector("button").focus();
+    };
+    draw();
   }
 
   function closeMenu() {
@@ -204,10 +239,8 @@
         ["Vote share", row.voteShare == null ? "—" : row.voteShare + "%"],
       ];
       body = `<dl class="stats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
-    } else if (optionId === "mps" && extra.mps && extra.mps.length) {
-      body = `<table><thead><tr><th>MP</th><th>Constituency</th><th>State</th></tr></thead><tbody>${
-        extra.mps.map((p) => `<tr><td>${p.name}</td><td>${p.constituency || ""}</td><td>${p.state || ""}</td></tr>`).join("")
-      }</tbody></table>`;
+    } else if (optionId === "mps") {
+      body = renderMps(series, row);
     } else if (optionId === "events" && extra.events && extra.events.length) {
       body = `<ul>${extra.events.map((e) => `<li>${e}</li>`).join("")}</ul>`;
     } else {
@@ -218,6 +251,29 @@
     detailsEl.hidden = false;
     detailsEl.querySelector(".close").addEventListener("click", () => { detailsEl.hidden = true; });
     detailsEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function escapeHtml(str) {
+    return String(str).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  }
+
+  function renderMps(series, row) {
+    const list = ((MPS[series.key] || {})[row.lokSabha] || []).slice();
+    if (!list.length) {
+      return `<p class="placeholder">No MPs listed yet for this election (see <code>data/mps.js</code>).</p>`;
+    }
+    list.sort((a, b) => a.state.localeCompare(b.state) || a.constituency.localeCompare(b.constituency));
+    const general = list.filter((m) => !m.byElection).length;
+    const byCount = list.length - general;
+    let summary = `${general} MP${general === 1 ? "" : "s"} elected in the general election`;
+    if (byCount) summary += `, plus ${byCount} who won a by-election during the term`;
+    let warn = "";
+    if (general !== row.won) {
+      warn = `<p class="warn">Wikipedia's member list names ${general} ${series.key} MP${general === 1 ? "" : "s"} for this election, but the party's official tally is ${row.won}. The list may be incomplete or include members who changed party. Corrections go in <code>data/mps.js</code>.</p>`;
+    }
+    const rows = list.map((m) => `<tr><td>${escapeHtml(m.name)}${m.note ? ` <span class="note">(${escapeHtml(m.note)})</span>` : ""}</td><td>${escapeHtml(m.constituency)}</td><td>${escapeHtml(m.state)}</td></tr>`).join("");
+    return `<p class="summary">${summary}.</p>${warn}
+      <table class="mps"><thead><tr><th>MP</th><th>Constituency</th><th>State</th></tr></thead><tbody>${rows}</tbody></table>`;
   }
 
   function renderTable() {
