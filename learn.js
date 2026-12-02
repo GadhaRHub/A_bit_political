@@ -66,7 +66,7 @@
       disabled: unlocked ? false : "", onclick: () => startTest() },
       `<span class="chapter-num">${unlocked ? "Unlocked" : "🔒 Locked"}</span>
        <span class="chapter-title">Final test</span>
-       <span class="chapter-blurb">${test.length} new, harder questions on everything in the five chapters. No hints: answers are revealed at the end.</span>
+       <span class="chapter-blurb">${test.length} new, harder questions on everything in the ${core.length} chapters. No hints: answers are revealed at the end.</span>
        <span class="chapter-meta">${unlocked ? (t ? `Best score: ${t.best}/${test.length}` : "Ready when you are") : `Finish all ${core.length} chapters to unlock (${done}/${core.length})`}</span>`));
 
     if (core.some((c) => progress[c.id]) || progress.__test) {
@@ -131,7 +131,7 @@
       const nav = h("div", { class: "deck-nav" });
       nav.appendChild(h("button", { type: "button", class: "btn secondary", onclick: () => go(-1),
         disabled: state.index === 0 || state.test ? "" : false }, "Back"));
-      const gated = ["quiz", "order", "majority", "draw", "parliament"].includes(c.type) && !(state.index in state.answered);
+      const gated = ["quiz", "order", "majority", "draw", "parliament", "sort"].includes(c.type) && !(state.index in state.answered);
       nav.appendChild(h("button", { type: "button", class: "btn primary next", onclick: () => go(1), disabled: gated ? "" : false },
         state.index === cards.length - 1 ? (state.test ? "See results" : "Finish") : "Next"));
       deck.appendChild(nav);
@@ -302,6 +302,45 @@
       card.appendChild(total);
       card.appendChild(chips);
       card.appendChild(feedback);
+      draw();
+      return card;
+    },
+
+    // Sort statements into buckets (e.g. Lok Sabha / Rajya Sabha / Both); instant feedback per item.
+    sort(c, idx) {
+      const card = h("article", { class: "card sort" }, `<h2>${c.title}</h2><p>${c.body}</p>`);
+      const picks = (state.answered[idx] && state.answered[idx].picks) || {};
+      const list = h("ol", { class: "sort-list" });
+      const tally = h("p", { class: "sort-tally", "aria-live": "polite" });
+
+      function draw() {
+        list.innerHTML = "";
+        c.items.forEach((it, i) => {
+          const done = i in picks;
+          const ok = done && picks[i] === it.answer;
+          const li = h("li", { class: "sort-item" + (done ? (ok ? " ok" : " no") : "") });
+          li.appendChild(h("span", { class: "sort-text" }, it.text));
+          const btns = h("span", { class: "sort-btns", role: "group", "aria-label": "Which house" });
+          c.buckets.forEach((b, k) => {
+            const cls = "sort-btn" + (done && k === it.answer ? " right" : "") + (done && k === picks[i] && !ok ? " wrong" : "");
+            btns.appendChild(h("button", { type: "button", class: cls, disabled: done ? "" : false,
+              onclick: () => { picks[i] = k; draw(); } }, b));
+          });
+          li.appendChild(btns);
+          if (done && !ok) li.appendChild(h("span", { class: "sort-fix" }, `It's ${c.buckets[it.answer]}`));
+          list.appendChild(li);
+        });
+        const n = Object.keys(picks).length;
+        const right = c.items.filter((it, i) => picks[i] === it.answer).length;
+        tally.innerHTML = n < c.items.length
+          ? `${n} of ${c.items.length} sorted · ${right} right so far`
+          : `<span class="verdict ${right === c.items.length ? "ok" : ""}">${right} of ${c.items.length} right.</span> ${right === c.items.length ? "You know your houses." : "The ones you missed show the right house."}`;
+        if (n === c.items.length && !(idx in state.answered)) {
+          state.answered[idx] = { picks };
+          unlockNext();
+        }
+      }
+      card.append(list, tally);
       draw();
       return card;
     },

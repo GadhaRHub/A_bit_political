@@ -16,9 +16,9 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
 
 `learn.html` is a short card game, linked from the tab bar, that explains India's parliamentary system:
 
-- **Five chapters**: your vote, forming a government (with a build-a-majority mini-game using the real 2024 results), who's who, how a law is made, and holding the government to account. Read cards, flip cards, quizzes and an ordering puzzle.
+- **Seven chapters**: your vote, forming a government (with a build-a-majority mini-game using the real 2024 results), who's who, the Lok Sabha, the Rajya Sabha, how a law is made, and holding the government to account. Read cards, flip cards, quizzes, an ordering puzzle, and a "Lok Sabha, Rajya Sabha, or both?" sorting game with a side-by-side comparison of the two houses.
 - **Revision cards**: each finished chapter unlocks five flip cards in a side panel (below the game on phones).
-- **Final test**: unlocked after all five chapters. 12 new, harder questions, with answers and explanations shown at the end.
+- **Final test**: unlocked after all seven chapters. 15 new, harder questions, with answers and explanations shown at the end.
 The delimitation activities (draw the lines, the parliament game, share the seats) live on the Delimitation tab, using the same game engine in single-chapter mode (`<body data-chapter="delimitation">`), so this page stays about how Parliament works.
 
 Parliament game groupings: South (Andhra Pradesh, Karnataka, Kerala, Tamil Nadu, Telangana) vs the rest; Northeast, the Seven Sisters (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura), vs the rest; South vs UP + Bihar vs the rest; South vs UP + Bihar vs Northeast vs the rest.
