@@ -6,6 +6,7 @@
     ["votes.html", "Vote share"],
     ["states.html", "Seats by state"],
     ["members.html", "Members"],
+    ["changes.html", "What's changed"],
     ["delimitation.html", "Delimitation"],
     ["learn.html", "How Parliament works"],
   ];

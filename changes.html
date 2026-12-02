@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's changed in Parliament</title>
+  <link rel="stylesheet" href="style.css?v=202612021526">
+  <link rel="stylesheet" href="changes.css?v=202612021526">
+</head>
+<body>
+  <main class="viz-root">
+    <nav id="tabs"></nav>
+
+    <header>
+      <h1>What's changed</h1>
+      <p class="subtitle" id="sub"></p>
+    </header>
+
+    <section class="card">
+      <div class="tl-controls">
+        <div class="chips" id="chips" role="group" aria-label="Show"></div>
+        <input type="search" id="tl-q" placeholder="Search events" aria-label="Search events">
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+      <p class="empty" id="tl-empty" hidden>No events match.</p>
+    </section>
+
+    <footer>
+      Each event links to its source. The list is checked weekly: a scheduled refresh re-reads Wikipedia's member lists and
+      ministry page, and proposes new entries (by-elections, vacancies, party switches, ministry changes), which are reviewed
+      before they are published.
+    </footer>
+  </main>
+  <script src="nav.js?v=202612021526"></script>
+  <script src="data/changes.js?v=202612021526"></script>
+  <script src="changes.js?v=202612021526"></script>
+</body>
+</html>

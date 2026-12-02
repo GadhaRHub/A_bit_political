@@ -1680,7 +1680,7 @@ window.CURRENT = {
 "page": "N. K. Premachandran",
 "constituency": "Kollam",
 "state": "Kerala",
-"party": "Revolutionary Socialist Party (India)",
+"party": "Revolutionary Socialist Party",
 "note": ""
 },
 {
@@ -1984,7 +1984,7 @@ window.CURRENT = {
 "page": "Prataprao Jadhav",
 "constituency": "Buldhana",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2056,7 +2056,7 @@ window.CURRENT = {
 "page": "Sanjay Deshmukh",
 "constituency": "Yavatmal–Washim",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2064,7 +2064,7 @@ window.CURRENT = {
 "page": "Nagesh Bapurao Patil Ashtikar",
 "constituency": "Hingoli",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2080,7 +2080,7 @@ window.CURRENT = {
 "page": "Sanjay Haribhau Jadhav",
 "constituency": "Parbhani",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2096,7 +2096,7 @@ window.CURRENT = {
 "page": "Sandipanrao Bhumre",
 "constituency": "Aurangabad",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2136,7 +2136,7 @@ window.CURRENT = {
 "page": "Shrikant Shinde",
 "constituency": "Kalyan",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2144,7 +2144,7 @@ window.CURRENT = {
 "page": "Naresh Mhaske",
 "constituency": "Thane",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2160,7 +2160,7 @@ window.CURRENT = {
 "page": "Ravindra Waikar",
 "constituency": "Mumbai North West",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2168,7 +2168,7 @@ window.CURRENT = {
 "page": "Sanjay Dina Patil",
 "constituency": "Mumbai North East",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2208,7 +2208,7 @@ window.CURRENT = {
 "page": "Shrirang Barne",
 "constituency": "Maval",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2248,7 +2248,7 @@ window.CURRENT = {
 "page": "Bhausaheb Rajaram Wakchaure",
 "constituency": "Shirdi (SC)",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2264,7 +2264,7 @@ window.CURRENT = {
 "page": "Omprakash Rajenimbalkar",
 "constituency": "Osmanabad",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -2328,7 +2328,7 @@ window.CURRENT = {
 "page": "Dhairyasheel Sambhajirao Mane",
 "constituency": "Hatkanangle",
 "state": "Maharashtra",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "note": ""
 },
 {
@@ -3952,7 +3952,7 @@ window.CURRENT = {
 "page": "Anupriya Patel",
 "constituency": "Mirzapur",
 "state": "Uttar Pradesh",
-"party": "Apna Dal (Soneylal)",
+"party": "Apna Dal (Sonelal)",
 "note": ""
 },
 {
@@ -5135,7 +5135,7 @@ window.CURRENT = {
 "name": "Vinod Tawde",
 "page": "Vinod Tawde",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2026",
 "end": "02-Apr-2032"
 },
@@ -5143,7 +5143,7 @@ window.CURRENT = {
 "name": "Maya Ivnate",
 "page": "Maya Ivnate",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2026",
 "end": "02-Apr-2032"
 },
@@ -5151,7 +5151,7 @@ window.CURRENT = {
 "name": "Ashok Chavan",
 "page": "Ashok Chavan",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5159,7 +5159,7 @@ window.CURRENT = {
 "name": "Medha Kulkarni",
 "page": "Medha Vishram Kulkarni",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5167,7 +5167,7 @@ window.CURRENT = {
 "name": "Ajit Gopchade",
 "page": "Ajit Gopchade",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5175,7 +5175,7 @@ window.CURRENT = {
 "name": "Anil Bonde",
 "page": "Anil Bonde",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5183,7 +5183,7 @@ window.CURRENT = {
 "name": "Dhananjay Mahadik",
 "page": "Dhananjay Mahadik",
 "state": "Maharashtra",
-"party": "BJP",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5255,7 +5255,7 @@ window.CURRENT = {
 "name": "Ramdas Athawale",
 "page": "Ramdas Athawale",
 "state": "Maharashtra",
-"party": "Republican Party of India (A)",
+"party": "Republican Party of India (Athawale)",
 "start": "03-Apr-2026",
 "end": "02-Apr-2032"
 },
@@ -5287,7 +5287,7 @@ window.CURRENT = {
 "name": "James Sangma",
 "page": "James Sangma",
 "state": "Meghalaya",
-"party": "National People's Party (India)",
+"party": "National People's Party",
 "start": "22-Jun-2026",
 "end": "21-Jun-2032"
 },
@@ -5743,7 +5743,7 @@ window.CURRENT = {
 "name": "Dharmpal Singh",
 "page": "Dharmpal Singh",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5751,7 +5751,7 @@ window.CURRENT = {
 "name": "Radha Kant Ojha",
 "page": "Radha Kant Ojha",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5759,7 +5759,7 @@ window.CURRENT = {
 "name": "Prakash Pal",
 "page": "Prakash Pal",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5767,7 +5767,7 @@ window.CURRENT = {
 "name": "Vidyasagar Sonkar",
 "page": "Vidyasagar Sonkar",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5775,7 +5775,7 @@ window.CURRENT = {
 "name": "Gopi Krishna Pandey",
 "page": "Gopi Krishna Pandey",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5783,7 +5783,7 @@ window.CURRENT = {
 "name": "Priyanka Singh Rawat",
 "page": "Priyanka Singh Rawat",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5791,7 +5791,7 @@ window.CURRENT = {
 "name": "Ram Pratap Singh Chauhan",
 "page": "Ram Pratap Singh",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5799,7 +5799,7 @@ window.CURRENT = {
 "name": "Shruti Gangwar",
 "page": "Shruti Gangwar",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
 "end": "25-Nov-2032"
 },
@@ -5807,7 +5807,7 @@ window.CURRENT = {
 "name": "Sudhanshu Trivedi",
 "page": "Sudhanshu Trivedi",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5815,7 +5815,7 @@ window.CURRENT = {
 "name": "Sanjay Seth",
 "page": "Sanjay Seth (Uttar Pradesh politician)",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5823,7 +5823,7 @@ window.CURRENT = {
 "name": "Naveen Jain",
 "page": "Naveen Jain (politician)",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5831,7 +5831,7 @@ window.CURRENT = {
 "name": "Sadhana Singh",
 "page": "Sadhana Singh (politician)",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5839,7 +5839,7 @@ window.CURRENT = {
 "name": "Sangeeta Balwant",
 "page": "Sangeeta Balwant",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5847,7 +5847,7 @@ window.CURRENT = {
 "name": "Ratanjit Pratap Narain Singh",
 "page": "Ratanjit Pratap Narain Singh",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5855,7 +5855,7 @@ window.CURRENT = {
 "name": "Chaudhary Tejveer Singh",
 "page": "Chaudhary Tejveer Singh",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5863,7 +5863,7 @@ window.CURRENT = {
 "name": "Amarpal Maurya",
 "page": "Amarpal Maurya",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
 "end": "02-Apr-2030"
 },
@@ -5871,7 +5871,7 @@ window.CURRENT = {
 "name": "Laxmikant Bajpai",
 "page": "Laxmikant Bajpai",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5879,7 +5879,7 @@ window.CURRENT = {
 "name": "Radha Mohan Das Agarwal",
 "page": "Radha Mohan Das Agarwal",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5887,7 +5887,7 @@ window.CURRENT = {
 "name": "Surendra Singh Nagar",
 "page": "Surendra Singh Nagar",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5895,7 +5895,7 @@ window.CURRENT = {
 "name": "Sangeeta Yadav",
 "page": "Sangeeta Yadav",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5903,7 +5903,7 @@ window.CURRENT = {
 "name": "Darshana Singh",
 "page": "Darshana Singh",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5911,7 +5911,7 @@ window.CURRENT = {
 "name": "Baburam Nishad",
 "page": "Baburam Nishad",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5919,7 +5919,7 @@ window.CURRENT = {
 "name": "K. Laxman",
 "page": "K. Laxman",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -5927,7 +5927,7 @@ window.CURRENT = {
 "name": "Mithlesh Kumar",
 "page": "Mithlesh Kumar",
 "state": "Uttar Pradesh",
-"party": "Bharatiya Janta Party",
+"party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
 "end": "04-Jul-2028"
 },
@@ -6740,7 +6740,7 @@ window.CURRENT = {
 "name": "Prataprao Ganpatrao Jadhav",
 "page": "Prataprao Ganpatrao Jadhav",
 "rank": "Minister of State (Independent Charge)",
-"party": "Shiv Sena (2022–present)",
+"party": "Shiv Sena",
 "since": "10 June 2024",
 "portfolios": [
 "Minister of State (Independent Charge) of the Ministry of AYUSH",

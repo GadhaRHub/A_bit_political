@@ -15,6 +15,7 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
   - *Largest party*: each cell shows the party that won most seats in that state, coloured by party group, with the full result on hover.
   - The lists record members' party as Wikipedia does, which for recent Lok Sabhas can be their current party (e.g. TMC MPs who joined the NCPI in 2026). States keep their names from the time; only renames and spellings are merged.
 - **Members** (`members.html`): today's MPs and ministers, in three searchable lists: the **Lok Sabha** (sitting members, vacancies and by-election winners marked), the **Rajya Sabha**, and the **Union Council of Ministers** (rank, portfolios, party, and the house and seat each minister sits in). Filter by state or party; click a column to sort. Built by `scripts/extract_current.py` into `data/current.js` from Wikipedia's current member lists and the "Third Modi ministry" page.
+- **What's changed** (`changes.html`): a sourced timeline since the 2024 election (by-elections, vacancies, party switches, government and legislation), filterable by kind. Entries live in `data/changes.js`.
 - **Delimitation** (`delimitation.html`), as of 2 December 2026, in three sub-tabs:
   - *Theory*: what delimitation is, the 1976 freeze and its extension, the 2026 bills, and the debate.
   - *The game*: draw-the-lines, the parliament game, the state-by-state seat table and three check-yourself questions, with their own revision cards.
@@ -100,4 +101,10 @@ There is no published year-by-year party table for the Rajya Sabha, so `scripts/
 - members are counted on 1 August each year.
 
 Checked against today's official party position, the reconstruction matches BJP (117), INC (30), TMC, DMK, BJD, YSRCP, TDP, JD(U), AIADMK and RJD exactly, and the whole house to within three seats (247 vs 244 listed). Earlier years are less certain: yearly totals range from about 207 to 253 against an actual 216–250.
+
+### Weekly refresh
+
+`scripts/refresh.py` re-downloads Wikipedia's current Lok Sabha and Rajya Sabha lists and the ministry page, rebuilds `data/current.js`, and writes a report of what changed (members joining or leaving, party switches, vacancies, ministry changes) plus proposed timeline entries. It never publishes by itself: a scheduled task runs it every Monday morning (IST) and the changes are reviewed before being committed. After any data change, run `scripts/bump_version.py` so browsers load the new files.
+
+Member photos (`photos/`, `data/photos.js`) are the free-licensed lead images of each member's Wikipedia article, downloaded from Wikimedia Commons by `scripts/fetch_photos.py` with their author and licence; re-run it after the member lists change.
 

@@ -17,7 +17,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 from extract_mps import extract, party_any, grid, clean, article_of  # noqa: E402
 
 EXIT = re.compile(r"died|resign|disqualif|expelled|unseated", re.I)
-PARTY_RENAME = {"Independent (politician)": "Independent", "Trinamool Congress": "All India Trinamool Congress"}
+PARTY_RENAME = {
+    "Independent (politician)": "Independent", "Trinamool Congress": "All India Trinamool Congress",
+    "Bharatiya Janta Party": "Bharatiya Janata Party", "BJP": "Bharatiya Janata Party",  # misspelt link / bare abbreviation
+    "Shiv Sena (2022–present)": "Shiv Sena", "Republican Party of India (A)": "Republican Party of India (Athawale)",
+    "Apna Dal (Soneylal)": "Apna Dal (Sonelal)", "National People's Party (India)": "National People's Party",
+    "Revolutionary Socialist Party (India)": "Revolutionary Socialist Party",
+}
 
 
 def norm_name(n):
@@ -134,6 +140,7 @@ def ministers(path):
             ports = joined
             party = next((party_any(r[i]) for i in c_party if i < len(r) and party_any(r[i])), "")
             key = (rank, name)
+            party = PARTY_RENAME.get(party, party)
             p = people.setdefault(key, {"name": name, "page": article_of(r[c_min[0]]), "rank": rank, "party": party, "since": clean(r[c_took[0]].get_text(" ")), "portfolios": []})
             for port in ports:
                 if port not in p["portfolios"]:
