@@ -2,9 +2,9 @@
 (function () {
   const TABS = [
     ["index.html", "Home"],
-    ["seats.html", "Seats won"],
-    ["states.html", "Seats by state"],
+    ["seats.html", "Seats"],
     ["votes.html", "Vote share"],
+    ["states.html", "CPI & CPI(M) by state"],
     ["delimitation.html", "Delimitation"],
     ["learn.html", "How Parliament works"],
   ];

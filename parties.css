@@ -1,0 +1,51 @@
+.legend-wrap { flex-wrap: wrap; gap: 6px 14px !important; margin: 4px 0 10px !important; }
+.legend-wrap li b { color: var(--text-primary); margin-left: 2px; }
+.swatch.sq { border-radius: 2px; }
+.lg-line { display: inline-block; width: 18px; border-top: 3px solid; vertical-align: middle; }
+.lg-line.dash { border-top-style: dashed; }
+
+.pchart { width: 100%; }
+.pchart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pchart text { fill: var(--text-secondary); font-size: 12px; }
+.pchart text.small-tick { font-size: 11px; }
+.pchart .label { fill: var(--text-primary); font-size: 13px; font-weight: 600; }
+.pchart .gridline { stroke: var(--grid); stroke-width: 1; }
+.pchart .baseline { stroke: var(--axis); stroke-width: 1; }
+.pchart .majority-line { stroke: var(--text-secondary); stroke-width: 1; stroke-dasharray: 4 4; }
+.pchart .majority-label { font-size: 11px; fill: var(--text-secondary); }
+.pchart .series-line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.pchart .marker { stroke: var(--surface-1); stroke-width: 2; }
+.pchart .crosshair { stroke: var(--axis); stroke-width: 1; pointer-events: none; }
+.pcol { cursor: default; outline: none; }
+.pcol .phit { fill: transparent; }
+.pcol.on .phit, .pcol:focus-visible .phit { fill: var(--text-primary); fill-opacity: 0.06; }
+
+.ptip { min-width: 220px; max-width: 320px; }
+.ptip .tt-row { display: flex; align-items: center; gap: 6px; }
+.ptip .tt-row b { margin-left: auto; padding-left: 12px; font-variant-numeric: tabular-nums; }
+.ptip .tt-sub { font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
+.ptip .tt-note { color: var(--text-secondary); font-size: 11px; }
+
+.ptable table td, .ptable table th { white-space: nowrap; }
+.table-view { overflow-x: auto; }
+
+/* Rajya Sabha */
+.rs-wrap { position: relative; max-width: 620px; margin: 0 auto; }
+.rs-board { display: block; width: 100%; height: auto; }
+.rs-centre { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); text-align: center; line-height: 1.1; }
+.rs-centre b { display: block; font-size: 26px; }
+.rs-centre span { font-size: 12px; color: var(--text-secondary); }
+.rs-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
+.rs-group { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.rs-group h3 { font-size: 14px; margin: 0 0 6px; display: flex; justify-content: space-between; }
+.rs-group h3 span { font-variant-numeric: tabular-nums; }
+.rs-group ul { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.rs-group li { display: grid; grid-template-columns: 12px 1fr auto; gap: 6px; align-items: center; padding: 2px 0; }
+.rs-group li b { font-variant-numeric: tabular-nums; }
+.rs-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 8px 0; }
+.rs-tile { border: 1px solid var(--border); border-radius: 10px; padding: 14px; display: grid; grid-template-columns: 12px 1fr; gap: 2px 8px; align-items: center; }
+.rs-tile b { font-size: 26px; font-variant-numeric: tabular-nums; }
+.rs-tile span:last-child { grid-column: 2; font-size: 13px; color: var(--text-secondary); }
+.rs-note { font-size: 14px; }
+.pchart .halo { paint-order: stroke; stroke: var(--surface-1); stroke-width: 3px; }
+.lg-line.thin { border-top-width: 1px; border-color: var(--text-secondary); }

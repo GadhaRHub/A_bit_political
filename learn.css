@@ -108,8 +108,8 @@
 
 .meter { position: relative; display: flex; gap: 2px; height: 22px; border-radius: 6px; background: var(--grid); margin: 22px 0 6px; }
 .meter .seg { height: 100%; border-radius: 4px; transition: width 0.2s ease; }
-.meter .seg.lead { background: var(--series-cpi); }
-.meter .seg.partner { background: var(--series-cpi); opacity: 0.55; }
+.meter .seg.lead { background: var(--accent); }
+.meter .seg.partner { background: var(--accent); opacity: 0.55; }
 .meter .mark { position: absolute; top: -18px; bottom: -4px; width: 2px; background: var(--text-primary); transform: translateX(-1px); }
 .meter .mark span { position: absolute; top: -2px; left: 6px; font-size: 12px; font-weight: 700; }
 .meter-total { font-size: 14px !important; color: var(--text-secondary); }
@@ -120,7 +120,7 @@
   display: inline-flex; align-items: baseline; gap: 6px; font: inherit; font-size: 13px; padding: 7px 10px; border-radius: 8px; cursor: pointer;
   background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
 }
-.chip.on { border-color: var(--series-cpi); background: color-mix(in srgb, var(--series-cpi) 12%, transparent); }
+.chip.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .chip.on::before { content: "✓"; font-weight: 700; }
 .chip-seats { font-weight: 700; font-variant-numeric: tabular-nums; }
 .chip-bloc { font-size: 11px; color: var(--text-secondary); }
@@ -223,7 +223,7 @@ table.alloc .per-h span { font-weight: 400; }
 table.alloc .delta { color: var(--text-secondary); font-size: 12px; }
 table.alloc td.per { text-align: left; min-width: 190px; }
 .per-bar { position: relative; display: inline-block; vertical-align: middle; width: 90px; height: 8px; border-radius: 4px; background: var(--grid); margin-right: 6px; }
-.per-bar i { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--series-cpi); }
+.per-bar i { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--accent); }
 .per-bar em { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text-primary); }
 .per-num { font-size: 12px; }
 .per-num .under { color: var(--bad); }

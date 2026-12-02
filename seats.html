@@ -3,44 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CPI and CPI(M) in the Lok Sabha, 1951–2024</title>
+  <title>Seats in Parliament, by party</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="parties.css">
 </head>
-<body>
+<body data-page="seats">
   <main class="viz-root">
     <nav id="tabs"></nav>
 
     <header>
-      <h1>The Left in the Lok Sabha</h1>
-      <p class="subtitle">Seats won by the Communist Party of India (CPI) and the Communist Party of India (Marxist) in every general election, 1951–52 to 2024</p>
+      <h1>Seats in Parliament, by party</h1>
+      <p class="subtitle">Seats won by every party in Lok Sabha elections from 1951–52 to 2024, and the Rajya Sabha today.</p>
     </header>
 
-    <section class="card" aria-labelledby="chart-title">
-      <div class="card-head">
-        <h2 id="chart-title">Lok Sabha seats won</h2>
-        <ul class="legend" aria-label="Legend">
-          <li><span class="swatch" style="background: var(--series-cpi)"></span>CPI</li>
-          <li><span class="swatch" style="background: var(--series-cpim)"></span>CPI(M)</li>
-        </ul>
-      </div>
-      <p class="hint">Hover to compare. Click a marker for more about that election.</p>
-      <div id="chart" class="chart" data-metric="seats"></div>
-      <div id="tooltip" class="tooltip" role="status" hidden></div>
-      <div id="menu" class="menu" role="menu" hidden></div>
+    <div class="subtabs" role="tablist" aria-label="House">
+      <a href="#ls-all" role="tab" data-level="1" data-target="ls">Lok Sabha</a>
+      <a href="#rs-all" role="tab" data-level="1" data-target="rs">Rajya Sabha</a>
+    </div>
+    <div class="subtabs level2" role="tablist" aria-label="Which parties">
+      <a href="#ls-all" role="tab" data-level="2" data-target="ls-all">All parties</a>
+      <a href="#ls-left" role="tab" data-level="2" data-target="ls-left">CPI &amp; CPI(M)</a>
+      <a href="#ls-nda" role="tab" data-level="2" data-target="ls-nda">NDA &amp; BJP</a>
+      <a href="#ls-inc" role="tab" data-level="2" data-target="ls-inc">INC</a>
+    </div>
+
+    <section class="view" data-view="ls-all" hidden>
+      <section class="card">
+        <div class="card-head"><h2>All parties: Lok Sabha seats won</h2></div>
+        <p class="hint">Each column is one general election. Hover or tap a column to see every party.</p>
+        <div class="phost"></div>
+      </section>
+      <details class="card table-view"><summary>Show data as a table</summary><div class="ptable"></div></details>
+    </section>
+    <section class="view" data-view="ls-left" hidden>
+      <section class="card" aria-labelledby="chart-title">
+        <div class="card-head">
+          <h2 id="chart-title">Lok Sabha seats won: CPI and CPI(M)</h2>
+          <ul class="legend" aria-label="Legend">
+            <li><span class="swatch" style="background: var(--series-cpi)"></span>CPI</li>
+            <li><span class="swatch" style="background: var(--series-cpim)"></span>CPI(M)</li>
+          </ul>
+        </div>
+        <p class="hint">Hover to compare. Click a marker for the election summary, the MPs elected and notable events.</p>
+        <div id="chart" class="chart" data-metric="seats"></div>
+        <div id="tooltip" class="tooltip" role="status" hidden></div>
+        <div id="menu" class="menu" role="menu" hidden></div>
+      </section>
+      <section id="details" class="card details" aria-live="polite" hidden></section>
+      <details class="card table-view">
+        <summary>Show data as a table</summary>
+        <div id="table"></div>
+      </details>
+    </section>
+    <section class="view" data-view="ls-nda" hidden>
+      <section class="card">
+        <div class="card-head"><h2>NDA and BJP: Lok Sabha seats won</h2></div>
+        <p class="hint">The BJP was founded in 1980 by former members of the Bharatiya Jana Sangh, which had merged into the Janata Party in 1977. The NDA, the BJP-led alliance, has fought elections since 1998.</p>
+        <div class="phost"></div>
+      </section>
+      <details class="card table-view"><summary>Show data as a table</summary><div class="ptable"></div></details>
+    </section>
+    <section class="view" data-view="ls-inc" hidden>
+      <section class="card">
+        <div class="card-head"><h2>INC: Lok Sabha seats won</h2></div>
+        <p class="hint">Congress split in 1969 and 1978; the continuing party is listed as INC (R) in 1971–1977 and INC (Indira) in 1980–1991, and counted as INC here. Hover to see the name used.</p>
+        <div class="phost"></div>
+      </section>
+      <details class="card table-view"><summary>Show data as a table</summary><div class="ptable"></div></details>
+    </section>
+    <section class="view" data-view="rs-all" hidden>
+      <section class="card">
+        <div class="card-head"><h2>Rajya Sabha today: all parties</h2></div>
+        <p class="hint">The Rajya Sabha is renewed a third at a time every two years, so there is no single result per election. This is its make-up as of 2 December 2026.</p>
+        <div class="phost"></div>
+      </section>
+      
+    </section>
+    <section class="view" data-view="rs-left" hidden>
+      <section class="card">
+        <div class="card-head"><h2>Rajya Sabha today: CPI and CPI(M)</h2></div>
+        <p class="hint">Current members, as of 2 December 2026.</p>
+        <div class="phost"></div>
+      </section>
+      
+    </section>
+    <section class="view" data-view="rs-nda" hidden>
+      <section class="card">
+        <div class="card-head"><h2>Rajya Sabha today: NDA and BJP</h2></div>
+        <p class="hint">Current members, as of 2 December 2026.</p>
+        <div class="phost"></div>
+      </section>
+      
+    </section>
+    <section class="view" data-view="rs-inc" hidden>
+      <section class="card">
+        <div class="card-head"><h2>Rajya Sabha today: INC</h2></div>
+        <p class="hint">Current members, as of 2 December 2026.</p>
+        <div class="phost"></div>
+      </section>
+      
     </section>
 
-    <section id="details" class="card details" aria-live="polite" hidden></section>
-
-    <details class="card table-view">
-      <summary>Show data as a table</summary>
-      <div id="table"></div>
-    </details>
-
     <footer>
-      Source: Wikipedia,
-      <a href="https://en.wikipedia.org/wiki/Electoral_history_of_the_Communist_Party_of_India">Electoral history of the CPI</a> and
-      <a href="https://en.wikipedia.org/wiki/Electoral_history_of_the_Communist_Party_of_India_(Marxist)">Electoral history of the CPI(M)</a>,
-      citing Election Commission of India reports. MP lists: Wikipedia's "List of members of the Nth Lok Sabha" pages. The CPI(M) was formed in the 1964 split of the CPI, so its record starts in 1967.
+      All parties: Wikipedia's "YYYY Indian general election" pages (results tables), via <code>scripts/extract_all_parties.py</code>; vote shares are computed over all valid votes listed, including NOTA where shown.
+      NDA totals: Wikipedia, "National Democratic Alliance" (alliance totals vary between sources as membership changed).
+      CPI and CPI(M): Wikipedia, <a href="https://en.wikipedia.org/wiki/Electoral_history_of_the_Communist_Party_of_India">Electoral history of the CPI</a> and
+      <a href="https://en.wikipedia.org/wiki/Electoral_history_of_the_Communist_Party_of_India_(Marxist)">of the CPI(M)</a>, citing Election Commission of India reports.
+      Rajya Sabha: Wikipedia, "Rajya Sabha", party position table, as of 2 December 2026.
     </footer>
   </main>
 
@@ -48,6 +117,9 @@
   <script src="data/lok_sabha.js"></script>
   <script src="data/mps.js"></script>
   <script src="data/details.js"></script>
+  <script src="data/ls_parties.js"></script>
+  <script src="data/alliances.js"></script>
   <script src="app.js"></script>
+  <script src="parties.js"></script>
 </body>
 </html>
