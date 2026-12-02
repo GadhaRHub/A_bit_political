@@ -55,3 +55,34 @@ table.list td.empty a { color: inherit; font-weight: 600; }
 .role { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--border); margin-right: 4px; color: var(--text-secondary); }
 .role.min { border-color: var(--text-primary); color: var(--text-primary); }
 .link-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+
+/* Women & gender */
+.viz-root { --g-female: #ee7fac; --g-male: #257de0; --g-trans: #f2a600; --g-unknown: var(--grid); }
+@media (prefers-color-scheme: dark) { .viz-root { --g-female: #e24d8b; --g-male: #338ced; --g-trans: #d28e05; } }
+#gender-view .gh { font-size: 17px; margin: 4px 0 4px; }
+#gender-view .gh + .muted { margin: 0 0 12px; font-size: 13px; }
+.gsplits { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 22px; }
+.gsplit { border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.gsplit h3 { font-size: 15px; margin: 0 0 8px; display: flex; justify-content: space-between; }
+.gsplit h3 span { font-weight: 400; font-size: 12px; color: var(--text-secondary); }
+.gbar { display: flex; gap: 2px; height: 16px; border-radius: 4px; overflow: hidden; margin-bottom: 8px; }
+.small { font-size: 12px !important; }
+.lg-line { display: inline-block; width: 18px; border-top: 3px solid; vertical-align: middle; }
+.lg-line.dash { border-top-style: dashed; }
+.gchart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.gchart text { fill: var(--text-secondary); font-size: 12px; }
+.gchart .gridline { stroke: var(--grid); }
+.gchart .baseline { stroke: var(--axis); }
+.gchart .third { stroke: var(--text-secondary); stroke-dasharray: 2 4; }
+.gchart .third-label { font-size: 11px; }
+.gchart .gline { fill: none; stroke: var(--g-female); stroke-width: 2; }
+.gchart .gdot { fill: var(--g-female); stroke: var(--surface-1); stroke-width: 2; }
+.gchart .gdot.hollow { fill: var(--surface-1); stroke: var(--g-female); stroke-width: 1.5; }
+.gchart .glabel { fill: var(--text-primary); font-weight: 600; font-size: 13px; }
+.gchart .crosshair { stroke: var(--axis); pointer-events: none; }
+.gtip { padding: 8px 10px; min-width: 220px; pointer-events: none; }
+.gtip .tt-row { display: flex; justify-content: space-between; gap: 12px; }
+.gdetails { margin-top: 14px; }
+.gdetails summary { cursor: pointer; font-weight: 600; }
+.gtable { width: 100%; border-collapse: collapse; font-size: 13px; margin: 10px 0; }
+.gtable th, .gtable td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--border); }

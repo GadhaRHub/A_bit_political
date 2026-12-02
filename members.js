@@ -125,9 +125,18 @@
     }
   }
 
+  const genderView = document.getElementById("gender-view");
+  // The "Women & gender" tab appears only once its data file is published.
+  const genderTab = document.querySelector('.subtabs a[data-view="gender"]');
+  if (!window.GENDER && genderTab) genderTab.hidden = true;
   function route() {
-    view = ["ls", "rs", "ministers"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "ls";
-    for (const a of document.querySelectorAll(".subtabs a")) a.setAttribute("aria-selected", String(a.dataset.view === view));
+    const h = location.hash.slice(1);
+    for (const a of document.querySelectorAll(".subtabs a")) a.setAttribute("aria-selected", String(a.dataset.view === (h === "gender" ? "gender" : (["ls", "rs", "ministers"].includes(h) ? h : "ls"))));
+    const isGender = h === "gender" && !!window.GENDER;
+    genderView.hidden = !isGender;
+    for (const el of [summary, document.querySelector(".filters"), document.querySelector(".table-wrap"), notes]) el.hidden = isGender;
+    if (isGender) { window.renderGender(genderView); return; }
+    view = ["ls", "rs", "ministers"].includes(h) ? h : "ls";
     q.value = ""; sortKey = null; sortDir = 1;
     summary.innerHTML = VIEWS[view].summary();
     notes.innerHTML = VIEWS[view].notes();

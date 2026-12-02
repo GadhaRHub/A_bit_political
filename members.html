@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Current MPs and ministers</title>
-  <link rel="stylesheet" href="style.css?v=202612021526">
-  <link rel="stylesheet" href="members.css?v=202612021526">
+  <link rel="stylesheet" href="style.css?v=202612021529">
+  <link rel="stylesheet" href="members.css?v=202612021529">
 </head>
 <body>
   <main class="viz-root">
@@ -27,10 +27,12 @@
       <a href="#ls" role="tab" data-view="ls">Lok Sabha</a>
       <a href="#rs" role="tab" data-view="rs">Rajya Sabha</a>
       <a href="#ministers" role="tab" data-view="ministers">Ministers</a>
+      <a href="#gender" role="tab" data-view="gender">Women &amp; gender</a>
     </div>
 
     <section class="card">
       <div class="summary" id="summary"></div>
+      <div id="gender-view" hidden></div>
       <div class="filters">
         <input type="search" id="q" placeholder="Search name, constituency or portfolio" aria-label="Search">
         <select id="f-state" aria-label="State"></select>
@@ -51,9 +53,11 @@
     </footer>
   </main>
 
-  <script src="nav.js?v=202612021526"></script>
-  <script src="data/current.js?v=202612021526"></script>
-  <script src="data/photos.js?v=202612021526"></script>
-  <script src="members.js?v=202612021526"></script>
+  <script src="nav.js?v=202612021529"></script>
+  <script src="data/current.js?v=202612021529"></script>
+  <script src="data/photos.js?v=202612021529"></script>
+  <script src="data/gender.js?v=202612021529"></script>
+  <script src="gender.js?v=202612021529"></script>
+  <script src="members.js?v=202612021529"></script>
 </body>
 </html>
