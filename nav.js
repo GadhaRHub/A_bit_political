@@ -8,6 +8,7 @@
     ["states.html", "Seats by state"],
     ["members.html", "Members"],
     ["changes.html", "What's changed"],
+    ["promises.html", "Promises tracker"],
     ["delimitation.html", "Delimitation"],
   ];
   const nav = document.getElementById("tabs");

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promises tracker: BJP manifesto 2024</title>
+  <link rel="stylesheet" href="style.css?v=202612021538">
+  <link rel="stylesheet" href="promises.css?v=202612021538">
+</head>
+<body>
+  <main class="viz-root">
+    <nav id="tabs"></nav>
+
+    <header>
+      <h1>Promises tracker</h1>
+      <p class="subtitle" id="sub"></p>
+    </header>
+
+    <section class="card">
+      <h2>Where the 30 major promises stand</h2>
+      <p class="hint">Each promise gets one status, for whether the concrete step it names has happened. Click a status to show only those promises.</p>
+      <div class="pr-bar" id="bar" role="img"></div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by status"></div>
+    </section>
+
+    <section class="card">
+      <div class="tl-controls">
+        <label class="pr-pick">Section <select id="section"></select></label>
+        <input type="search" id="q" placeholder="Search promises" aria-label="Search promises">
+      </div>
+      <ol class="promises" id="list"></ol>
+      <p class="empty" id="empty" hidden>No promises match.</p>
+    </section>
+
+    <section class="card method">
+      <h2>How this is scored</h2>
+      <ul>
+        <li><b>The list</b> is the 30 "Major Promises" in the BJP's own launch document for its 2024 manifesto, <i>Modi Ki Guarantee Sankalp Patra</i> (<a id="src" target="_blank" rel="noopener">PDF</a>). The full manifesto has many more commitments; these are the ones the party chose to headline.</li>
+        <li><b>Statuses</b> record whether a step happened, not whether the policy is good or how well it works. There is no overall percentage: a "done" free-ration scheme and a "done" law are not the same size, so adding them up would mislead.</li>
+        <li><b>Not measurable</b> means the promise has no target or deadline that can be checked. <b>No evidence found</b> means we searched and found nothing; it is not proof that nothing happened.</li>
+        <li><b>Sources</b> are mostly government press releases (PIB) and news reports. Government figures are the government's own claims. For an independent tracker covering more promises, see <a href="https://manifestowatch.in" target="_blank" rel="noopener">Manifesto Watch</a>.</li>
+        <li>Spotted something out of date? Each card lists its sources so it can be checked and corrected.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="nav.js?v=202612021538"></script>
+  <script src="data/promises.js?v=202612021538"></script>
+  <script src="promises.js?v=202612021538"></script>
+</body>
+</html>
