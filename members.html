@@ -16,6 +16,13 @@
       <p class="subtitle" id="asof"></p>
     </header>
 
+    <section class="card who" aria-labelledby="who-title">
+      <h2 id="who-title">Who's in Parliament?</h2>
+      <p class="hint">Type a name to check whether they are a member of the current Lok Sabha or Rajya Sabha, or a minister.</p>
+      <input type="search" id="who" placeholder="e.g. Shashi Tharoor" aria-label="Search all members by name" autocomplete="off">
+      <div id="who-results" aria-live="polite"></div>
+    </section>
+
     <div class="subtabs" role="tablist" aria-label="Which list">
       <a href="#ls" role="tab" data-view="ls">Lok Sabha</a>
       <a href="#rs" role="tab" data-view="rs">Rajya Sabha</a>
@@ -38,12 +45,15 @@
       Source: Wikipedia, "List of members of the 18th Lok Sabha", "List of current members of the Rajya Sabha" and
       "Third Modi ministry" (the incumbent Union Council of Ministers), via <code>scripts/extract_current.py</code>.
       Parties are as Wikipedia lists them today, so members who have changed party since they were elected appear under
-      their new party. Ministers are matched to their house by name.
+      their new party. Ministers are matched to their house by name. Photos are the free-licensed lead images of each
+      member's Wikipedia article, hosted on Wikimedia Commons (<code>scripts/fetch_photos.py</code>); click a photo for its
+      author and licence. Members without a free photo show their initials.
     </footer>
   </main>
 
   <script src="nav.js?v=202612021451"></script>
   <script src="data/current.js?v=202612021451"></script>
+  <script src="data/photos.js"></script>
   <script src="members.js?v=202612021451"></script>
 </body>
 </html>

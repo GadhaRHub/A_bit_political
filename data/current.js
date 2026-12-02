@@ -5,6 +5,7 @@ window.CURRENT = {
 "lokSabha": [
 {
 "name": "Bishnu Pada Ray",
+"page": "Bishnu Pada Ray",
 "constituency": "Andaman and Nicobar Islands",
 "state": "Andaman and Nicobar Islands",
 "party": "Bharatiya Janata Party",
@@ -12,6 +13,7 @@ window.CURRENT = {
 },
 {
 "name": "Gumma Thanuja Rani",
+"page": "Gumma Thanuja Rani",
 "constituency": "Araku (ST)",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
@@ -19,6 +21,7 @@ window.CURRENT = {
 },
 {
 "name": "Kinjarapu Ram Mohan Naidu",
+"page": "Kinjarapu Ram Mohan Naidu",
 "constituency": "Srikakulam",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -26,6 +29,7 @@ window.CURRENT = {
 },
 {
 "name": "Appalanaidu Kalisetti",
+"page": "Appalanaidu Kalisetti",
 "constituency": "Vizianagaram",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -33,6 +37,7 @@ window.CURRENT = {
 },
 {
 "name": "Mathukumilli Bharat",
+"page": "Mathukumilli Bharat",
 "constituency": "Visakhapatnam",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -40,6 +45,7 @@ window.CURRENT = {
 },
 {
 "name": "C. M. Ramesh",
+"page": "C. M. Ramesh",
 "constituency": "Anakapalli",
 "state": "Andhra Pradesh",
 "party": "Bharatiya Janata Party",
@@ -47,6 +53,7 @@ window.CURRENT = {
 },
 {
 "name": "Tangella Uday Srinivas",
+"page": "Tangella Uday Srinivas",
 "constituency": "Kakinada",
 "state": "Andhra Pradesh",
 "party": "Janasena Party",
@@ -54,6 +61,7 @@ window.CURRENT = {
 },
 {
 "name": "Ganti Harish Madhur",
+"page": "Ganti Harish Madhur",
 "constituency": "Amalapuram (SC)",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -61,6 +69,7 @@ window.CURRENT = {
 },
 {
 "name": "Daggubati Purandeswari",
+"page": "Daggubati Purandeswari",
 "constituency": "Rajahmundry",
 "state": "Andhra Pradesh",
 "party": "Bharatiya Janata Party",
@@ -68,6 +77,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhupathi Raju Srinivasa Varma",
+"page": "Bhupathi Raju Srinivasa Varma",
 "constituency": "Narasapuram",
 "state": "Andhra Pradesh",
 "party": "Bharatiya Janata Party",
@@ -75,6 +85,7 @@ window.CURRENT = {
 },
 {
 "name": "Putta Mahesh Kumar",
+"page": "Putta Mahesh Kumar",
 "constituency": "Eluru",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -82,6 +93,7 @@ window.CURRENT = {
 },
 {
 "name": "Vallabhaneni Balashowry",
+"page": "Vallabhaneni Balashowry",
 "constituency": "Machilipatnam",
 "state": "Andhra Pradesh",
 "party": "Janasena Party",
@@ -89,6 +101,7 @@ window.CURRENT = {
 },
 {
 "name": "Kesineni Sivanath",
+"page": "Kesineni Sivanath",
 "constituency": "Vijayawada",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -96,6 +109,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandra Sekhar Pemmasani",
+"page": "Chandra Sekhar Pemmasani",
 "constituency": "Guntur",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -103,6 +117,7 @@ window.CURRENT = {
 },
 {
 "name": "Lavu Sri Krishna Devarayalu",
+"page": "Lavu Sri Krishna Devarayalu",
 "constituency": "Narasaraopet",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -110,6 +125,7 @@ window.CURRENT = {
 },
 {
 "name": "Krishna Prasad Tenneti",
+"page": "Krishna Prasad Tenneti",
 "constituency": "Bapatla (SC)",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -117,6 +133,7 @@ window.CURRENT = {
 },
 {
 "name": "Magunta Sreenivasulu Reddy",
+"page": "Magunta Sreenivasulu Reddy",
 "constituency": "Ongole",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -124,6 +141,7 @@ window.CURRENT = {
 },
 {
 "name": "Byreddy Shabari",
+"page": "Byreddy Shabari",
 "constituency": "Nandyal",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -131,6 +149,7 @@ window.CURRENT = {
 },
 {
 "name": "B. Nagaraju Panchalingala",
+"page": "Bastipati Nagaraju Panchalingala",
 "constituency": "Kurnool",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -138,6 +157,7 @@ window.CURRENT = {
 },
 {
 "name": "G. Lakshminarayana",
+"page": "G. Lakshminarayana",
 "constituency": "Anantapur",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -145,6 +165,7 @@ window.CURRENT = {
 },
 {
 "name": "B. K. Parthasarathi",
+"page": "B. K. Parthasarathi",
 "constituency": "Hindupur",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -152,6 +173,7 @@ window.CURRENT = {
 },
 {
 "name": "Y. S. Avinash Reddy",
+"page": "Y. S. Avinash Reddy",
 "constituency": "Kadapa",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
@@ -159,6 +181,7 @@ window.CURRENT = {
 },
 {
 "name": "Vemireddy Prabhakar Reddy",
+"page": "Vemireddy Prabhakar Reddy",
 "constituency": "Nellore",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -166,6 +189,7 @@ window.CURRENT = {
 },
 {
 "name": "Maddila Gurumoorthy",
+"page": "Maddila Gurumoorthy",
 "constituency": "Tirupati (SC)",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
@@ -173,6 +197,7 @@ window.CURRENT = {
 },
 {
 "name": "P. V. Midhun Reddy",
+"page": "P. V. Midhun Reddy",
 "constituency": "Rajampet",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
@@ -180,6 +205,7 @@ window.CURRENT = {
 },
 {
 "name": "Daggumalla Prasada Rao",
+"page": "Daggumalla Prasada Rao",
 "constituency": "Chittoor (SC)",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
@@ -187,6 +213,7 @@ window.CURRENT = {
 },
 {
 "name": "Kiren Rijiju",
+"page": "Kiren Rijiju",
 "constituency": "Arunachal West",
 "state": "Arunachal Pradesh",
 "party": "Bharatiya Janata Party",
@@ -194,6 +221,7 @@ window.CURRENT = {
 },
 {
 "name": "Tapir Gao",
+"page": "Tapir Gao",
 "constituency": "Arunachal East",
 "state": "Arunachal Pradesh",
 "party": "Bharatiya Janata Party",
@@ -201,6 +229,7 @@ window.CURRENT = {
 },
 {
 "name": "Joyanta Basumatary",
+"page": "Joyanta Basumatary",
 "constituency": "Kokrajhar (ST)",
 "state": "Assam",
 "party": "United People's Party Liberal",
@@ -208,6 +237,7 @@ window.CURRENT = {
 },
 {
 "name": "Rakibul Hussain",
+"page": "Rakibul Hussain",
 "constituency": "Dhubri",
 "state": "Assam",
 "party": "Indian National Congress",
@@ -215,6 +245,7 @@ window.CURRENT = {
 },
 {
 "name": "Phani Bhusan Choudhury",
+"page": "Phani Bhusan Choudhury",
 "constituency": "Barpeta",
 "state": "Assam",
 "party": "Asom Gana Parishad",
@@ -222,6 +253,7 @@ window.CURRENT = {
 },
 {
 "name": "Dilip Saikia",
+"page": "Dilip Saikia",
 "constituency": "Darrang–Udalguri",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -229,6 +261,7 @@ window.CURRENT = {
 },
 {
 "name": "Bijuli Kalita Medhi",
+"page": "Bijuli Kalita Medhi",
 "constituency": "Guwahati",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -236,6 +269,7 @@ window.CURRENT = {
 },
 {
 "name": "Amarsing Tisso",
+"page": "Amarsing Tisso",
 "constituency": "Diphu (ST)",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -243,6 +277,7 @@ window.CURRENT = {
 },
 {
 "name": "Kripanath Mallah",
+"page": "Kripanath Mallah",
 "constituency": "Karimganj",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -250,6 +285,7 @@ window.CURRENT = {
 },
 {
 "name": "Parimal Suklabaidya",
+"page": "Parimal Suklabaidya",
 "constituency": "Silchar (SC)",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -257,6 +293,7 @@ window.CURRENT = {
 },
 {
 "name": "Devasish Sharma",
+"page": "Devasish Sharma",
 "constituency": "Nagaon",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -264,6 +301,7 @@ window.CURRENT = {
 },
 {
 "name": "Kamakhya Prasad Tasa",
+"page": "Kamakhya Prasad Tasa",
 "constituency": "Kaziranga",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -271,6 +309,7 @@ window.CURRENT = {
 },
 {
 "name": "Ranjit Dutta",
+"page": "Ranjit Dutta",
 "constituency": "Sonitpur",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -278,6 +317,7 @@ window.CURRENT = {
 },
 {
 "name": "Pradan Baruah",
+"page": "Pradan Baruah",
 "constituency": "Lakhimpur",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -285,6 +325,7 @@ window.CURRENT = {
 },
 {
 "name": "Sarbananda Sonowal",
+"page": "Sarbananda Sonowal",
 "constituency": "Dibrugarh",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
@@ -292,6 +333,7 @@ window.CURRENT = {
 },
 {
 "name": "Gaurav Gogoi",
+"page": "Gaurav Gogoi",
 "constituency": "Jorhat",
 "state": "Assam",
 "party": "Indian National Congress",
@@ -299,6 +341,7 @@ window.CURRENT = {
 },
 {
 "name": "Sunil Kushwaha",
+"page": "Sunil Kumar Kushwaha",
 "constituency": "Valmiki Nagar",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -306,6 +349,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Jaiswal",
+"page": "Sanjay Jaiswal",
 "constituency": "Paschim Champaran",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -313,6 +357,7 @@ window.CURRENT = {
 },
 {
 "name": "Radha Mohan Singh",
+"page": "Radha Mohan Singh",
 "constituency": "Purvi Champaran",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -320,6 +365,7 @@ window.CURRENT = {
 },
 {
 "name": "Lovely Anand",
+"page": "Lovely Anand",
 "constituency": "Sheohar",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -327,6 +373,7 @@ window.CURRENT = {
 },
 {
 "name": "Devesh Chandra Thakur",
+"page": "Devesh Chandra Thakur",
 "constituency": "Sitamarhi",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -334,6 +381,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashok Kumar Yadav",
+"page": "Ashok Kumar Yadav",
 "constituency": "Madhubani",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -341,6 +389,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramprit Mandal",
+"page": "Ramprit Mandal",
 "constituency": "Jhanjharpur",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -348,6 +397,7 @@ window.CURRENT = {
 },
 {
 "name": "Dileshwar Kamait",
+"page": "Dileshwar Kamait",
 "constituency": "Supaul",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -355,6 +405,7 @@ window.CURRENT = {
 },
 {
 "name": "Pradeep Kumar Singh",
+"page": "Pradeep Kumar Singh",
 "constituency": "Araria",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -362,6 +413,7 @@ window.CURRENT = {
 },
 {
 "name": "Mohammad Jawed",
+"page": "Mohammad Jawed",
 "constituency": "Kishanganj",
 "state": "Bihar",
 "party": "Indian National Congress",
@@ -369,6 +421,7 @@ window.CURRENT = {
 },
 {
 "name": "Tariq Anwar",
+"page": "Tariq Anwar (politician)",
 "constituency": "Katihar",
 "state": "Bihar",
 "party": "Indian National Congress",
@@ -376,6 +429,7 @@ window.CURRENT = {
 },
 {
 "name": "Pappu Yadav",
+"page": "Pappu Yadav",
 "constituency": "Purnia",
 "state": "Bihar",
 "party": "Independent",
@@ -383,6 +437,7 @@ window.CURRENT = {
 },
 {
 "name": "Dinesh Chandra Yadav",
+"page": "Dinesh Chandra Yadav (Indian politician)",
 "constituency": "Madhepura",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -390,6 +445,7 @@ window.CURRENT = {
 },
 {
 "name": "Gopal Jee Thakur",
+"page": "Gopal Jee Thakur",
 "constituency": "Darbhanga",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -397,6 +453,7 @@ window.CURRENT = {
 },
 {
 "name": "Raj Bhushan Choudhary",
+"page": "Raj Bhushan Choudhary",
 "constituency": "Muzaffarpur",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -404,6 +461,7 @@ window.CURRENT = {
 },
 {
 "name": "Veena Devi",
+"page": "Veena Devi",
 "constituency": "Vaishali",
 "state": "Bihar",
 "party": "Lok Janshakti Party (Ram Vilas)",
@@ -411,6 +469,7 @@ window.CURRENT = {
 },
 {
 "name": "Alok Kumar Suman",
+"page": "Alok Kumar Suman",
 "constituency": "Gopalganj (SC)",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -418,6 +477,7 @@ window.CURRENT = {
 },
 {
 "name": "Vijay Lakshmi Kushwaha",
+"page": "Vijaylakshmi Devi",
 "constituency": "Siwan",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -425,6 +485,7 @@ window.CURRENT = {
 },
 {
 "name": "Janardan Singh Sigriwal",
+"page": "Janardan Singh Sigriwal",
 "constituency": "Maharajganj",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -432,6 +493,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajiv Pratap Rudy",
+"page": "Rajiv Pratap Rudy",
 "constituency": "Saran",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -439,6 +501,7 @@ window.CURRENT = {
 },
 {
 "name": "Chirag Paswan",
+"page": "Chirag Paswan",
 "constituency": "Hajipur (SC)",
 "state": "Bihar",
 "party": "Lok Janshakti Party (Ram Vilas)",
@@ -446,6 +509,7 @@ window.CURRENT = {
 },
 {
 "name": "Nityanand Rai",
+"page": "Nityanand Rai",
 "constituency": "Ujiarpur",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -453,6 +517,7 @@ window.CURRENT = {
 },
 {
 "name": "Shambhavi Choudhary",
+"page": "Shambhavi Choudhary",
 "constituency": "Samastipur (SC)",
 "state": "Bihar",
 "party": "Lok Janshakti Party (Ram Vilas)",
@@ -460,6 +525,7 @@ window.CURRENT = {
 },
 {
 "name": "Giriraj Singh",
+"page": "Giriraj Singh",
 "constituency": "Begusarai",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -467,6 +533,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajesh Verma",
+"page": "Rajesh Verma (Khagaria politician)",
 "constituency": "Khagaria",
 "state": "Bihar",
 "party": "Lok Janshakti Party (Ram Vilas)",
@@ -474,6 +541,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajay Kumar Mandal",
+"page": "Ajay Kumar Mandal",
 "constituency": "Bhagalpur",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -481,6 +549,7 @@ window.CURRENT = {
 },
 {
 "name": "Giridhari Yadav",
+"page": "Giridhari Yadav",
 "constituency": "Banka",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -488,6 +557,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajiv Ranjan Singh",
+"page": "Rajiv Ranjan Singh",
 "constituency": "Munger",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -495,6 +565,7 @@ window.CURRENT = {
 },
 {
 "name": "Kaushalendra Kumar",
+"page": "Kaushalendra Kumar",
 "constituency": "Nalanda",
 "state": "Bihar",
 "party": "Janata Dal (United)",
@@ -502,6 +573,7 @@ window.CURRENT = {
 },
 {
 "name": "Ravi Shankar Prasad",
+"page": "Ravi Shankar Prasad",
 "constituency": "Patna Sahib",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -509,6 +581,7 @@ window.CURRENT = {
 },
 {
 "name": "Misa Bharti",
+"page": "Misa Bharti",
 "constituency": "Pataliputra",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
@@ -516,6 +589,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudama Prasad",
+"page": "Sudama Prasad",
 "constituency": "Arrah",
 "state": "Bihar",
 "party": "Communist Party of India (Marxist-Leninist) Liberation",
@@ -523,6 +597,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudhakar Singh",
+"page": "Sudhakar Singh (Bihar politician)",
 "constituency": "Buxar",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
@@ -530,6 +605,7 @@ window.CURRENT = {
 },
 {
 "name": "Manoj Kumar",
+"page": "Manoj Kumar (Sasaram politician)",
 "constituency": "Sasaram (SC)",
 "state": "Bihar",
 "party": "Indian National Congress",
@@ -537,6 +613,7 @@ window.CURRENT = {
 },
 {
 "name": "Raja Ram Kushwaha",
+"page": "Raja Ram Singh Kushwaha",
 "constituency": "Karakat",
 "state": "Bihar",
 "party": "Communist Party of India (Marxist-Leninist) Liberation",
@@ -544,6 +621,7 @@ window.CURRENT = {
 },
 {
 "name": "Surendra Prasad Yadav",
+"page": "Surendra Prasad Yadav",
 "constituency": "Jahanabad",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
@@ -551,6 +629,7 @@ window.CURRENT = {
 },
 {
 "name": "Abhay Kushwaha",
+"page": "Abhay Kumar Sinha",
 "constituency": "Aurangabad",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
@@ -558,6 +637,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitan Ram Manjhi",
+"page": "Jitan Ram Manjhi",
 "constituency": "Gaya (SC)",
 "state": "Bihar",
 "party": "Hindustani Awam Morcha",
@@ -565,6 +645,7 @@ window.CURRENT = {
 },
 {
 "name": "Vivek Thakur",
+"page": "Vivek Thakur",
 "constituency": "Nawada",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
@@ -572,6 +653,7 @@ window.CURRENT = {
 },
 {
 "name": "Arun Bharti",
+"page": "Arun Bharti",
 "constituency": "Jamui (SC)",
 "state": "Bihar",
 "party": "Lok Janshakti Party (Ram Vilas)",
@@ -579,6 +661,7 @@ window.CURRENT = {
 },
 {
 "name": "Manish Tewari",
+"page": "Manish Tewari",
 "constituency": "Chandigarh",
 "state": "Chandigarh",
 "party": "Indian National Congress",
@@ -586,6 +669,7 @@ window.CURRENT = {
 },
 {
 "name": "Chintamani Maharaj",
+"page": "Chintamani Maharaj",
 "constituency": "Sarguja (ST)",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -593,6 +677,7 @@ window.CURRENT = {
 },
 {
 "name": "Radheshyam Rathiya",
+"page": "Radheshyam Rathiya",
 "constituency": "Raigarh (ST)",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -600,6 +685,7 @@ window.CURRENT = {
 },
 {
 "name": "Kamlesh Jangde",
+"page": "Kamlesh Jangde",
 "constituency": "Janjgir–Champa (SC)",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -607,6 +693,7 @@ window.CURRENT = {
 },
 {
 "name": "Jyotsna Mahant",
+"page": "Jyotsna Mahant",
 "constituency": "Korba",
 "state": "Chhattisgarh",
 "party": "Indian National Congress",
@@ -614,6 +701,7 @@ window.CURRENT = {
 },
 {
 "name": "Tokhan Sahu",
+"page": "Tokhan Sahu",
 "constituency": "Bilaspur",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -621,6 +709,7 @@ window.CURRENT = {
 },
 {
 "name": "Santosh Pandey",
+"page": "Santosh Pandey (Chhattisgarh politician)",
 "constituency": "Rajnandgaon",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -628,6 +717,7 @@ window.CURRENT = {
 },
 {
 "name": "Vijay Baghel",
+"page": "Vijay Baghel",
 "constituency": "Durg",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -635,6 +725,7 @@ window.CURRENT = {
 },
 {
 "name": "Brijmohan Agrawal",
+"page": "Brijmohan Agrawal",
 "constituency": "Raipur",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -642,6 +733,7 @@ window.CURRENT = {
 },
 {
 "name": "Rupkumari Choudhary",
+"page": "Rupkumari Choudhary",
 "constituency": "Mahasamund",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -649,6 +741,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahesh Kashyap",
+"page": "Mahesh Kashyap",
 "constituency": "Bastar (ST)",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -656,6 +749,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhojraj Nag",
+"page": "Bhojraj Nag",
 "constituency": "Kanker (ST)",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
@@ -663,6 +757,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalaben Delkar",
+"page": "Kalaben Delkar",
 "constituency": "Dadra and Nagar Haveli (ST)",
 "state": "Dadra and Nagar Haveli and Daman and Diu",
 "party": "Bharatiya Janata Party",
@@ -670,6 +765,7 @@ window.CURRENT = {
 },
 {
 "name": "Umeshbhai Patel",
+"page": "Umeshbhai Patel",
 "constituency": "Daman and Diu",
 "state": "Dadra and Nagar Haveli and Daman and Diu",
 "party": "Independent",
@@ -677,6 +773,7 @@ window.CURRENT = {
 },
 {
 "name": "Praveen Khandelwal",
+"page": "Praveen Khandelwal",
 "constituency": "Chandni Chowk",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -684,6 +781,7 @@ window.CURRENT = {
 },
 {
 "name": "Manoj Tiwari",
+"page": "Manoj Tiwari (Delhi politician)",
 "constituency": "North East Delhi",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -691,6 +789,7 @@ window.CURRENT = {
 },
 {
 "name": "Harsh Malhotra",
+"page": "Harsh Malhotra",
 "constituency": "East Delhi",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -698,6 +797,7 @@ window.CURRENT = {
 },
 {
 "name": "Bansuri Swaraj",
+"page": "Bansuri Swaraj",
 "constituency": "New Delhi",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -705,6 +805,7 @@ window.CURRENT = {
 },
 {
 "name": "Yogender Chandoliya",
+"page": "Yogender Chandoliya",
 "constituency": "North West Delhi (SC)",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -712,6 +813,7 @@ window.CURRENT = {
 },
 {
 "name": "Kamaljeet Sehrawat",
+"page": "Kamaljeet Sehrawat",
 "constituency": "West Delhi",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -719,6 +821,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramvir Singh Bidhuri",
+"page": "Ramvir Singh Bidhuri",
 "constituency": "South Delhi",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
@@ -726,6 +829,7 @@ window.CURRENT = {
 },
 {
 "name": "Shripad Naik",
+"page": "Shripad Naik",
 "constituency": "North Goa",
 "state": "Goa",
 "party": "Bharatiya Janata Party",
@@ -733,6 +837,7 @@ window.CURRENT = {
 },
 {
 "name": "Viriato Fernandes",
+"page": "Viriato Fernandes",
 "constituency": "South Goa",
 "state": "Goa",
 "party": "Indian National Congress",
@@ -740,6 +845,7 @@ window.CURRENT = {
 },
 {
 "name": "Vinodbhai Chavda",
+"page": "Vinodbhai Chavda",
 "constituency": "Kachchh (SC)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -747,6 +853,7 @@ window.CURRENT = {
 },
 {
 "name": "Geniben Thakor",
+"page": "Geniben Thakor",
 "constituency": "Banaskantha",
 "state": "Gujarat",
 "party": "Indian National Congress",
@@ -754,6 +861,7 @@ window.CURRENT = {
 },
 {
 "name": "Bharatsinhji Dabhi",
+"page": "Bharatsinhji Dabhi",
 "constituency": "Patan",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -761,6 +869,7 @@ window.CURRENT = {
 },
 {
 "name": "Haribhai Patel",
+"page": "Haribhai Patel",
 "constituency": "Mahesana",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -768,6 +877,7 @@ window.CURRENT = {
 },
 {
 "name": "Shobhanaben Baraiya",
+"page": "Shobhanaben Baraiya",
 "constituency": "Sabarkantha",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -775,6 +885,7 @@ window.CURRENT = {
 },
 {
 "name": "Amit Shah",
+"page": "Amit Shah",
 "constituency": "Gandhinagar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -782,6 +893,7 @@ window.CURRENT = {
 },
 {
 "name": "Hasmukh Patel",
+"page": "Hasmukh Patel (politician)",
 "constituency": "Ahmedabad East",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -789,6 +901,7 @@ window.CURRENT = {
 },
 {
 "name": "Dineshbhai Makwana",
+"page": "Dineshbhai Makwana",
 "constituency": "Ahmedabad West (SC)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -796,6 +909,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandubhai Shihora",
+"page": "Chandubhai Shihora",
 "constituency": "Surendranagar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -803,6 +917,7 @@ window.CURRENT = {
 },
 {
 "name": "Parshottam Rupala",
+"page": "Parshottam Rupala",
 "constituency": "Rajkot",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -810,6 +925,7 @@ window.CURRENT = {
 },
 {
 "name": "Mansukh Mandaviya",
+"page": "Mansukh Mandaviya",
 "constituency": "Porbandar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -817,6 +933,7 @@ window.CURRENT = {
 },
 {
 "name": "Poonamben Maadam",
+"page": "Poonamben Maadam",
 "constituency": "Jamnagar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -824,6 +941,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajesh Chudasama",
+"page": "Rajesh Chudasama",
 "constituency": "Junagadh",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -831,6 +949,7 @@ window.CURRENT = {
 },
 {
 "name": "Bharatbhai Sutariya",
+"page": "Bharatbhai Sutariya",
 "constituency": "Amreli",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -838,6 +957,7 @@ window.CURRENT = {
 },
 {
 "name": "Nimuben Bambhaniya",
+"page": "Nimuben Bambhaniya",
 "constituency": "Bhavnagar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -845,6 +965,7 @@ window.CURRENT = {
 },
 {
 "name": "Mitesh Patel",
+"page": "Mitesh Rameshbhai Patel",
 "constituency": "Anand",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -852,6 +973,7 @@ window.CURRENT = {
 },
 {
 "name": "Devusinh Chauhan",
+"page": "Devusinh Jesingbhai Chauhan",
 "constituency": "Kheda",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -859,6 +981,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajpalsinh Jadav",
+"page": "Rajpalsinh Jadav",
 "constituency": "Panchmahal",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -866,6 +989,7 @@ window.CURRENT = {
 },
 {
 "name": "Jasvantsinh Bhabhor",
+"page": "Jasvantsinh Bhabhor",
 "constituency": "Dahod (ST)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -873,6 +997,7 @@ window.CURRENT = {
 },
 {
 "name": "Hemang Joshi",
+"page": "Hemang Joshi",
 "constituency": "Vadodara",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -880,6 +1005,7 @@ window.CURRENT = {
 },
 {
 "name": "Jashubhai Rathva",
+"page": "Jashubhai Rathva",
 "constituency": "Chhota Udaipur (ST)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -887,6 +1013,7 @@ window.CURRENT = {
 },
 {
 "name": "Mansukhbhai Vasava",
+"page": "Mansukhbhai Vasava",
 "constituency": "Bharuch",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -894,6 +1021,7 @@ window.CURRENT = {
 },
 {
 "name": "Parbhubhai Vasava",
+"page": "Parbhubhai Vasava",
 "constituency": "Bardoli (ST)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -901,6 +1029,7 @@ window.CURRENT = {
 },
 {
 "name": "Mukesh Dalal",
+"page": "Mukesh Dalal",
 "constituency": "Surat",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -908,6 +1037,7 @@ window.CURRENT = {
 },
 {
 "name": "C. R. Patil",
+"page": "C. R. Patil",
 "constituency": "Navsari",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -915,6 +1045,7 @@ window.CURRENT = {
 },
 {
 "name": "Dhavalbhai Patel",
+"page": "Dhavalbhai Patel",
 "constituency": "Valsad (ST)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
@@ -922,6 +1053,7 @@ window.CURRENT = {
 },
 {
 "name": "Varun Chaudhary",
+"page": "Varun Chaudhary",
 "constituency": "Ambala (SC)",
 "state": "Haryana",
 "party": "Indian National Congress",
@@ -929,6 +1061,7 @@ window.CURRENT = {
 },
 {
 "name": "Naveen Jindal",
+"page": "Naveen Jindal",
 "constituency": "Kurukshetra",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
@@ -936,6 +1069,7 @@ window.CURRENT = {
 },
 {
 "name": "Selja Kumari",
+"page": "Selja Kumari",
 "constituency": "Sirsa (SC)",
 "state": "Haryana",
 "party": "Indian National Congress",
@@ -943,6 +1077,7 @@ window.CURRENT = {
 },
 {
 "name": "Jai Parkash",
+"page": "Jai Parkash",
 "constituency": "Hisar",
 "state": "Haryana",
 "party": "Indian National Congress",
@@ -950,6 +1085,7 @@ window.CURRENT = {
 },
 {
 "name": "Manohar Lal Khattar",
+"page": "Manohar Lal Khattar",
 "constituency": "Karnal",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
@@ -957,6 +1093,7 @@ window.CURRENT = {
 },
 {
 "name": "Satpal Brahamchari",
+"page": "Satpal Brahamchari",
 "constituency": "Sonipat",
 "state": "Haryana",
 "party": "Indian National Congress",
@@ -964,6 +1101,7 @@ window.CURRENT = {
 },
 {
 "name": "Deepender Singh Hooda",
+"page": "Deepender Singh Hooda",
 "constituency": "Rohtak",
 "state": "Haryana",
 "party": "Indian National Congress",
@@ -971,6 +1109,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharambir Singh Chaudhary",
+"page": "Dharambir Singh Chaudhary",
 "constituency": "Bhiwani–Mahendragarh",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
@@ -978,6 +1117,7 @@ window.CURRENT = {
 },
 {
 "name": "Rao Inderjit Singh",
+"page": "Rao Inderjit Singh",
 "constituency": "Gurgaon",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
@@ -985,6 +1125,7 @@ window.CURRENT = {
 },
 {
 "name": "Krishan Pal Gurjar",
+"page": "Krishan Pal Gurjar",
 "constituency": "Faridabad",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
@@ -992,6 +1133,7 @@ window.CURRENT = {
 },
 {
 "name": "Kangana Ranaut",
+"page": "Kangana Ranaut",
 "constituency": "Mandi",
 "state": "Himachal Pradesh",
 "party": "Bharatiya Janata Party",
@@ -999,6 +1141,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajeev Bhardwaj",
+"page": "Rajeev Bhardwaj",
 "constituency": "Kangra",
 "state": "Himachal Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1006,6 +1149,7 @@ window.CURRENT = {
 },
 {
 "name": "Anurag Thakur",
+"page": "Anurag Thakur",
 "constituency": "Hamirpur",
 "state": "Himachal Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1013,6 +1157,7 @@ window.CURRENT = {
 },
 {
 "name": "Suresh Kumar Kashyap",
+"page": "Suresh Kumar Kashyap",
 "constituency": "Shimla (SC)",
 "state": "Himachal Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1020,6 +1165,7 @@ window.CURRENT = {
 },
 {
 "name": "Sheikh Abdul Rashid",
+"page": "Sheikh Abdul Rashid",
 "constituency": "Baramulla",
 "state": "Jammu and Kashmir",
 "party": "Jammu and Kashmir Awami Ittehad Party",
@@ -1027,6 +1173,7 @@ window.CURRENT = {
 },
 {
 "name": "Aga Syed Ruhullah Mehdi",
+"page": "Aga Syed Ruhullah Mehdi",
 "constituency": "Srinagar",
 "state": "Jammu and Kashmir",
 "party": "Jammu & Kashmir National Conference",
@@ -1034,6 +1181,7 @@ window.CURRENT = {
 },
 {
 "name": "Mian Altaf Ahmed Larvi",
+"page": "Mian Altaf Ahmed Larvi",
 "constituency": "Anantnag–Rajouri",
 "state": "Jammu and Kashmir",
 "party": "Jammu & Kashmir National Conference",
@@ -1041,6 +1189,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitendra Singh",
+"page": "Jitendra Singh Rana",
 "constituency": "Udhampur",
 "state": "Jammu and Kashmir",
 "party": "Bharatiya Janata Party",
@@ -1048,6 +1197,7 @@ window.CURRENT = {
 },
 {
 "name": "Jugal Kishore Sharma",
+"page": "Jugal Kishore Sharma",
 "constituency": "Jammu",
 "state": "Jammu and Kashmir",
 "party": "Bharatiya Janata Party",
@@ -1055,6 +1205,7 @@ window.CURRENT = {
 },
 {
 "name": "Vijay Hansda",
+"page": "Vijay Hansda",
 "constituency": "Rajmahal (ST)",
 "state": "Jharkhand",
 "party": "Jharkhand Mukti Morcha",
@@ -1062,6 +1213,7 @@ window.CURRENT = {
 },
 {
 "name": "Nalin Soren",
+"page": "Nalin Soren",
 "constituency": "Dumka (ST)",
 "state": "Jharkhand",
 "party": "Jharkhand Mukti Morcha",
@@ -1069,6 +1221,7 @@ window.CURRENT = {
 },
 {
 "name": "Nishikant Dubey",
+"page": "Nishikant Dubey",
 "constituency": "Godda",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1076,6 +1229,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalicharan Singh",
+"page": "Kalicharan Singh",
 "constituency": "Chatra",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1083,6 +1237,7 @@ window.CURRENT = {
 },
 {
 "name": "Annpurna Devi",
+"page": "Annpurna Devi",
 "constituency": "Koderma",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1090,6 +1245,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandra Prakash Choudhary",
+"page": "Chandra Prakash Choudhary",
 "constituency": "Giridih",
 "state": "Jharkhand",
 "party": "All Jharkhand Students Union",
@@ -1097,6 +1253,7 @@ window.CURRENT = {
 },
 {
 "name": "Dulu Mahato",
+"page": "Dulu Mahato",
 "constituency": "Dhanbad",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1104,6 +1261,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Seth",
+"page": "Sanjay Seth (Jharkhand politician)",
 "constituency": "Ranchi",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1111,6 +1269,7 @@ window.CURRENT = {
 },
 {
 "name": "Bidyut Baran Mahato",
+"page": "Bidyut Baran Mahato",
 "constituency": "Jamshedpur",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1118,6 +1277,7 @@ window.CURRENT = {
 },
 {
 "name": "Joba Majhi",
+"page": "Joba Majhi",
 "constituency": "Singhbhum (ST)",
 "state": "Jharkhand",
 "party": "Jharkhand Mukti Morcha",
@@ -1125,6 +1285,7 @@ window.CURRENT = {
 },
 {
 "name": "Kali Charan Munda",
+"page": "Kali Charan Munda",
 "constituency": "Khunti (ST)",
 "state": "Jharkhand",
 "party": "Indian National Congress",
@@ -1132,6 +1293,7 @@ window.CURRENT = {
 },
 {
 "name": "Sukhdeo Bhagat",
+"page": "Sukhdeo Bhagat",
 "constituency": "Lohardaga (ST)",
 "state": "Jharkhand",
 "party": "Indian National Congress",
@@ -1139,6 +1301,7 @@ window.CURRENT = {
 },
 {
 "name": "Vishnu Dayal Ram",
+"page": "Vishnu Dayal Ram",
 "constituency": "Palamu (SC)",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1146,6 +1309,7 @@ window.CURRENT = {
 },
 {
 "name": "Manish Jaiswal",
+"page": "Manish Jaiswal",
 "constituency": "Hazaribagh",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
@@ -1153,6 +1317,7 @@ window.CURRENT = {
 },
 {
 "name": "Priyanka Jarkiholi",
+"page": "Priyanka Jarkiholi",
 "constituency": "Chikkodi",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1160,6 +1325,7 @@ window.CURRENT = {
 },
 {
 "name": "Jagadish Shettar",
+"page": "Jagadish Shettar",
 "constituency": "Belgaum",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1167,6 +1333,7 @@ window.CURRENT = {
 },
 {
 "name": "P. C. Gaddigoudar",
+"page": "P. C. Gaddigoudar",
 "constituency": "Bagalkot",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1174,6 +1341,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramesh Jigajinagi",
+"page": "Ramesh Jigajinagi",
 "constituency": "Bijapur (SC)",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1181,6 +1349,7 @@ window.CURRENT = {
 },
 {
 "name": "Radhakrishna",
+"page": "Radhakrishna (politician)",
 "constituency": "Gulbarga (SC)",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1188,6 +1357,7 @@ window.CURRENT = {
 },
 {
 "name": "G Kumar Naik",
+"page": "G Kumar Naik",
 "constituency": "Raichur (ST)",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1195,6 +1365,7 @@ window.CURRENT = {
 },
 {
 "name": "Sagar Khandre",
+"page": "Sagar Khandre",
 "constituency": "Bidar",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1202,6 +1373,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Rajashekar Basavaraj Hitnal",
+"page": "K. Rajashekar Basavaraj Hitnal",
 "constituency": "Koppal",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1209,6 +1381,7 @@ window.CURRENT = {
 },
 {
 "name": "E. Tukaram",
+"page": "E. Tukaram",
 "constituency": "Bellary (ST)",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1216,6 +1389,7 @@ window.CURRENT = {
 },
 {
 "name": "Basavaraj Bommai",
+"page": "Basavaraj Bommai",
 "constituency": "Haveri",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1223,6 +1397,7 @@ window.CURRENT = {
 },
 {
 "name": "Pralhad Joshi",
+"page": "Pralhad Joshi",
 "constituency": "Dharwad",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1230,6 +1405,7 @@ window.CURRENT = {
 },
 {
 "name": "Vishweshwar Hegde Kageri",
+"page": "Vishweshwar Hegde Kageri",
 "constituency": "Uttara Kannada",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1237,6 +1413,7 @@ window.CURRENT = {
 },
 {
 "name": "Prabha Mallikarjun",
+"page": "Prabha Mallikarjun",
 "constituency": "Davanagere",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1244,6 +1421,7 @@ window.CURRENT = {
 },
 {
 "name": "B. Y. Raghavendra",
+"page": "B. Y. Raghavendra",
 "constituency": "Shimoga",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1251,6 +1429,7 @@ window.CURRENT = {
 },
 {
 "name": "Kota Srinivas Poojary",
+"page": "Kota Srinivas Poojary",
 "constituency": "Udupi Chikmagalur",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1258,6 +1437,7 @@ window.CURRENT = {
 },
 {
 "name": "Shreyas M. Patel",
+"page": "Shreyas M. Patel",
 "constituency": "Hassan",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1265,6 +1445,7 @@ window.CURRENT = {
 },
 {
 "name": "Brijesh Chowta",
+"page": "Captain Brijesh Chowta",
 "constituency": "Dakshina Kannada",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1272,6 +1453,7 @@ window.CURRENT = {
 },
 {
 "name": "Govind Karjol",
+"page": "Govind Karjol",
 "constituency": "Chitradurga (SC)",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1279,6 +1461,7 @@ window.CURRENT = {
 },
 {
 "name": "V. Somanna",
+"page": "V. Somanna",
 "constituency": "Tumkur",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1286,6 +1469,7 @@ window.CURRENT = {
 },
 {
 "name": "H. D. Kumaraswamy",
+"page": "H. D. Kumaraswamy",
 "constituency": "Mandya",
 "state": "Karnataka",
 "party": "Janata Dal (Secular)",
@@ -1293,6 +1477,7 @@ window.CURRENT = {
 },
 {
 "name": "Yaduveer Wadiyar",
+"page": "Yaduveer Krishnadatta Chamaraja Wadiyar",
 "constituency": "Mysore",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1300,6 +1485,7 @@ window.CURRENT = {
 },
 {
 "name": "Sunil Bose",
+"page": "Sunil Bose",
 "constituency": "Chamarajanagar (SC)",
 "state": "Karnataka",
 "party": "Indian National Congress",
@@ -1307,6 +1493,7 @@ window.CURRENT = {
 },
 {
 "name": "C. N. Manjunath",
+"page": "C. N. Manjunath",
 "constituency": "Bangalore Rural",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1314,6 +1501,7 @@ window.CURRENT = {
 },
 {
 "name": "Shobha Karandlaje",
+"page": "Shobha Karandlaje",
 "constituency": "Bangalore North",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1321,6 +1509,7 @@ window.CURRENT = {
 },
 {
 "name": "P. C. Mohan",
+"page": "P. C. Mohan",
 "constituency": "Bangalore Central",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1328,6 +1517,7 @@ window.CURRENT = {
 },
 {
 "name": "Tejasvi Surya",
+"page": "Tejasvi Surya",
 "constituency": "Bangalore South",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1335,6 +1525,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Sudhakar",
+"page": "K. Sudhakar (politician)",
 "constituency": "Chikballapur",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
@@ -1342,6 +1533,7 @@ window.CURRENT = {
 },
 {
 "name": "M. Mallesh Babu",
+"page": "M. Mallesh Babu",
 "constituency": "Kolar (SC)",
 "state": "Karnataka",
 "party": "Janata Dal (Secular)",
@@ -1349,6 +1541,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajmohan Unnithan",
+"page": "Rajmohan Unnithan",
 "constituency": "Kasaragod",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1356,6 +1549,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Sudhakaran",
+"page": "K. Sudhakaran",
 "constituency": "Kannur",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1363,6 +1557,7 @@ window.CURRENT = {
 },
 {
 "name": "Shafi Parambil",
+"page": "Shafi Parambil",
 "constituency": "Vatakara",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1370,6 +1565,7 @@ window.CURRENT = {
 },
 {
 "name": "Priyanka Gandhi",
+"page": "Priyanka Gandhi",
 "constituency": "Wayanad",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1377,6 +1573,7 @@ window.CURRENT = {
 },
 {
 "name": "M. K. Raghavan",
+"page": "M. K. Raghavan",
 "constituency": "Kozhikode",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1384,6 +1581,7 @@ window.CURRENT = {
 },
 {
 "name": "E. T. Muhammed Basheer",
+"page": "E. T. Muhammed Basheer",
 "constituency": "Malappuram",
 "state": "Kerala",
 "party": "Indian Union Muslim League",
@@ -1391,6 +1589,7 @@ window.CURRENT = {
 },
 {
 "name": "M. P. Abdussamad Samadani",
+"page": "M. P. Abdussamad Samadani",
 "constituency": "Ponnani",
 "state": "Kerala",
 "party": "Indian Union Muslim League",
@@ -1398,6 +1597,7 @@ window.CURRENT = {
 },
 {
 "name": "V. K. Sreekandan",
+"page": "V. K. Sreekandan",
 "constituency": "Palakkad",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1405,6 +1605,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Radhakrishnan",
+"page": "K. Radhakrishnan (politician)",
 "constituency": "Alathur (SC)",
 "state": "Kerala",
 "party": "Communist Party of India (Marxist)",
@@ -1412,6 +1613,7 @@ window.CURRENT = {
 },
 {
 "name": "Suresh Gopi",
+"page": "Suresh Gopi",
 "constituency": "Thrissur",
 "state": "Kerala",
 "party": "Bharatiya Janata Party",
@@ -1419,6 +1621,7 @@ window.CURRENT = {
 },
 {
 "name": "Benny Behanan",
+"page": "Benny Behanan",
 "constituency": "Chalakudy",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1426,6 +1629,7 @@ window.CURRENT = {
 },
 {
 "name": "Hibi Eden",
+"page": "Hibi Eden",
 "constituency": "Ernakulam",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1433,6 +1637,7 @@ window.CURRENT = {
 },
 {
 "name": "Dean Kuriakose",
+"page": "Dean Kuriakose",
 "constituency": "Idukki",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1440,6 +1645,7 @@ window.CURRENT = {
 },
 {
 "name": "Francis George",
+"page": "Francis George (politician)",
 "constituency": "Kottayam",
 "state": "Kerala",
 "party": "Kerala Congress",
@@ -1447,6 +1653,7 @@ window.CURRENT = {
 },
 {
 "name": "K. C. Venugopal",
+"page": "K. C. Venugopal",
 "constituency": "Alappuzha",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1454,6 +1661,7 @@ window.CURRENT = {
 },
 {
 "name": "Kodikkunnil Suresh",
+"page": "Kodikkunnil Suresh",
 "constituency": "Mavelikara (SC)",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1461,6 +1669,7 @@ window.CURRENT = {
 },
 {
 "name": "Anto Antony",
+"page": "Anto Antony",
 "constituency": "Pathanamthitta",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1468,6 +1677,7 @@ window.CURRENT = {
 },
 {
 "name": "N. K. Premachandran",
+"page": "N. K. Premachandran",
 "constituency": "Kollam",
 "state": "Kerala",
 "party": "Revolutionary Socialist Party (India)",
@@ -1475,6 +1685,7 @@ window.CURRENT = {
 },
 {
 "name": "Adoor Prakash",
+"page": "Adoor Prakash",
 "constituency": "Attingal",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1482,6 +1693,7 @@ window.CURRENT = {
 },
 {
 "name": "Shashi Tharoor",
+"page": "Shashi Tharoor",
 "constituency": "Thiruvananthapuram",
 "state": "Kerala",
 "party": "Indian National Congress",
@@ -1489,6 +1701,7 @@ window.CURRENT = {
 },
 {
 "name": "Mohmad Haneefa",
+"page": "Mohmad Haneefa",
 "constituency": "Ladakh",
 "state": "Ladakh",
 "party": "Independent",
@@ -1496,6 +1709,7 @@ window.CURRENT = {
 },
 {
 "name": "Muhammed Hamdulla Sayeed",
+"page": "Muhammed Hamdulla Sayeed",
 "constituency": "Lakshadweep (ST)",
 "state": "Lakshadweep",
 "party": "Indian National Congress",
@@ -1503,6 +1717,7 @@ window.CURRENT = {
 },
 {
 "name": "Shivmangal Singh Tomar",
+"page": "Shivmangal Singh Tomar",
 "constituency": "Morena",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1510,6 +1725,7 @@ window.CURRENT = {
 },
 {
 "name": "Sandhya Ray",
+"page": "Sandhya Ray",
 "constituency": "Bhind (SC)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1517,6 +1733,7 @@ window.CURRENT = {
 },
 {
 "name": "Bharat Singh Kushwah",
+"page": "Bharat Singh Kushwah",
 "constituency": "Gwalior",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1524,6 +1741,7 @@ window.CURRENT = {
 },
 {
 "name": "Jyotiraditya Scindia",
+"page": "Jyotiraditya Scindia",
 "constituency": "Guna",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1531,6 +1749,7 @@ window.CURRENT = {
 },
 {
 "name": "Lata Wankhede",
+"page": "Lata Wankhede",
 "constituency": "Sagar",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1538,6 +1757,7 @@ window.CURRENT = {
 },
 {
 "name": "Virendra Kumar Khatik",
+"page": "Virendra Kumar Khatik",
 "constituency": "Tikamgarh (SC)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1545,6 +1765,7 @@ window.CURRENT = {
 },
 {
 "name": "Rahul Lodhi",
+"page": "Rahul Lodhi",
 "constituency": "Damoh",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1552,6 +1773,7 @@ window.CURRENT = {
 },
 {
 "name": "V. D. Sharma",
+"page": "V. D. Sharma",
 "constituency": "Khajuraho",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1559,6 +1781,7 @@ window.CURRENT = {
 },
 {
 "name": "Ganesh Singh",
+"page": "Ganesh Singh",
 "constituency": "Satna",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1566,6 +1789,7 @@ window.CURRENT = {
 },
 {
 "name": "Janardan Mishra",
+"page": "Janardan Mishra",
 "constituency": "Rewa",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1573,6 +1797,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajesh Mishra",
+"page": "Rajesh Mishra",
 "constituency": "Sidhi",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1580,6 +1805,7 @@ window.CURRENT = {
 },
 {
 "name": "Himadri Singh",
+"page": "Himadri Singh",
 "constituency": "Shahdol (ST)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1587,6 +1813,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashish Dubey",
+"page": "Ashish Dubey",
 "constituency": "Jabalpur",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1594,6 +1821,7 @@ window.CURRENT = {
 },
 {
 "name": "Faggan Singh Kulaste",
+"page": "Faggan Singh Kulaste",
 "constituency": "Mandla (ST)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1601,6 +1829,7 @@ window.CURRENT = {
 },
 {
 "name": "Bharti Pardhi",
+"page": "Bharti Pardhi",
 "constituency": "Balaghat",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1608,6 +1837,7 @@ window.CURRENT = {
 },
 {
 "name": "Vivek Kumar Sahu",
+"page": "Vivek Kumar Sahu",
 "constituency": "Chhindwara",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1615,6 +1845,7 @@ window.CURRENT = {
 },
 {
 "name": "Darshan Singh Choudhary",
+"page": "Darshan Singh Choudhary",
 "constituency": "Hoshangabad",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1622,6 +1853,7 @@ window.CURRENT = {
 },
 {
 "name": "Shivraj Singh Chauhan",
+"page": "Shivraj Singh Chauhan",
 "constituency": "Vidisha",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1629,6 +1861,7 @@ window.CURRENT = {
 },
 {
 "name": "Alok Sharma",
+"page": "Alok Sharma (Indian politician)",
 "constituency": "Bhopal",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1636,6 +1869,7 @@ window.CURRENT = {
 },
 {
 "name": "Rodmal Nagar",
+"page": "Rodmal Nagar",
 "constituency": "Rajgarh",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1643,6 +1877,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahendra Solanki",
+"page": "Mahendra Solanki",
 "constituency": "Dewas (SC)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1650,6 +1885,7 @@ window.CURRENT = {
 },
 {
 "name": "Anil Firojiya",
+"page": "Anil Firojiya",
 "constituency": "Ujjain (SC)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1657,6 +1893,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudhir Gupta",
+"page": "Sudhir Gupta",
 "constituency": "Mandsaur",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1664,6 +1901,7 @@ window.CURRENT = {
 },
 {
 "name": "Anita Nagar Singh Chouhan",
+"page": "Anita Nagar Singh Chouhan",
 "constituency": "Ratlam (ST)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1671,6 +1909,7 @@ window.CURRENT = {
 },
 {
 "name": "Savitri Thakur",
+"page": "Savitri Thakur",
 "constituency": "Dhar (ST)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1678,6 +1917,7 @@ window.CURRENT = {
 },
 {
 "name": "Shankar Lalwani",
+"page": "Shankar Lalwani",
 "constituency": "Indore",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1685,6 +1925,7 @@ window.CURRENT = {
 },
 {
 "name": "Gajendra Patel",
+"page": "Gajendra Patel",
 "constituency": "Khargone (ST)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1692,6 +1933,7 @@ window.CURRENT = {
 },
 {
 "name": "Gyaneswar Patil",
+"page": "Gyaneswar Patil",
 "constituency": "Khandwa",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1699,6 +1941,7 @@ window.CURRENT = {
 },
 {
 "name": "Durga Das Uikey",
+"page": "Durga Das Uikey",
 "constituency": "Betul (ST)",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
@@ -1706,6 +1949,7 @@ window.CURRENT = {
 },
 {
 "name": "Gowaal Kagada Padavi",
+"page": "Gowaal Kagada Padavi",
 "constituency": "Nandurbar (ST)",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1713,6 +1957,7 @@ window.CURRENT = {
 },
 {
 "name": "Bachhav Shobha Dinesh",
+"page": "Bachhav Shobha Dinesh",
 "constituency": "Dhule",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1720,6 +1965,7 @@ window.CURRENT = {
 },
 {
 "name": "Smita Wagh",
+"page": "Smita Wagh",
 "constituency": "Jalgaon",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1727,6 +1973,7 @@ window.CURRENT = {
 },
 {
 "name": "Raksha Khadse",
+"page": "Raksha Khadse",
 "constituency": "Raver",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1734,6 +1981,7 @@ window.CURRENT = {
 },
 {
 "name": "Prataprao Jadhav",
+"page": "Prataprao Jadhav",
 "constituency": "Buldhana",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1741,6 +1989,7 @@ window.CURRENT = {
 },
 {
 "name": "Anup Dhotre",
+"page": "Anup Dhotre",
 "constituency": "Akola",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1748,6 +1997,7 @@ window.CURRENT = {
 },
 {
 "name": "Balwant Wankhade",
+"page": "Balwant Baswant Wankhade",
 "constituency": "Amravati (SC)",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1755,6 +2005,7 @@ window.CURRENT = {
 },
 {
 "name": "Amar Kale",
+"page": "Amar Sharadrao Kale",
 "constituency": "Wardha",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1762,6 +2013,7 @@ window.CURRENT = {
 },
 {
 "name": "Shyamkumar (Bablu) Barve",
+"page": "Shyamkumar Barve",
 "constituency": "Ramtek (SC)",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1769,6 +2021,7 @@ window.CURRENT = {
 },
 {
 "name": "Nitin Gadkari",
+"page": "Nitin Gadkari",
 "constituency": "Nagpur",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1776,6 +2029,7 @@ window.CURRENT = {
 },
 {
 "name": "Prashant Padole",
+"page": "Prashant Yadaorao Padole",
 "constituency": "Bhandara–Gondiya",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1783,6 +2037,7 @@ window.CURRENT = {
 },
 {
 "name": "Namdeo Kirsan",
+"page": "Namdeo Kirsan",
 "constituency": "Gadchiroli–Chimur (ST)",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1790,6 +2045,7 @@ window.CURRENT = {
 },
 {
 "name": "Pratibha Dhanorkar",
+"page": "Pratibha Dhanorkar",
 "constituency": "Chandrapur",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1797,6 +2053,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Deshmukh",
+"page": "Sanjay Deshmukh",
 "constituency": "Yavatmal–Washim",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1804,6 +2061,7 @@ window.CURRENT = {
 },
 {
 "name": "Nagesh Aashtikar Patil",
+"page": "Nagesh Bapurao Patil Ashtikar",
 "constituency": "Hingoli",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1811,6 +2069,7 @@ window.CURRENT = {
 },
 {
 "name": "Ravindra Vasantrao Chavan",
+"page": "Ravindra Vasantrao Chavan",
 "constituency": "Nanded",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1818,6 +2077,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Jadhav",
+"page": "Sanjay Haribhau Jadhav",
 "constituency": "Parbhani",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1825,6 +2085,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalyan Kale",
+"page": "Kalyan Kale",
 "constituency": "Jalna",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1832,6 +2093,7 @@ window.CURRENT = {
 },
 {
 "name": "Sandipanrao Bhumre",
+"page": "Sandipanrao Bhumre",
 "constituency": "Aurangabad",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1839,6 +2101,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhaskar Bhagare",
+"page": "Bhaskar Bhagare",
 "constituency": "Dindori (ST)",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1846,6 +2109,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajabhau Waje",
+"page": "Rajabhau Waje",
 "constituency": "Nashik",
 "state": "Maharashtra",
 "party": "Shiv Sena (UBT)",
@@ -1853,6 +2117,7 @@ window.CURRENT = {
 },
 {
 "name": "Hemant Savara",
+"page": "Hemant Savara",
 "constituency": "Palghar (ST)",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1860,6 +2125,7 @@ window.CURRENT = {
 },
 {
 "name": "Suresh Mhatre",
+"page": "Suresh Mhatre",
 "constituency": "Bhiwandi",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1867,6 +2133,7 @@ window.CURRENT = {
 },
 {
 "name": "Shrikant Shinde",
+"page": "Shrikant Shinde",
 "constituency": "Kalyan",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1874,6 +2141,7 @@ window.CURRENT = {
 },
 {
 "name": "Naresh Mhaske",
+"page": "Naresh Mhaske",
 "constituency": "Thane",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1881,6 +2149,7 @@ window.CURRENT = {
 },
 {
 "name": "Piyush Goyal",
+"page": "Piyush Goyal",
 "constituency": "Mumbai North",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1888,6 +2157,7 @@ window.CURRENT = {
 },
 {
 "name": "Ravindra Waikar",
+"page": "Ravindra Waikar",
 "constituency": "Mumbai North West",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1895,6 +2165,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Dina Patil",
+"page": "Sanjay Dina Patil",
 "constituency": "Mumbai North East",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1902,6 +2173,7 @@ window.CURRENT = {
 },
 {
 "name": "Varsha Gaikwad",
+"page": "Varsha Gaikwad",
 "constituency": "Mumbai North Central",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1909,6 +2181,7 @@ window.CURRENT = {
 },
 {
 "name": "Anil Desai",
+"page": "Anil Desai",
 "constituency": "Mumbai South Central",
 "state": "Maharashtra",
 "party": "Shiv Sena (UBT)",
@@ -1916,6 +2189,7 @@ window.CURRENT = {
 },
 {
 "name": "Arvind Sawant",
+"page": "Arvind Sawant",
 "constituency": "Mumbai South",
 "state": "Maharashtra",
 "party": "Shiv Sena (UBT)",
@@ -1923,6 +2197,7 @@ window.CURRENT = {
 },
 {
 "name": "Sunil Tatkare",
+"page": "Sunil Tatkare",
 "constituency": "Raigad",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party",
@@ -1930,6 +2205,7 @@ window.CURRENT = {
 },
 {
 "name": "Shrirang Barne",
+"page": "Shrirang Barne",
 "constituency": "Maval",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1937,6 +2213,7 @@ window.CURRENT = {
 },
 {
 "name": "Murlidhar Mohol",
+"page": "Murlidhar Mohol",
 "constituency": "Pune",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -1944,6 +2221,7 @@ window.CURRENT = {
 },
 {
 "name": "Supriya Sule",
+"page": "Supriya Sule",
 "constituency": "Baramati",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1951,6 +2229,7 @@ window.CURRENT = {
 },
 {
 "name": "Amol Kolhe",
+"page": "Amol Kolhe",
 "constituency": "Shirur",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1958,6 +2237,7 @@ window.CURRENT = {
 },
 {
 "name": "Nilesh Lanke",
+"page": "Nilesh Dnyandev Lanke",
 "constituency": "Ahmednagar",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1965,6 +2245,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhausaheb Wakchaure",
+"page": "Bhausaheb Rajaram Wakchaure",
 "constituency": "Shirdi (SC)",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1972,6 +2253,7 @@ window.CURRENT = {
 },
 {
 "name": "Bajrang Sonwane",
+"page": "Bajrang Manohar Sonwane",
 "constituency": "Beed",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -1979,6 +2261,7 @@ window.CURRENT = {
 },
 {
 "name": "Omprakash Rajenimbalkar",
+"page": "Omprakash Rajenimbalkar",
 "constituency": "Osmanabad",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -1986,6 +2269,7 @@ window.CURRENT = {
 },
 {
 "name": "Shivaji Kalge",
+"page": "Kalge Shivaji Bandappa",
 "constituency": "Latur (SC)",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -1993,6 +2277,7 @@ window.CURRENT = {
 },
 {
 "name": "Praniti Shinde",
+"page": "Praniti Shinde",
 "constituency": "Solapur (SC)",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -2000,6 +2285,7 @@ window.CURRENT = {
 },
 {
 "name": "Dhairyasheel Mohite Patil",
+"page": "Dhairyasheel Patil",
 "constituency": "Madha",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
@@ -2007,6 +2293,7 @@ window.CURRENT = {
 },
 {
 "name": "Vishal Patil",
+"page": "Vishal Patil",
 "constituency": "Sangli",
 "state": "Maharashtra",
 "party": "Independent",
@@ -2014,6 +2301,7 @@ window.CURRENT = {
 },
 {
 "name": "Udayanraje Bhosale",
+"page": "Udayanraje Bhosale",
 "constituency": "Satara",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -2021,6 +2309,7 @@ window.CURRENT = {
 },
 {
 "name": "Narayan Rane",
+"page": "Narayan Rane",
 "constituency": "Ratnagiri–Sindhudurg",
 "state": "Maharashtra",
 "party": "Bharatiya Janata Party",
@@ -2028,6 +2317,7 @@ window.CURRENT = {
 },
 {
 "name": "Chhatrapati Shahu Maharaj",
+"page": "Shahu II of Kolhapur",
 "constituency": "Kolhapur",
 "state": "Maharashtra",
 "party": "Indian National Congress",
@@ -2035,6 +2325,7 @@ window.CURRENT = {
 },
 {
 "name": "Dhairyasheel Mane",
+"page": "Dhairyasheel Sambhajirao Mane",
 "constituency": "Hatkanangle",
 "state": "Maharashtra",
 "party": "Shiv Sena (2022–present)",
@@ -2042,6 +2333,7 @@ window.CURRENT = {
 },
 {
 "name": "Angomcha Bimol Akoijam",
+"page": "Angomcha Bimol Akoijam",
 "constituency": "Inner Manipur",
 "state": "Manipur",
 "party": "Indian National Congress",
@@ -2049,6 +2341,7 @@ window.CURRENT = {
 },
 {
 "name": "Alfred Kan-Ngam Arthur",
+"page": "Alfred Kan-Ngam Arthur",
 "constituency": "Outer Manipur (ST)",
 "state": "Manipur",
 "party": "Indian National Congress",
@@ -2056,6 +2349,7 @@ window.CURRENT = {
 },
 {
 "name": "Saleng A. Sangma",
+"page": "Saleng A. Sangma",
 "constituency": "Tura (ST)",
 "state": "Meghalaya",
 "party": "Indian National Congress",
@@ -2063,6 +2357,7 @@ window.CURRENT = {
 },
 {
 "name": "Richard Vanlalhmangaiha",
+"page": "Richard Vanlalhmangaiha",
 "constituency": "Mizoram (ST)",
 "state": "Mizoram",
 "party": "Zoram People's Movement",
@@ -2070,6 +2365,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Supongmeren Jamir",
+"page": "S. Supongmeren Jamir",
 "constituency": "Nagaland",
 "state": "Nagaland",
 "party": "Indian National Congress",
@@ -2077,6 +2373,7 @@ window.CURRENT = {
 },
 {
 "name": "Pradip Purohit",
+"page": "Pradip Purohit",
 "constituency": "Bargarh",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2084,6 +2381,7 @@ window.CURRENT = {
 },
 {
 "name": "Jual Oram",
+"page": "Jual Oram",
 "constituency": "Sundargarh (ST)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2091,6 +2389,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharmendra Pradhan",
+"page": "Dharmendra Pradhan",
 "constituency": "Sambalpur",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2098,6 +2397,7 @@ window.CURRENT = {
 },
 {
 "name": "Ananta Nayak",
+"page": "Ananta Nayak",
 "constituency": "Keonjhar (ST)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2105,6 +2405,7 @@ window.CURRENT = {
 },
 {
 "name": "Naba Charan Majhi",
+"page": "Naba Charan Majhi",
 "constituency": "Mayurbhanj (ST)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2112,6 +2413,7 @@ window.CURRENT = {
 },
 {
 "name": "Pratap Chandra Sarangi",
+"page": "Pratap Chandra Sarangi",
 "constituency": "Balasore",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2119,6 +2421,7 @@ window.CURRENT = {
 },
 {
 "name": "Avimanyu Sethi",
+"page": "Avimanyu Sethi",
 "constituency": "Bhadrak (SC)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2126,6 +2429,7 @@ window.CURRENT = {
 },
 {
 "name": "Rabindra Narayan Behera",
+"page": "Rabindra Narayan Behera",
 "constituency": "Jajpur (SC)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2133,6 +2437,7 @@ window.CURRENT = {
 },
 {
 "name": "Rudra Narayan Pany",
+"page": "Rudra Narayan Pany",
 "constituency": "Dhenkanal",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2140,6 +2445,7 @@ window.CURRENT = {
 },
 {
 "name": "Sangeeta Kumari Singh Deo",
+"page": "Sangeeta Kumari Singh Deo",
 "constituency": "Bolangir",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2147,6 +2453,7 @@ window.CURRENT = {
 },
 {
 "name": "Malvika Devi",
+"page": "Malvika Devi",
 "constituency": "Kalahandi",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2154,6 +2461,7 @@ window.CURRENT = {
 },
 {
 "name": "Balabhadra Majhi",
+"page": "Balabhadra Majhi",
 "constituency": "Nabarangpur (ST)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2161,6 +2469,7 @@ window.CURRENT = {
 },
 {
 "name": "Sukanta Kumar Panigrahi",
+"page": "Sukanta Kumar Panigrahi",
 "constituency": "Kandhamal",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2168,6 +2477,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhartruhari Mahtab",
+"page": "Bhartruhari Mahtab",
 "constituency": "Cuttack",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2175,6 +2485,7 @@ window.CURRENT = {
 },
 {
 "name": "Baijayant Panda",
+"page": "Baijayant Panda",
 "constituency": "Kendrapara",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2182,6 +2493,7 @@ window.CURRENT = {
 },
 {
 "name": "Bibhu Prasad Tarai",
+"page": "Bibhu Prasad Tarai",
 "constituency": "Jagatsinghpur (SC)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2189,6 +2501,7 @@ window.CURRENT = {
 },
 {
 "name": "Sambit Patra",
+"page": "Sambit Patra",
 "constituency": "Puri",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2196,6 +2509,7 @@ window.CURRENT = {
 },
 {
 "name": "Aparajita Sarangi",
+"page": "Aparajita Sarangi",
 "constituency": "Bhubaneswar",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2203,6 +2517,7 @@ window.CURRENT = {
 },
 {
 "name": "Anita Subhadarshini",
+"page": "Anita Subhadarshini",
 "constituency": "Aska",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2210,6 +2525,7 @@ window.CURRENT = {
 },
 {
 "name": "Pradeep Kumar Panigrahy",
+"page": "Pradeep Kumar Panigrahy",
 "constituency": "Berhampur",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
@@ -2217,6 +2533,7 @@ window.CURRENT = {
 },
 {
 "name": "Saptagiri Sankar Ulaka",
+"page": "Saptagiri Sankar Ulaka",
 "constituency": "Koraput (ST)",
 "state": "Odisha",
 "party": "Indian National Congress",
@@ -2224,6 +2541,7 @@ window.CURRENT = {
 },
 {
 "name": "V. Vaithilingam",
+"page": "V. Vaithilingam",
 "constituency": "Puducherry",
 "state": "Puducherry",
 "party": "Indian National Congress",
@@ -2231,6 +2549,7 @@ window.CURRENT = {
 },
 {
 "name": "Sukhjinder Singh Randhawa",
+"page": "Sukhjinder Singh Randhawa",
 "constituency": "Gurdaspur",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2238,6 +2557,7 @@ window.CURRENT = {
 },
 {
 "name": "Gurjeet Singh Aujla",
+"page": "Gurjeet Singh Aujla",
 "constituency": "Amritsar",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2245,6 +2565,7 @@ window.CURRENT = {
 },
 {
 "name": "Amritpal Singh",
+"page": "Amritpal Singh",
 "constituency": "Khadoor Sahib",
 "state": "Punjab",
 "party": "Akali Dal (Waris Punjab De)",
@@ -2252,6 +2573,7 @@ window.CURRENT = {
 },
 {
 "name": "Charanjit Singh Channi",
+"page": "Charanjit Singh Channi",
 "constituency": "Jalandhar (SC)",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2259,6 +2581,7 @@ window.CURRENT = {
 },
 {
 "name": "Raj Kumar Chabbewal",
+"page": "Raj Kumar Chabbewal",
 "constituency": "Hoshiarpur (SC)",
 "state": "Punjab",
 "party": "Aam Aadmi Party",
@@ -2266,6 +2589,7 @@ window.CURRENT = {
 },
 {
 "name": "Malwinder Singh Kang",
+"page": "Malwinder Singh Kang",
 "constituency": "Anandpur Sahib",
 "state": "Punjab",
 "party": "Aam Aadmi Party",
@@ -2273,6 +2597,7 @@ window.CURRENT = {
 },
 {
 "name": "Amrinder Singh Raja Warring",
+"page": "Amrinder Singh Raja Warring",
 "constituency": "Ludhiana",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2280,6 +2605,7 @@ window.CURRENT = {
 },
 {
 "name": "Amar Singh",
+"page": "Amar Singh (Punjab politician)",
 "constituency": "Fatehgarh Sahib (SC)",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2287,6 +2613,7 @@ window.CURRENT = {
 },
 {
 "name": "Sarabjeet Singh Khalsa",
+"page": "Sarabjeet Singh Khalsa",
 "constituency": "Faridkot (SC)",
 "state": "Punjab",
 "party": "Akali Dal (Waris Punjab De)",
@@ -2294,6 +2621,7 @@ window.CURRENT = {
 },
 {
 "name": "Sher Singh Ghubaya",
+"page": "Sher Singh Ghubaya",
 "constituency": "Firozpur",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2301,6 +2629,7 @@ window.CURRENT = {
 },
 {
 "name": "Harsimrat Kaur Badal",
+"page": "Harsimrat Kaur Badal",
 "constituency": "Bathinda",
 "state": "Punjab",
 "party": "Shiromani Akali Dal",
@@ -2308,6 +2637,7 @@ window.CURRENT = {
 },
 {
 "name": "Gurmeet Singh Meet Hayer",
+"page": "Gurmeet Singh Meet Hayer",
 "constituency": "Sangrur",
 "state": "Punjab",
 "party": "Aam Aadmi Party",
@@ -2315,6 +2645,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharamvir Gandhi",
+"page": "Dharamvir Gandhi",
 "constituency": "Patiala",
 "state": "Punjab",
 "party": "Indian National Congress",
@@ -2322,6 +2653,7 @@ window.CURRENT = {
 },
 {
 "name": "Kuldeep Indora",
+"page": "Kuldeep Indora",
 "constituency": "Ganganagar (SC)",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2329,6 +2661,7 @@ window.CURRENT = {
 },
 {
 "name": "Arjun Ram Meghwal",
+"page": "Arjun Ram Meghwal",
 "constituency": "Bikaner (SC)",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2336,6 +2669,7 @@ window.CURRENT = {
 },
 {
 "name": "Rahul Kaswan",
+"page": "Rahul Kaswan",
 "constituency": "Churu",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2343,6 +2677,7 @@ window.CURRENT = {
 },
 {
 "name": "Brijendra Singh Ola",
+"page": "Brijendra Singh Ola",
 "constituency": "Jhunjhunu",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2350,6 +2685,7 @@ window.CURRENT = {
 },
 {
 "name": "Amra Ram",
+"page": "Amra Ram",
 "constituency": "Sikar",
 "state": "Rajasthan",
 "party": "Communist Party of India (Marxist)",
@@ -2357,6 +2693,7 @@ window.CURRENT = {
 },
 {
 "name": "Rao Rajendra Singh",
+"page": "Rao Rajendra Singh",
 "constituency": "Jaipur Rural",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2364,6 +2701,7 @@ window.CURRENT = {
 },
 {
 "name": "Manju Sharma",
+"page": "Manju Sharma (politician)",
 "constituency": "Jaipur",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2371,6 +2709,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhupender Yadav",
+"page": "Bhupender Yadav",
 "constituency": "Alwar",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2378,6 +2717,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjana Jatav",
+"page": "Sanjana Jatav",
 "constituency": "Bharatpur (SC)",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2385,6 +2725,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhajan Lal Jatav",
+"page": "Bhajan Lal Jatav",
 "constituency": "Karauli–Dholpur (SC)",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2392,6 +2733,7 @@ window.CURRENT = {
 },
 {
 "name": "Murari Lal Meena",
+"page": "Murari Lal Meena",
 "constituency": "Dausa (ST)",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2399,6 +2741,7 @@ window.CURRENT = {
 },
 {
 "name": "Harish Meena",
+"page": "Harish Meena",
 "constituency": "Tonk–Sawai Madhopur",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2406,6 +2749,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhagirath Chaudhary",
+"page": "Bhagirath Chaudhary",
 "constituency": "Ajmer",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2413,6 +2757,7 @@ window.CURRENT = {
 },
 {
 "name": "Hanuman Beniwal",
+"page": "Hanuman Beniwal",
 "constituency": "Nagaur",
 "state": "Rajasthan",
 "party": "Rashtriya Loktantrik Party",
@@ -2420,6 +2765,7 @@ window.CURRENT = {
 },
 {
 "name": "P. P. Chaudhary",
+"page": "P. P. Chaudhary",
 "constituency": "Pali",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2427,6 +2773,7 @@ window.CURRENT = {
 },
 {
 "name": "Gajendra Singh Shekhawat",
+"page": "Gajendra Singh Shekhawat",
 "constituency": "Jodhpur",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2434,6 +2781,7 @@ window.CURRENT = {
 },
 {
 "name": "Ummeda Ram Beniwal",
+"page": "Ummeda Ram Beniwal",
 "constituency": "Barmer",
 "state": "Rajasthan",
 "party": "Indian National Congress",
@@ -2441,6 +2789,7 @@ window.CURRENT = {
 },
 {
 "name": "Lumbaram Choudhary",
+"page": "Lumbaram Choudhary",
 "constituency": "Jalore",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2448,6 +2797,7 @@ window.CURRENT = {
 },
 {
 "name": "Manna Lal Rawat",
+"page": "Manna Lal Rawat",
 "constituency": "Udaipur (ST)",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2455,6 +2805,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajkumar Roat",
+"page": "Rajkumar Roat",
 "constituency": "Banswara (ST)",
 "state": "Rajasthan",
 "party": "Bharat Adivasi Party",
@@ -2462,6 +2813,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandra Prakash Joshi",
+"page": "Chandra Prakash Joshi",
 "constituency": "Chittorgarh",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2469,6 +2821,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahima Kumari Mewar",
+"page": "Mahima Kumari Mewar",
 "constituency": "Rajsamand",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2476,6 +2829,7 @@ window.CURRENT = {
 },
 {
 "name": "Damodar Agarwal",
+"page": "Damodar Agarwal",
 "constituency": "Bhilwara",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2483,6 +2837,7 @@ window.CURRENT = {
 },
 {
 "name": "Om Birla",
+"page": "Om Birla",
 "constituency": "Kota",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2490,6 +2845,7 @@ window.CURRENT = {
 },
 {
 "name": "Dushyant Singh",
+"page": "Dushyant Singh",
 "constituency": "Jhalawar–Baran",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
@@ -2497,6 +2853,7 @@ window.CURRENT = {
 },
 {
 "name": "Indra Hang Subba",
+"page": "Indra Hang Subba",
 "constituency": "Sikkim",
 "state": "Sikkim",
 "party": "Sikkim Krantikari Morcha",
@@ -2504,6 +2861,7 @@ window.CURRENT = {
 },
 {
 "name": "Sasikanth Senthil",
+"page": "Sasikanth Senthil (politician)",
 "constituency": "Thiruvallur (SC)",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2511,6 +2869,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalanidhi Veeraswamy",
+"page": "Kalanidhi Veeraswamy",
 "constituency": "Chennai North",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2518,6 +2877,7 @@ window.CURRENT = {
 },
 {
 "name": "Tamizhachi Thangapandian",
+"page": "Thamizhachi Thangapandian",
 "constituency": "Chennai South",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2525,6 +2885,7 @@ window.CURRENT = {
 },
 {
 "name": "Dayanidhi Maran",
+"page": "Dayanidhi Maran",
 "constituency": "Chennai Central",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2532,6 +2893,7 @@ window.CURRENT = {
 },
 {
 "name": "T.R. Baalu",
+"page": "T. R. Baalu",
 "constituency": "Sriperumbudur",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2539,6 +2901,7 @@ window.CURRENT = {
 },
 {
 "name": "G. Selvam",
+"page": "G. Selvam",
 "constituency": "Kancheepuram (SC)",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2546,6 +2909,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Jagathrakshakan",
+"page": "S. Jagathrakshakan",
 "constituency": "Arakkonam",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2553,6 +2917,7 @@ window.CURRENT = {
 },
 {
 "name": "D.M.K. Anand",
+"page": "Kathir Anand",
 "constituency": "Vellore",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2560,6 +2925,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Gopinath",
+"page": "K. Gopinath",
 "constituency": "Krishnagiri",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2567,6 +2933,7 @@ window.CURRENT = {
 },
 {
 "name": "A. Mani",
+"page": "",
 "constituency": "Dharmapuri",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2574,6 +2941,7 @@ window.CURRENT = {
 },
 {
 "name": "C.N. Annadurai",
+"page": "Annadurai C N",
 "constituency": "Tiruvannamalai",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2581,6 +2949,7 @@ window.CURRENT = {
 },
 {
 "name": "M.S. Tharanivendhan",
+"page": "M.S. Tharanivendhan",
 "constituency": "Arani",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2588,6 +2957,7 @@ window.CURRENT = {
 },
 {
 "name": "Durai Ravikumar",
+"page": "Ravikumar (writer)",
 "constituency": "Viluppuram (SC)",
 "state": "Tamil Nadu",
 "party": "Viduthalai Chiruthaigal Katchi",
@@ -2595,6 +2965,7 @@ window.CURRENT = {
 },
 {
 "name": "Malaiyarasan D",
+"page": "Malaiyarasan D",
 "constituency": "Kallakurichi",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2602,6 +2973,7 @@ window.CURRENT = {
 },
 {
 "name": "T. M. Selvaganapathi",
+"page": "T. M. Selvaganapathi",
 "constituency": "Salem",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2609,6 +2981,7 @@ window.CURRENT = {
 },
 {
 "name": "V. S. Matheswaran",
+"page": "V. S. Matheswaran",
 "constituency": "Namakkal",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2616,6 +2989,7 @@ window.CURRENT = {
 },
 {
 "name": "K. E. Prakash",
+"page": "K. E. Prakash",
 "constituency": "Erode",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2623,6 +2997,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Subbarayan",
+"page": "K. Subbarayan",
 "constituency": "Tiruppur",
 "state": "Tamil Nadu",
 "party": "Communist Party of India",
@@ -2630,6 +3005,7 @@ window.CURRENT = {
 },
 {
 "name": "A. Raja",
+"page": "A. Raja",
 "constituency": "Nilgiris (SC)",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2637,6 +3013,7 @@ window.CURRENT = {
 },
 {
 "name": "Ganapathi P. Raj Kumar",
+"page": "Ganapathi P. Raj Kumar",
 "constituency": "Coimbatore",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2644,6 +3021,7 @@ window.CURRENT = {
 },
 {
 "name": "Eswarasamy",
+"page": "Eswarasamy",
 "constituency": "Pollachi",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2651,6 +3029,7 @@ window.CURRENT = {
 },
 {
 "name": "R. Sachidanandam",
+"page": "R. Sachidanandam",
 "constituency": "Dindigul",
 "state": "Tamil Nadu",
 "party": "Communist Party of India (Marxist)",
@@ -2658,6 +3037,7 @@ window.CURRENT = {
 },
 {
 "name": "Jothimani",
+"page": "Jothimani",
 "constituency": "Karur",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2665,6 +3045,7 @@ window.CURRENT = {
 },
 {
 "name": "Durai Vaiyapuri",
+"page": "Durai Vaiyapuri",
 "constituency": "Tiruchirappalli",
 "state": "Tamil Nadu",
 "party": "Marumalarchi Dravida Munnetra Kazhagam",
@@ -2672,6 +3053,7 @@ window.CURRENT = {
 },
 {
 "name": "Arun Nehru",
+"page": "Arun Nehru (Tamil Nadu politician)",
 "constituency": "Perambalur",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2679,6 +3061,7 @@ window.CURRENT = {
 },
 {
 "name": "M. K. Vishnu Prasad",
+"page": "M. K. Vishnu Prasad",
 "constituency": "Cuddalore",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2686,6 +3069,7 @@ window.CURRENT = {
 },
 {
 "name": "Thol. Thirumavalavan",
+"page": "Thol. Thirumavalavan",
 "constituency": "Chidambaram (SC)",
 "state": "Tamil Nadu",
 "party": "Viduthalai Chiruthaigal Katchi",
@@ -2693,6 +3077,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudha Ramakrishnan",
+"page": "Sudha Ramakrishnan",
 "constituency": "Mayiladuthurai",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2700,6 +3085,7 @@ window.CURRENT = {
 },
 {
 "name": "Selvaraj V",
+"page": "Selvaraj V",
 "constituency": "Nagapattinam (SC)",
 "state": "Tamil Nadu",
 "party": "Communist Party of India",
@@ -2707,6 +3093,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Murasoli",
+"page": "S. Murasoli",
 "constituency": "Thanjavur",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2714,6 +3101,7 @@ window.CURRENT = {
 },
 {
 "name": "Karti Chidambaram",
+"page": "Karti Chidambaram",
 "constituency": "Sivaganga",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2721,6 +3109,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Venkatesan",
+"page": "S. Venkatesan",
 "constituency": "Madurai",
 "state": "Tamil Nadu",
 "party": "Communist Party of India (Marxist)",
@@ -2728,6 +3117,7 @@ window.CURRENT = {
 },
 {
 "name": "Thanga Tamil Selvan",
+"page": "Thanga Tamil Selvan",
 "constituency": "Theni",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2735,6 +3125,7 @@ window.CURRENT = {
 },
 {
 "name": "Manickam Tagore",
+"page": "Manickam Tagore",
 "constituency": "Virudhunagar",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2742,6 +3133,7 @@ window.CURRENT = {
 },
 {
 "name": "Navas Kani",
+"page": "Kani K. Navas",
 "constituency": "Ramanathapuram",
 "state": "Tamil Nadu",
 "party": "Indian Union Muslim League",
@@ -2749,6 +3141,7 @@ window.CURRENT = {
 },
 {
 "name": "Kanimozhi Karunanidhi",
+"page": "Kanimozhi",
 "constituency": "Thoothukkudi",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2756,6 +3149,7 @@ window.CURRENT = {
 },
 {
 "name": "Rani Srikumar",
+"page": "Rani Srikumar",
 "constituency": "Tenkasi (SC)",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
@@ -2763,6 +3157,7 @@ window.CURRENT = {
 },
 {
 "name": "Robert Bruce",
+"page": "Robert Bruce (Indian politician)",
 "constituency": "Tirunelveli",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2770,6 +3165,7 @@ window.CURRENT = {
 },
 {
 "name": "Vijay Vasanth",
+"page": "Vijay Vasanth",
 "constituency": "Kanniyakumari",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
@@ -2777,6 +3173,7 @@ window.CURRENT = {
 },
 {
 "name": "Godam Nagesh",
+"page": "Godam Nagesh",
 "constituency": "Adilabad (ST)",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2784,6 +3181,7 @@ window.CURRENT = {
 },
 {
 "name": "Vamsi Krishna Gaddam",
+"page": "Vamsi Krishna Gaddam",
 "constituency": "Peddapalle (SC)",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2791,6 +3189,7 @@ window.CURRENT = {
 },
 {
 "name": "Bandi Sanjay Kumar",
+"page": "Bandi Sanjay Kumar",
 "constituency": "Karimnagar",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2798,6 +3197,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharmapuri Arvind",
+"page": "Dharmapuri Arvind",
 "constituency": "Nizamabad",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2805,6 +3205,7 @@ window.CURRENT = {
 },
 {
 "name": "Suresh Shetkar",
+"page": "Suresh Shetkar",
 "constituency": "Zahirabad",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2812,6 +3213,7 @@ window.CURRENT = {
 },
 {
 "name": "Raghunandan Rao",
+"page": "Raghunandan Rao",
 "constituency": "Medak",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2819,6 +3221,7 @@ window.CURRENT = {
 },
 {
 "name": "Etela Rajender",
+"page": "Etela Rajender",
 "constituency": "Malkajgiri",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2826,6 +3229,7 @@ window.CURRENT = {
 },
 {
 "name": "G. Kishan Reddy",
+"page": "G. Kishan Reddy",
 "constituency": "Secunderabad",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2833,6 +3237,7 @@ window.CURRENT = {
 },
 {
 "name": "Asaduddin Owaisi",
+"page": "Asaduddin Owaisi",
 "constituency": "Hyderabad",
 "state": "Telangana",
 "party": "All India Majlis-e-Ittehadul Muslimeen",
@@ -2840,6 +3245,7 @@ window.CURRENT = {
 },
 {
 "name": "Konda Vishweshwar Reddy",
+"page": "Konda Vishweshwar Reddy",
 "constituency": "Chevella",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2847,6 +3253,7 @@ window.CURRENT = {
 },
 {
 "name": "D. K. Aruna",
+"page": "D. K. Aruna",
 "constituency": "Mahbubnagar",
 "state": "Telangana",
 "party": "Bharatiya Janata Party",
@@ -2854,6 +3261,7 @@ window.CURRENT = {
 },
 {
 "name": "Mallu Ravi",
+"page": "Mallu Ravi",
 "constituency": "Nagarkurnool (SC)",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2861,6 +3269,7 @@ window.CURRENT = {
 },
 {
 "name": "Raghuveer Reddy Kunduru",
+"page": "Kunduru Raghuveer",
 "constituency": "Nalgonda",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2868,6 +3277,7 @@ window.CURRENT = {
 },
 {
 "name": "Chamala Kiran Kumar Reddy",
+"page": "Chamala Kiran Kumar Reddy",
 "constituency": "Bhongir",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2875,6 +3285,7 @@ window.CURRENT = {
 },
 {
 "name": "Kadiyam Kavya",
+"page": "Kadiyam Kavya",
 "constituency": "Warangal (SC)",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2882,6 +3293,7 @@ window.CURRENT = {
 },
 {
 "name": "Balram Naik",
+"page": "Balram Naik",
 "constituency": "Mahabubabad (ST)",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2889,6 +3301,7 @@ window.CURRENT = {
 },
 {
 "name": "R. Raghuram Reddy",
+"page": "Ramasahayam Raghuram Reddy",
 "constituency": "Khammam",
 "state": "Telangana",
 "party": "Indian National Congress",
@@ -2896,6 +3309,7 @@ window.CURRENT = {
 },
 {
 "name": "Biplab Kumar Deb",
+"page": "Biplab Kumar Deb",
 "constituency": "Tripura West",
 "state": "Tripura",
 "party": "Bharatiya Janata Party",
@@ -2903,6 +3317,7 @@ window.CURRENT = {
 },
 {
 "name": "Kriti Devi Debbarman",
+"page": "Kriti Devi Debbarman",
 "constituency": "Tripura East (ST)",
 "state": "Tripura",
 "party": "Bharatiya Janata Party",
@@ -2910,6 +3325,7 @@ window.CURRENT = {
 },
 {
 "name": "Imran Masood",
+"page": "Imran Masood",
 "constituency": "Saharanpur",
 "state": "Uttar Pradesh",
 "party": "Indian National Congress",
@@ -2917,6 +3333,7 @@ window.CURRENT = {
 },
 {
 "name": "Iqra Choudhary",
+"page": "Iqra Choudhary",
 "constituency": "Kairana",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -2924,6 +3341,7 @@ window.CURRENT = {
 },
 {
 "name": "Harendra Singh Malik",
+"page": "Harendra Singh Malik",
 "constituency": "Muzaffarnagar",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -2931,6 +3349,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandan Chauhan",
+"page": "Chandan Chauhan",
 "constituency": "Bijnor",
 "state": "Uttar Pradesh",
 "party": "Rashtriya Lok Dal",
@@ -2938,6 +3357,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandrashekhar Azad",
+"page": "Chandrashekhar Azad (politician)",
 "constituency": "Nagina (SC)",
 "state": "Uttar Pradesh",
 "party": "Aazad Samaj Party (Kanshi Ram)",
@@ -2945,6 +3365,7 @@ window.CURRENT = {
 },
 {
 "name": "Ruchi Veera",
+"page": "Ruchi Veera",
 "constituency": "Moradabad",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -2952,6 +3373,7 @@ window.CURRENT = {
 },
 {
 "name": "Mohibbullah Nadvi",
+"page": "Mohibbullah Nadvi",
 "constituency": "Rampur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -2959,6 +3381,7 @@ window.CURRENT = {
 },
 {
 "name": "Zia ur Rahman Barq",
+"page": "Zia ur Rahman Barq",
 "constituency": "Sambhal",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -2966,6 +3389,7 @@ window.CURRENT = {
 },
 {
 "name": "Kanwar Singh Tanwar",
+"page": "Kanwar Singh Tanwar",
 "constituency": "Amroha",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -2973,6 +3397,7 @@ window.CURRENT = {
 },
 {
 "name": "Arun Govil",
+"page": "Arun Govil",
 "constituency": "Meerut",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -2980,6 +3405,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajkumar Sangwan",
+"page": "Rajkumar Sangwan",
 "constituency": "Baghpat",
 "state": "Uttar Pradesh",
 "party": "Rashtriya Lok Dal",
@@ -2987,6 +3413,7 @@ window.CURRENT = {
 },
 {
 "name": "Atul Garg",
+"page": "Atul Garg",
 "constituency": "Ghaziabad",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -2994,6 +3421,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahesh Sharma",
+"page": "Mahesh Sharma",
 "constituency": "Gautam Buddha Nagar",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3001,6 +3429,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhola Singh",
+"page": "Bhola Singh (Uttar Pradesh politician)",
 "constituency": "Bulandshahr (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3008,6 +3437,7 @@ window.CURRENT = {
 },
 {
 "name": "Satish Kumar Gautam",
+"page": "Satish Kumar Gautam",
 "constituency": "Aligarh",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3015,6 +3445,7 @@ window.CURRENT = {
 },
 {
 "name": "Anoop Pradhan",
+"page": "Anoop Pradhan",
 "constituency": "Hathras (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3022,6 +3453,7 @@ window.CURRENT = {
 },
 {
 "name": "Hema Malini",
+"page": "Hema Malini",
 "constituency": "Mathura",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3029,6 +3461,7 @@ window.CURRENT = {
 },
 {
 "name": "S.P. Singh Baghel",
+"page": "S.P. Singh Baghel",
 "constituency": "Agra (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3036,6 +3469,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajkumar Chahar",
+"page": "Rajkumar Chahar",
 "constituency": "Fatehpur Sikri",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3043,6 +3477,7 @@ window.CURRENT = {
 },
 {
 "name": "Akshay Yadav",
+"page": "Akshay Yadav",
 "constituency": "Firozabad",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3050,6 +3485,7 @@ window.CURRENT = {
 },
 {
 "name": "Dimple Yadav",
+"page": "Dimple Yadav",
 "constituency": "Mainpuri",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3057,6 +3493,7 @@ window.CURRENT = {
 },
 {
 "name": "Devesh Shakya",
+"page": "Devesh Shakya",
 "constituency": "Etah",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3064,6 +3501,7 @@ window.CURRENT = {
 },
 {
 "name": "Aditya Yadav",
+"page": "Aditya Yadav",
 "constituency": "Badaun",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3071,6 +3509,7 @@ window.CURRENT = {
 },
 {
 "name": "Neeraj Kushwaha Maurya",
+"page": "Neeraj Kushwaha Maurya",
 "constituency": "Aonla",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3078,6 +3517,7 @@ window.CURRENT = {
 },
 {
 "name": "Chhatrapal Singh Gangwar",
+"page": "Chhatrapal Singh Gangwar",
 "constituency": "Bareilly",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3085,6 +3525,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitin Prasada",
+"page": "Jitin Prasada",
 "constituency": "Pilibhit",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3092,6 +3533,7 @@ window.CURRENT = {
 },
 {
 "name": "Arun Kumar Sagar",
+"page": "Arun Kumar Sagar",
 "constituency": "Shahjahanpur (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3099,6 +3541,7 @@ window.CURRENT = {
 },
 {
 "name": "Utkarsh Verma",
+"page": "Utkarsh Verma",
 "constituency": "Kheri",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3106,6 +3549,7 @@ window.CURRENT = {
 },
 {
 "name": "Anand Bhadauriya",
+"page": "Anand Bhadauriya",
 "constituency": "Dhaurahra",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3113,6 +3557,7 @@ window.CURRENT = {
 },
 {
 "name": "Rakesh Rathore",
+"page": "Rakesh Rathore",
 "constituency": "Sitapur",
 "state": "Uttar Pradesh",
 "party": "Indian National Congress",
@@ -3120,6 +3565,7 @@ window.CURRENT = {
 },
 {
 "name": "Jai Prakash",
+"page": "Jai Prakash",
 "constituency": "Hardoi (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3127,6 +3573,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashok Kumar Rawat",
+"page": "Ashok Kumar Rawat",
 "constituency": "Misrikh (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3134,6 +3581,7 @@ window.CURRENT = {
 },
 {
 "name": "Sakshi Maharaj",
+"page": "Sakshi Maharaj",
 "constituency": "Unnao",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3141,6 +3589,7 @@ window.CURRENT = {
 },
 {
 "name": "R. K. Chaudhary",
+"page": "R. K. Chaudhary",
 "constituency": "Mohanlalganj (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3148,6 +3597,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajnath Singh",
+"page": "Rajnath Singh",
 "constituency": "Lucknow",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3155,6 +3605,7 @@ window.CURRENT = {
 },
 {
 "name": "Rahul Gandhi",
+"page": "Rahul Gandhi",
 "constituency": "Rae Bareli",
 "state": "Uttar Pradesh",
 "party": "Indian National Congress",
@@ -3162,6 +3613,7 @@ window.CURRENT = {
 },
 {
 "name": "Kishori Lal Sharma",
+"page": "Kishori Lal Sharma",
 "constituency": "Amethi",
 "state": "Uttar Pradesh",
 "party": "Indian National Congress",
@@ -3169,6 +3621,7 @@ window.CURRENT = {
 },
 {
 "name": "Rambhual Nishad",
+"page": "Rambhual Nishad",
 "constituency": "Sultanpur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3176,6 +3629,7 @@ window.CURRENT = {
 },
 {
 "name": "S. P. Singh Patel",
+"page": "S. P. Singh Patel",
 "constituency": "Pratapgarh",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3183,6 +3637,7 @@ window.CURRENT = {
 },
 {
 "name": "Mukesh Rajput",
+"page": "Mukesh Rajput",
 "constituency": "Farrukhabad",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3190,6 +3645,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitendra Kumar Dohare",
+"page": "Jitendra Kumar Dohare",
 "constituency": "Etawah (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3197,6 +3653,7 @@ window.CURRENT = {
 },
 {
 "name": "Akhilesh Yadav",
+"page": "Akhilesh Yadav",
 "constituency": "Kannauj",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3204,6 +3661,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramesh Awasthi",
+"page": "Ramesh Awasthi",
 "constituency": "Kanpur",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3211,6 +3669,7 @@ window.CURRENT = {
 },
 {
 "name": "Devendra Singh Bhole",
+"page": "Devendra Singh Bhole",
 "constituency": "Akbarpur",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3218,6 +3677,7 @@ window.CURRENT = {
 },
 {
 "name": "Narayan Das Ahirwar",
+"page": "Narayan Das Ahirwar",
 "constituency": "Jalaun (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3225,6 +3685,7 @@ window.CURRENT = {
 },
 {
 "name": "Anurag Sharma",
+"page": "Anurag Sharma (politician)",
 "constituency": "Jhansi",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3232,6 +3693,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajendra Singh Lodhi",
+"page": "Ajendra Singh Lodhi",
 "constituency": "Hamirpur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3239,6 +3701,7 @@ window.CURRENT = {
 },
 {
 "name": "Krishna Devi Patel",
+"page": "Krishna Devi Shivshanker Patel",
 "constituency": "Banda",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3246,6 +3709,7 @@ window.CURRENT = {
 },
 {
 "name": "Naresh Uttam Patel",
+"page": "Naresh Uttam Patel",
 "constituency": "Fatehpur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3253,6 +3717,7 @@ window.CURRENT = {
 },
 {
 "name": "Pushpendra Saroj",
+"page": "Pushpendra Saroj (politician)",
 "constituency": "Kaushambi (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3260,6 +3725,7 @@ window.CURRENT = {
 },
 {
 "name": "Praveen Patel",
+"page": "Praveen Patel",
 "constituency": "Phulpur",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3267,6 +3733,7 @@ window.CURRENT = {
 },
 {
 "name": "Ujjwal Rewati Raman Singh",
+"page": "Ujjwal Rewati Raman Singh",
 "constituency": "Allahabad",
 "state": "Uttar Pradesh",
 "party": "Indian National Congress",
@@ -3274,6 +3741,7 @@ window.CURRENT = {
 },
 {
 "name": "Tanuj Punia",
+"page": "Tanuj Punia",
 "constituency": "Barabanki (SC)",
 "state": "Uttar Pradesh",
 "party": "Indian National Congress",
@@ -3281,6 +3749,7 @@ window.CURRENT = {
 },
 {
 "name": "Awadhesh Prasad",
+"page": "Awadhesh Prasad",
 "constituency": "Faizabad",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3288,6 +3757,7 @@ window.CURRENT = {
 },
 {
 "name": "Lalji Verma",
+"page": "Lalji Verma",
 "constituency": "Ambedkar Nagar",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3295,6 +3765,7 @@ window.CURRENT = {
 },
 {
 "name": "Anand Kumar",
+"page": "Anand Kumar (UP Politician)",
 "constituency": "Bahraich (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3302,6 +3773,7 @@ window.CURRENT = {
 },
 {
 "name": "Karan Bhushan Singh",
+"page": "Karan Bhushan Singh (politician)",
 "constituency": "Kaiserganj",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3309,6 +3781,7 @@ window.CURRENT = {
 },
 {
 "name": "Ram Shiromani Verma",
+"page": "Ram Shiromani Verma",
 "constituency": "Shrawasti",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3316,6 +3789,7 @@ window.CURRENT = {
 },
 {
 "name": "Kirti Vardhan Singh",
+"page": "Kirti Vardhan Singh",
 "constituency": "Gonda",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3323,6 +3797,7 @@ window.CURRENT = {
 },
 {
 "name": "Jagdambika Pal",
+"page": "Jagdambika Pal",
 "constituency": "Domariyaganj",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3330,6 +3805,7 @@ window.CURRENT = {
 },
 {
 "name": "Ram Prasad Chaudhary",
+"page": "Ram Prasad Chaudhary",
 "constituency": "Basti",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3337,6 +3813,7 @@ window.CURRENT = {
 },
 {
 "name": "Laxmikant Nishad",
+"page": "Laxmikant Nishad",
 "constituency": "Sant Kabir Nagar",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3344,6 +3821,7 @@ window.CURRENT = {
 },
 {
 "name": "Pankaj Chaudhary",
+"page": "Pankaj Chaudhary",
 "constituency": "Maharajganj",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3351,6 +3829,7 @@ window.CURRENT = {
 },
 {
 "name": "Ravi Kishan",
+"page": "Ravi Kishan",
 "constituency": "Gorakhpur",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3358,6 +3837,7 @@ window.CURRENT = {
 },
 {
 "name": "Vijay Kumar Dubey",
+"page": "Vijay Kumar Dubey",
 "constituency": "Kushi Nagar",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3365,6 +3845,7 @@ window.CURRENT = {
 },
 {
 "name": "Shashank Mani",
+"page": "Shashank Mani",
 "constituency": "Deoria",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3372,6 +3853,7 @@ window.CURRENT = {
 },
 {
 "name": "Kamlesh Paswan",
+"page": "Kamlesh Paswan",
 "constituency": "Bansgaon (SC)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3379,6 +3861,7 @@ window.CURRENT = {
 },
 {
 "name": "Daroga Saroj",
+"page": "Daroga Saroj",
 "constituency": "Lalganj (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3386,6 +3869,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharmendra Yadav",
+"page": "Dharmendra Yadav",
 "constituency": "Azamgarh",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3393,6 +3877,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajeev Kumar Rai",
+"page": "Rajeev Kumar Rai",
 "constituency": "Ghosi",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3400,6 +3885,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramashankar Rajbhar",
+"page": "Ramashankar Rajbhar",
 "constituency": "Salempur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3407,6 +3893,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanatan Pandey",
+"page": "Sanatan Pandey",
 "constituency": "Ballia",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3414,6 +3901,7 @@ window.CURRENT = {
 },
 {
 "name": "Babu Singh Kushwaha",
+"page": "Babu Singh Kushwaha",
 "constituency": "Jaunpur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3421,6 +3909,7 @@ window.CURRENT = {
 },
 {
 "name": "Priya Saroj",
+"page": "Priya Saroj",
 "constituency": "Machhlishahr (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3428,6 +3917,7 @@ window.CURRENT = {
 },
 {
 "name": "Afzal Ansari",
+"page": "Afzal Ansari",
 "constituency": "Ghazipur",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3435,6 +3925,7 @@ window.CURRENT = {
 },
 {
 "name": "Bijendra Singh",
+"page": "Bijendra Singh",
 "constituency": "Chandauli",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3442,6 +3933,7 @@ window.CURRENT = {
 },
 {
 "name": "Narendra Modi",
+"page": "Narendra Modi",
 "constituency": "Varanasi",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3449,6 +3941,7 @@ window.CURRENT = {
 },
 {
 "name": "Vinod Kumar Bind",
+"page": "Vinod Kumar Bind",
 "constituency": "Bhadohi",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janata Party",
@@ -3456,6 +3949,7 @@ window.CURRENT = {
 },
 {
 "name": "Anupriya Patel",
+"page": "Anupriya Patel",
 "constituency": "Mirzapur",
 "state": "Uttar Pradesh",
 "party": "Apna Dal (Soneylal)",
@@ -3463,6 +3957,7 @@ window.CURRENT = {
 },
 {
 "name": "Chhotelal Kharwar",
+"page": "Chhotelal Kharwar",
 "constituency": "Robertsganj (SC)",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
@@ -3470,6 +3965,7 @@ window.CURRENT = {
 },
 {
 "name": "Mala Rajya Laxmi Shah",
+"page": "Mala Rajya Laxmi Shah",
 "constituency": "Tehri Garhwal",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
@@ -3477,6 +3973,7 @@ window.CURRENT = {
 },
 {
 "name": "Anil Baluni",
+"page": "Anil Baluni",
 "constituency": "Garhwal",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
@@ -3484,6 +3981,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajay Tamta",
+"page": "Ajay Tamta",
 "constituency": "Almora (SC)",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
@@ -3491,6 +3989,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajay Bhatt",
+"page": "Ajay Bhatt (politician)",
 "constituency": "Nainital–Udhamsingh Nagar",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
@@ -3498,6 +3997,7 @@ window.CURRENT = {
 },
 {
 "name": "Trivendra Singh Rawat",
+"page": "Trivendra Singh Rawat",
 "constituency": "Haridwar",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
@@ -3505,6 +4005,7 @@ window.CURRENT = {
 },
 {
 "name": "Jagadish Basunia",
+"page": "Jagadish Chandra Barma Basunia",
 "constituency": "Cooch Behar (SC)",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3512,6 +4013,7 @@ window.CURRENT = {
 },
 {
 "name": "Manoj Tigga",
+"page": "Manoj Tigga",
 "constituency": "Alipurduars (ST)",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3519,6 +4021,7 @@ window.CURRENT = {
 },
 {
 "name": "Jayanta Kumar Roy",
+"page": "Jayanta Kumar Roy",
 "constituency": "Jalpaiguri (SC)",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3526,6 +4029,7 @@ window.CURRENT = {
 },
 {
 "name": "Raju Bista",
+"page": "Raju Bista",
 "constituency": "Darjeeling",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3533,6 +4037,7 @@ window.CURRENT = {
 },
 {
 "name": "Kartick Chandra Paul",
+"page": "Kartick Chandra Paul",
 "constituency": "Raiganj",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3540,6 +4045,7 @@ window.CURRENT = {
 },
 {
 "name": "Sukanta Majumdar",
+"page": "Sukanta Majumdar",
 "constituency": "Balurghat",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3547,6 +4053,7 @@ window.CURRENT = {
 },
 {
 "name": "Khagen Murmu",
+"page": "Khagen Murmu",
 "constituency": "Maldaha Uttar",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3554,6 +4061,7 @@ window.CURRENT = {
 },
 {
 "name": "Isha Khan Choudhury",
+"page": "Isha Khan Choudhury",
 "constituency": "Maldaha Dakshin",
 "state": "West Bengal",
 "party": "Indian National Congress",
@@ -3561,6 +4069,7 @@ window.CURRENT = {
 },
 {
 "name": "Khalilur Rahaman",
+"page": "Khalilur Rahaman",
 "constituency": "Jangipur",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3568,6 +4077,7 @@ window.CURRENT = {
 },
 {
 "name": "Yusuf Pathan",
+"page": "Yusuf Pathan",
 "constituency": "Baharampur",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3575,6 +4085,7 @@ window.CURRENT = {
 },
 {
 "name": "Abu Taher Khan",
+"page": "Abu Taher Khan",
 "constituency": "Murshidabad",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3582,6 +4093,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahua Moitra",
+"page": "Mahua Moitra",
 "constituency": "Krishnanagar",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3589,6 +4101,7 @@ window.CURRENT = {
 },
 {
 "name": "Jagannath Sarkar",
+"page": "Jagannath Sarkar (BJP politician)",
 "constituency": "Ranaghat (SC)",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3596,6 +4109,7 @@ window.CURRENT = {
 },
 {
 "name": "Shantanu Thakur",
+"page": "Shantanu Thakur",
 "constituency": "Bangaon (SC)",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3603,6 +4117,7 @@ window.CURRENT = {
 },
 {
 "name": "Partha Bhowmick",
+"page": "Partha Bhowmick",
 "constituency": "Barrackpur",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3610,6 +4125,7 @@ window.CURRENT = {
 },
 {
 "name": "Saugata Roy",
+"page": "Saugata Roy",
 "constituency": "Dum Dum",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3617,6 +4133,7 @@ window.CURRENT = {
 },
 {
 "name": "Kakoli Ghosh Dastidar",
+"page": "Kakoli Ghosh Dastidar",
 "constituency": "Barasat",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3624,6 +4141,7 @@ window.CURRENT = {
 },
 {
 "name": "Pratima Mondal",
+"page": "Pratima Mondal",
 "constituency": "Jaynagar (SC)",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3631,6 +4149,7 @@ window.CURRENT = {
 },
 {
 "name": "Bapi Halder",
+"page": "Bapi Halder",
 "constituency": "Mathurapur (SC)",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3638,6 +4157,7 @@ window.CURRENT = {
 },
 {
 "name": "Abhishek Banerjee",
+"page": "Abhishek Banerjee (politician)",
 "constituency": "Diamond Harbour",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3645,6 +4165,7 @@ window.CURRENT = {
 },
 {
 "name": "Saayoni Ghosh",
+"page": "Saayoni Ghosh",
 "constituency": "Jadavpur",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3652,6 +4173,7 @@ window.CURRENT = {
 },
 {
 "name": "Mala Roy",
+"page": "Mala Roy",
 "constituency": "Kolkata Dakshin",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3659,6 +4181,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudip Bandyopadhyay",
+"page": "Sudip Bandyopadhyay",
 "constituency": "Kolkata Uttar",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3666,6 +4189,7 @@ window.CURRENT = {
 },
 {
 "name": "Prasun Banerjee",
+"page": "Prasun Banerjee",
 "constituency": "Howrah",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3673,6 +4197,7 @@ window.CURRENT = {
 },
 {
 "name": "Sajda Ahmed",
+"page": "Sajda Ahmed",
 "constituency": "Uluberia",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3680,6 +4205,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalyan Banerjee",
+"page": "Kalyan Banerjee (politician)",
 "constituency": "Sreerampur",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3687,6 +4213,7 @@ window.CURRENT = {
 },
 {
 "name": "Rachana Banerjee",
+"page": "Rachana Banerjee",
 "constituency": "Hooghly",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3694,6 +4221,7 @@ window.CURRENT = {
 },
 {
 "name": "Mitali Bag",
+"page": "Bag Mitali",
 "constituency": "Arambagh (SC)",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3701,6 +4229,7 @@ window.CURRENT = {
 },
 {
 "name": "Soumendu Adhikari",
+"page": "Adhikari Soumendu",
 "constituency": "Kanthi",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3708,6 +4237,7 @@ window.CURRENT = {
 },
 {
 "name": "Deepak Adhikari",
+"page": "Dev (Bengali actor)",
 "constituency": "Ghatal",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3715,6 +4245,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalipada Soren",
+"page": "Kalipada Soren",
 "constituency": "Jhargram (ST)",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3722,6 +4253,7 @@ window.CURRENT = {
 },
 {
 "name": "June Malia",
+"page": "June Malia",
 "constituency": "Medinipur",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3729,6 +4261,7 @@ window.CURRENT = {
 },
 {
 "name": "Jyotirmay Singh Mahato",
+"page": "Jyotirmay Singh Mahato",
 "constituency": "Purulia",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3736,6 +4269,7 @@ window.CURRENT = {
 },
 {
 "name": "Arup Chakraborty",
+"page": "Arup Chakraborty (politician)",
 "constituency": "Bankura",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3743,6 +4277,7 @@ window.CURRENT = {
 },
 {
 "name": "Saumitra Khan",
+"page": "Saumitra Khan",
 "constituency": "Bishnupur (SC)",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
@@ -3750,6 +4285,7 @@ window.CURRENT = {
 },
 {
 "name": "Sharmila Sarkar",
+"page": "Sharmila Sarkar",
 "constituency": "Bardhaman Purba (SC)",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3757,6 +4293,7 @@ window.CURRENT = {
 },
 {
 "name": "Kirti Azad",
+"page": "Kirti Azad",
 "constituency": "Bardhaman–Durgapur",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3764,6 +4301,7 @@ window.CURRENT = {
 },
 {
 "name": "Shatrughan Sinha",
+"page": "Shatrughan Sinha",
 "constituency": "Asansol",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
@@ -3771,6 +4309,7 @@ window.CURRENT = {
 },
 {
 "name": "Asit Kumar Mal",
+"page": "Asit Kumar Mal",
 "constituency": "Bolpur (SC)",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3778,6 +4317,7 @@ window.CURRENT = {
 },
 {
 "name": "Satabdi Roy",
+"page": "Satabdi Roy",
 "constituency": "Birbhum",
 "state": "West Bengal",
 "party": "Nationalist Citizens Party of India",
@@ -3809,6 +4349,7 @@ window.CURRENT = {
 "rajyaSabha": [
 {
 "name": "Bhashyam Rama Krishna",
+"page": "Bhashyam Rama Krishna",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
 "start": "22-Jun-2026",
@@ -3816,6 +4357,7 @@ window.CURRENT = {
 },
 {
 "name": "Sana Sathish",
+"page": "Sana Sathish",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
 "start": "22-Jun-2026",
@@ -3823,6 +4365,7 @@ window.CURRENT = {
 },
 {
 "name": "Chintakayala Vijay",
+"page": "Vijay Chintakayala",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
 "start": "22-Jun-2026",
@@ -3830,6 +4373,7 @@ window.CURRENT = {
 },
 {
 "name": "Beeda Masthan Rao",
+"page": "Beeda Masthan Rao",
 "state": "Andhra Pradesh",
 "party": "Telugu Desam Party",
 "start": "13-Dec-2024",
@@ -3837,6 +4381,7 @@ window.CURRENT = {
 },
 {
 "name": "Y. V. Subba Reddy",
+"page": "Y. V. Subba Reddy",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
 "start": "03-Apr-2024",
@@ -3844,6 +4389,7 @@ window.CURRENT = {
 },
 {
 "name": "Meda Raghunadha Reddy",
+"page": "Meda Raghunadha Reddy",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
 "start": "03-Apr-2024",
@@ -3851,6 +4397,7 @@ window.CURRENT = {
 },
 {
 "name": "Golla Babu Rao",
+"page": "Golla Babu Rao",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
 "start": "03-Apr-2024",
@@ -3858,6 +4405,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Niranjan Reddy",
+"page": "S. Niranjan Reddy",
 "state": "Andhra Pradesh",
 "party": "YSR Congress Party",
 "start": "22-Jun-2022",
@@ -3865,6 +4413,7 @@ window.CURRENT = {
 },
 {
 "name": "R. Krishnaiah",
+"page": "R. Krishnaiah",
 "state": "Andhra Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "13-Dec-2024",
@@ -3872,6 +4421,7 @@ window.CURRENT = {
 },
 {
 "name": "Paka Venkata Satyanarayana",
+"page": "P. Venkata Satyanarayana",
 "state": "Andhra Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "01-May-2025",
@@ -3879,6 +4429,7 @@ window.CURRENT = {
 },
 {
 "name": "Lingamaneni Ramesh",
+"page": "Lingamaneni Ramesh",
 "state": "Andhra Pradesh",
 "party": "Janasena Party",
 "start": "22-Jun-2026",
@@ -3886,6 +4437,7 @@ window.CURRENT = {
 },
 {
 "name": "Tai Tagak",
+"page": "Tai Tagak",
 "state": "Arunachal Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "24-Jun-2026",
@@ -3893,6 +4445,7 @@ window.CURRENT = {
 },
 {
 "name": "Jogen Mohan",
+"page": "Jogen Mohan",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2026",
@@ -3900,6 +4453,7 @@ window.CURRENT = {
 },
 {
 "name": "Terash Gowalla",
+"page": "Terash Gowalla",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2026",
@@ -3907,6 +4461,7 @@ window.CURRENT = {
 },
 {
 "name": "Kanad Purkayastha",
+"page": "Kanad Purkayastha",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
 "start": "15-Jun-2025",
@@ -3914,6 +4469,7 @@ window.CURRENT = {
 },
 {
 "name": "Pabitra Margherita",
+"page": "Pabitra Margherita",
 "state": "Assam",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2022",
@@ -3921,6 +4477,7 @@ window.CURRENT = {
 },
 {
 "name": "Pramod Boro",
+"page": "Pramod Boro",
 "state": "Assam",
 "party": "United People's Party Liberal",
 "start": "10-Apr-2026",
@@ -3928,6 +4485,7 @@ window.CURRENT = {
 },
 {
 "name": "Rwngwra Narzary",
+"page": "Rwngwra Narzary",
 "state": "Assam",
 "party": "United People's Party Liberal",
 "start": "03-Apr-2022",
@@ -3935,6 +4493,7 @@ window.CURRENT = {
 },
 {
 "name": "Birendra Prasad Baishya",
+"page": "Birendra Prasad Baishya",
 "state": "Assam",
 "party": "Asom Gana Parishad",
 "start": "15-Jun-2025",
@@ -3942,6 +4501,7 @@ window.CURRENT = {
 },
 {
 "name": "Nitin Nabin",
+"page": "Nitin Nabin",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2026",
@@ -3949,6 +4509,7 @@ window.CURRENT = {
 },
 {
 "name": "Shivesh Kumar",
+"page": "Shivesh Kumar",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2026",
@@ -3956,6 +4517,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharamshila Gupta",
+"page": "Dharamshila Gupta",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -3963,6 +4525,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhim Singh",
+"page": "Bhim Singh (Bihar politician)",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -3970,6 +4533,7 @@ window.CURRENT = {
 },
 {
 "name": "Satish Chandra Dubey",
+"page": "Satish Chandra Dubey",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "08-Jul-2022",
@@ -3977,6 +4541,7 @@ window.CURRENT = {
 },
 {
 "name": "Shambhu Sharan Patel",
+"page": "Shambhu Sharan Patel",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "08-Jul-2022",
@@ -3984,6 +4549,7 @@ window.CURRENT = {
 },
 {
 "name": "Manan Kumar Mishra",
+"page": "Manan Kumar Mishra",
 "state": "Bihar",
 "party": "Bharatiya Janata Party",
 "start": "28-Aug-2024",
@@ -3991,6 +4557,7 @@ window.CURRENT = {
 },
 {
 "name": "Nitish Kumar",
+"page": "Nitish Kumar",
 "state": "Bihar",
 "party": "Janata Dal (United)",
 "start": "10-Apr-2026",
@@ -3998,6 +4565,7 @@ window.CURRENT = {
 },
 {
 "name": "Ram Nath Thakur",
+"page": "Ram Nath Thakur",
 "state": "Bihar",
 "party": "Janata Dal (United)",
 "start": "10-Apr-2026",
@@ -4005,6 +4573,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Kumar Jha",
+"page": "Sanjay Kumar Jha",
 "state": "Bihar",
 "party": "Janata Dal (United)",
 "start": "03-Apr-2024",
@@ -4012,6 +4581,7 @@ window.CURRENT = {
 },
 {
 "name": "Khiru Mahto",
+"page": "Khiru Mahto",
 "state": "Bihar",
 "party": "Janata Dal (United)",
 "start": "08-Jul-2022",
@@ -4019,6 +4589,7 @@ window.CURRENT = {
 },
 {
 "name": "Manoj Jha",
+"page": "Manoj Jha",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
 "start": "03-Apr-2024",
@@ -4026,6 +4597,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Yadav",
+"page": "Sanjay Yadav (Bihar politician)",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
 "start": "03-Apr-2024",
@@ -4033,6 +4605,7 @@ window.CURRENT = {
 },
 {
 "name": "Faiyaz Ahmad",
+"page": "Faiyaz Ahmad",
 "state": "Bihar",
 "party": "Rashtriya Janata Dal",
 "start": "08-Jul-2022",
@@ -4040,6 +4613,7 @@ window.CURRENT = {
 },
 {
 "name": "Upendra Kushwaha",
+"page": "Upendra Kushwaha",
 "state": "Bihar",
 "party": "Rashtriya Lok Morcha",
 "start": "10-Apr-2026",
@@ -4047,6 +4621,7 @@ window.CURRENT = {
 },
 {
 "name": "Akhilesh Prasad Singh",
+"page": "Akhilesh Prasad Singh",
 "state": "Bihar",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4054,6 +4629,7 @@ window.CURRENT = {
 },
 {
 "name": "Phulo Devi Netam",
+"page": "Phulo Devi Netam",
 "state": "Chhattisgarh",
 "party": "Indian National Congress",
 "start": "10-Apr-2026",
@@ -4061,6 +4637,7 @@ window.CURRENT = {
 },
 {
 "name": "Ranjeet Ranjan",
+"page": "Ranjeet Ranjan",
 "state": "Chhattisgarh",
 "party": "Indian National Congress",
 "start": "30-Jun-2022",
@@ -4068,6 +4645,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajeev Shukla",
+"page": "Rajeev Shukla",
 "state": "Chhattisgarh",
 "party": "Indian National Congress",
 "start": "30-Jun-2022",
@@ -4075,6 +4653,7 @@ window.CURRENT = {
 },
 {
 "name": "Laxmi Verma",
+"page": "Laxmi Verma",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2026",
@@ -4082,6 +4661,7 @@ window.CURRENT = {
 },
 {
 "name": "Raja Devendra Pratap Singh",
+"page": "Devendra Pratap Singh (Chhattisgarh politician)",
 "state": "Chhattisgarh",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4089,6 +4669,7 @@ window.CURRENT = {
 },
 {
 "name": "Sadanand Tanavade",
+"page": "Sadanand Tanavade",
 "state": "Goa",
 "party": "Bharatiya Janata Party",
 "start": "29-Jul-2023",
@@ -4096,6 +4677,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajesh Shukla",
+"page": "Rajesh Shukla (politician)",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4103,6 +4685,7 @@ window.CURRENT = {
 },
 {
 "name": "Mukesh Rathwa",
+"page": "Mukesh Rathwa",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4110,6 +4693,7 @@ window.CURRENT = {
 },
 {
 "name": "Mansingh Parmar",
+"page": "Mansingh Parmar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4117,6 +4701,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitendra Kanjariya",
+"page": "Jitendra Kanjariya",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4124,6 +4709,7 @@ window.CURRENT = {
 },
 {
 "name": "J. P. Nadda",
+"page": "J. P. Nadda",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4131,6 +4717,7 @@ window.CURRENT = {
 },
 {
 "name": "Govind Dholakia",
+"page": "Govind Dholakia",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4138,6 +4725,7 @@ window.CURRENT = {
 },
 {
 "name": "Mayankbhai Nayak",
+"page": "Mayankbhai Nayak",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4145,6 +4733,7 @@ window.CURRENT = {
 },
 {
 "name": "Jasvantsinh Parmar",
+"page": "Jasvantsinh Parmar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4152,6 +4741,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Jaishankar",
+"page": "S. Jaishankar",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "19-Aug-2023",
@@ -4159,6 +4749,7 @@ window.CURRENT = {
 },
 {
 "name": "Kesridevsinh Jhala",
+"page": "Kesridevsinh Jhala",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "19-Aug-2023",
@@ -4166,6 +4757,7 @@ window.CURRENT = {
 },
 {
 "name": "Babubhai Desai",
+"page": "Babubhai Desai",
 "state": "Gujarat",
 "party": "Bharatiya Janata Party",
 "start": "19-Aug-2023",
@@ -4173,6 +4765,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Bhatia",
+"page": "Sanjay Bhatia",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2026",
@@ -4180,6 +4773,7 @@ window.CURRENT = {
 },
 {
 "name": "Subhash Barala",
+"page": "Subhash Barala",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4187,6 +4781,7 @@ window.CURRENT = {
 },
 {
 "name": "Rekha Sharma",
+"page": "Rekha Sharma (Indian politician)",
 "state": "Haryana",
 "party": "Bharatiya Janata Party",
 "start": "13-Dec-2024",
@@ -4194,6 +4789,7 @@ window.CURRENT = {
 },
 {
 "name": "Karamvir Singh Boudh",
+"page": "Karamvir Singh Boudh",
 "state": "Haryana",
 "party": "Indian National Congress",
 "start": "10-Apr-2026",
@@ -4201,6 +4797,7 @@ window.CURRENT = {
 },
 {
 "name": "Kartikeya Sharma",
+"page": "Kartikeya Sharma",
 "state": "Haryana",
 "party": "Independent",
 "start": "02-Aug-2022",
@@ -4208,6 +4805,7 @@ window.CURRENT = {
 },
 {
 "name": "Harsh Mahajan",
+"page": "Harsh Mahajan",
 "state": "Himachal Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4215,6 +4813,7 @@ window.CURRENT = {
 },
 {
 "name": "Sikander Kumar",
+"page": "Sikander Kumar",
 "state": "Himachal Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2022",
@@ -4222,6 +4821,7 @@ window.CURRENT = {
 },
 {
 "name": "Anurag Sharma",
+"page": "",
 "state": "Himachal Pradesh",
 "party": "Indian National Congress",
 "start": "10-Apr-2026",
@@ -4229,6 +4829,7 @@ window.CURRENT = {
 },
 {
 "name": "Baidyanath Ram",
+"page": "Baidyanath Ram",
 "state": "Jharkhand",
 "party": "Jharkhand Mukti Morcha",
 "start": "22-Jun-2026",
@@ -4236,6 +4837,7 @@ window.CURRENT = {
 },
 {
 "name": "Sarfaraz Ahmad",
+"page": "Sarfaraz Ahmad",
 "state": "Jharkhand",
 "party": "Jharkhand Mukti Morcha",
 "start": "04-May-2024",
@@ -4243,6 +4845,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahua Maji",
+"page": "Mahua Maji",
 "state": "Jharkhand",
 "party": "Jharkhand Mukti Morcha",
 "start": "08-Jul-2022",
@@ -4250,6 +4853,7 @@ window.CURRENT = {
 },
 {
 "name": "Pradip Kumar Varma",
+"page": "Pradip Kumar Varma",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
 "start": "04-May-2024",
@@ -4257,6 +4861,7 @@ window.CURRENT = {
 },
 {
 "name": "Aditya Sahu",
+"page": "Aditya Sahu",
 "state": "Jharkhand",
 "party": "Bharatiya Janata Party",
 "start": "08-Jul-2022",
@@ -4264,6 +4869,7 @@ window.CURRENT = {
 },
 {
 "name": "Parimal Nathwani",
+"page": "Parimal Nathwani",
 "state": "Jharkhand",
 "party": "Independent",
 "start": "22-Jun-2026",
@@ -4271,6 +4877,7 @@ window.CURRENT = {
 },
 {
 "name": "Mallikarjun Kharge",
+"page": "Mallikarjun Kharge",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "26-Jun-2026",
@@ -4278,6 +4885,7 @@ window.CURRENT = {
 },
 {
 "name": "Pawan Khera",
+"page": "Pawan Khera",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "26-Jun-2026",
@@ -4285,6 +4893,7 @@ window.CURRENT = {
 },
 {
 "name": "Mansoor Ali Khan",
+"page": "Mansoor Ali Khan (Karnataka politician)",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "26-Jun-2026",
@@ -4292,6 +4901,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajay Maken",
+"page": "Ajay Maken",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4299,6 +4909,7 @@ window.CURRENT = {
 },
 {
 "name": "G. C. Chandrasekhar",
+"page": "G. C. Chandrasekhar",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4306,6 +4917,7 @@ window.CURRENT = {
 },
 {
 "name": "Syed Naseer Hussain",
+"page": "Syed Naseer Hussain",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4313,6 +4925,7 @@ window.CURRENT = {
 },
 {
 "name": "Jairam Ramesh",
+"page": "Jairam Ramesh",
 "state": "Karnataka",
 "party": "Indian National Congress",
 "start": "01-Jul-2022",
@@ -4320,6 +4933,7 @@ window.CURRENT = {
 },
 {
 "name": "M. Nagaraja",
+"page": "M. Nagaraja",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
 "start": "26-Jun-2026",
@@ -4327,6 +4941,7 @@ window.CURRENT = {
 },
 {
 "name": "Narayana Bhandage",
+"page": "Narayana Bhandage",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4334,6 +4949,7 @@ window.CURRENT = {
 },
 {
 "name": "Nirmala Sitharaman",
+"page": "Nirmala Sitharaman",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
 "start": "01-Jul-2022",
@@ -4341,6 +4957,7 @@ window.CURRENT = {
 },
 {
 "name": "Jaggesh",
+"page": "Jaggesh",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
 "start": "01-Jul-2022",
@@ -4348,6 +4965,7 @@ window.CURRENT = {
 },
 {
 "name": "Lehar Singh Siroya",
+"page": "Lehar Singh Siroya",
 "state": "Karnataka",
 "party": "Bharatiya Janata Party",
 "start": "01-Jul-2022",
@@ -4355,6 +4973,7 @@ window.CURRENT = {
 },
 {
 "name": "A. A. Rahim",
+"page": "A. A. Rahim (politician, born 1980)",
 "state": "Kerala",
 "party": "Communist Party of India (Marxist)",
 "start": "03-Apr-2022",
@@ -4362,6 +4981,7 @@ window.CURRENT = {
 },
 {
 "name": "V. Sivadasan",
+"page": "V. Sivadasan",
 "state": "Kerala",
 "party": "Communist Party of India (Marxist)",
 "start": "24-Apr-2021",
@@ -4369,6 +4989,7 @@ window.CURRENT = {
 },
 {
 "name": "John Brittas",
+"page": "John Brittas",
 "state": "Kerala",
 "party": "Communist Party of India (Marxist)",
 "start": "24-Apr-2021",
@@ -4376,6 +4997,7 @@ window.CURRENT = {
 },
 {
 "name": "P. P. Suneer",
+"page": "P. P. Suneer",
 "state": "Kerala",
 "party": "Communist Party of India",
 "start": "02-Jul-2024",
@@ -4383,6 +5005,7 @@ window.CURRENT = {
 },
 {
 "name": "P. Santhosh Kumar",
+"page": "P. Santhosh Kumar",
 "state": "Kerala",
 "party": "Communist Party of India",
 "start": "03-Apr-2022",
@@ -4390,6 +5013,7 @@ window.CURRENT = {
 },
 {
 "name": "Haris Beeran",
+"page": "Haris Beeran",
 "state": "Kerala",
 "party": "Indian Union Muslim League",
 "start": "02-Jul-2024",
@@ -4397,6 +5021,7 @@ window.CURRENT = {
 },
 {
 "name": "P. V. Abdul Wahab",
+"page": "P. V. Abdul Wahab",
 "state": "Kerala",
 "party": "Indian Union Muslim League",
 "start": "24-Apr-2021",
@@ -4404,6 +5029,7 @@ window.CURRENT = {
 },
 {
 "name": "Jose K. Mani",
+"page": "Jose K. Mani",
 "state": "Kerala",
 "party": "Kerala Congress (M)",
 "start": "02-Jul-2024",
@@ -4411,6 +5037,7 @@ window.CURRENT = {
 },
 {
 "name": "Jebi Mather",
+"page": "Jebi Mather",
 "state": "Kerala",
 "party": "Indian National Congress",
 "start": "03-Apr-2022",
@@ -4418,6 +5045,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahesh Kewat",
+"page": "Mahesh Kewat",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4425,6 +5053,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajneesh Agrawal",
+"page": "Rajneesh Agrawal",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4432,6 +5061,7 @@ window.CURRENT = {
 },
 {
 "name": "Tarun Chugh",
+"page": "Tarun Chugh",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4439,6 +5069,7 @@ window.CURRENT = {
 },
 {
 "name": "Maya Naroliya",
+"page": "Maya Naroliya",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4446,6 +5077,7 @@ window.CURRENT = {
 },
 {
 "name": "Umesh Nath Maharaj",
+"page": "Umesh Nath Maharaj",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4453,6 +5085,7 @@ window.CURRENT = {
 },
 {
 "name": "Bansilal Gurjar",
+"page": "Bansilal Gurjar",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -4460,6 +5093,7 @@ window.CURRENT = {
 },
 {
 "name": "Hardeep Singh Puri",
+"page": "Hardeep Singh Puri",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "05-Nov-2026",
@@ -4467,6 +5101,7 @@ window.CURRENT = {
 },
 {
 "name": "Sumitra Valmiki",
+"page": "Sumitra Valmiki",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "30-Jun-2022",
@@ -4474,6 +5109,7 @@ window.CURRENT = {
 },
 {
 "name": "Kavita Patidar",
+"page": "Kavita Patidar",
 "state": "Madhya Pradesh",
 "party": "Bharatiya Janata Party",
 "start": "30-Jun-2022",
@@ -4481,6 +5117,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashok Singh Yadav",
+"page": "Ashok Singh (politician, born 1963)",
 "state": "Madhya Pradesh",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4488,6 +5125,7 @@ window.CURRENT = {
 },
 {
 "name": "Vivek Tankha",
+"page": "Vivek Tankha",
 "state": "Madhya Pradesh",
 "party": "Indian National Congress",
 "start": "30-Jun-2022",
@@ -4495,6 +5133,7 @@ window.CURRENT = {
 },
 {
 "name": "Vinod Tawde",
+"page": "Vinod Tawde",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "03-Apr-2026",
@@ -4502,6 +5141,7 @@ window.CURRENT = {
 },
 {
 "name": "Maya Ivnate",
+"page": "Maya Ivnate",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "03-Apr-2026",
@@ -4509,6 +5149,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashok Chavan",
+"page": "Ashok Chavan",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "03-Apr-2024",
@@ -4516,6 +5157,7 @@ window.CURRENT = {
 },
 {
 "name": "Medha Kulkarni",
+"page": "Medha Vishram Kulkarni",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "03-Apr-2024",
@@ -4523,6 +5165,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajit Gopchade",
+"page": "Ajit Gopchade",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "03-Apr-2024",
@@ -4530,6 +5173,7 @@ window.CURRENT = {
 },
 {
 "name": "Anil Bonde",
+"page": "Anil Bonde",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "05-Jul-2022",
@@ -4537,6 +5181,7 @@ window.CURRENT = {
 },
 {
 "name": "Dhananjay Mahadik",
+"page": "Dhananjay Mahadik",
 "state": "Maharashtra",
 "party": "BJP",
 "start": "05-Jul-2022",
@@ -4544,6 +5189,7 @@ window.CURRENT = {
 },
 {
 "name": "Parth Pawar",
+"page": "Parth Pawar",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party",
 "start": "03-Apr-2026",
@@ -4551,6 +5197,7 @@ window.CURRENT = {
 },
 {
 "name": "Praful Patel",
+"page": "Praful Patel",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party",
 "start": "03-Apr-2024",
@@ -4558,6 +5205,7 @@ window.CURRENT = {
 },
 {
 "name": "Nitin Patil",
+"page": "Nitin Patil",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party",
 "start": "28-Aug-2024",
@@ -4565,6 +5213,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajendra Jain",
+"page": "Rajendra Jain",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party",
 "start": "08-Jun-2026",
@@ -4572,6 +5221,7 @@ window.CURRENT = {
 },
 {
 "name": "Jyoti Waghmare",
+"page": "Jyoti Waghmare",
 "state": "Maharashtra",
 "party": "Shiv Sena",
 "start": "03-Apr-2026",
@@ -4579,6 +5229,7 @@ window.CURRENT = {
 },
 {
 "name": "Milind Deora",
+"page": "Milind Deora",
 "state": "Maharashtra",
 "party": "Shiv Sena",
 "start": "03-Apr-2024",
@@ -4586,6 +5237,7 @@ window.CURRENT = {
 },
 {
 "name": "Chandrakant Handore",
+"page": "Chandrakant Handore",
 "state": "Maharashtra",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4593,6 +5245,7 @@ window.CURRENT = {
 },
 {
 "name": "Imran Pratapgarhi",
+"page": "Imran Pratapgarhi",
 "state": "Maharashtra",
 "party": "Indian National Congress",
 "start": "05-Jul-2022",
@@ -4600,6 +5253,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramdas Athawale",
+"page": "Ramdas Athawale",
 "state": "Maharashtra",
 "party": "Republican Party of India (A)",
 "start": "03-Apr-2026",
@@ -4607,6 +5261,7 @@ window.CURRENT = {
 },
 {
 "name": "Sharad Pawar",
+"page": "Sharad Pawar",
 "state": "Maharashtra",
 "party": "Nationalist Congress Party (Sharadchandra Pawar)",
 "start": "03-Apr-2026",
@@ -4614,6 +5269,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Raut",
+"page": "Sanjay Raut",
 "state": "Maharashtra",
 "party": "Shiv Sena (UBT)",
 "start": "05-Jul-2022",
@@ -4621,6 +5277,7 @@ window.CURRENT = {
 },
 {
 "name": "Adhikarimayum Sharda Devi",
+"page": "Adhikarimayum Sharda Devi",
 "state": "Manipur",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4628,6 +5285,7 @@ window.CURRENT = {
 },
 {
 "name": "James Sangma",
+"page": "James Sangma",
 "state": "Meghalaya",
 "party": "National People's Party (India)",
 "start": "22-Jun-2026",
@@ -4635,6 +5293,7 @@ window.CURRENT = {
 },
 {
 "name": "Khiangte Laltluangkima",
+"page": "Khiangte Laltluangkima",
 "state": "Mizoram",
 "party": "Zoram People's Movement",
 "start": "19-Jul-2026",
@@ -4642,6 +5301,7 @@ window.CURRENT = {
 },
 {
 "name": "Phangnon Konyak",
+"page": "Phangnon Konyak",
 "state": "Nagaland",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2022",
@@ -4649,6 +5309,7 @@ window.CURRENT = {
 },
 {
 "name": "Santrupt Misra",
+"page": "Santrupt Misra",
 "state": "Odisha",
 "party": "Biju Janata Dal",
 "start": "03-Apr-2026",
@@ -4656,6 +5317,7 @@ window.CURRENT = {
 },
 {
 "name": "Subhashish Khuntia",
+"page": "Subhashish Khuntia",
 "state": "Odisha",
 "party": "Biju Janata Dal",
 "start": "04-Apr-2024",
@@ -4663,6 +5325,7 @@ window.CURRENT = {
 },
 {
 "name": "Sasmit Patra",
+"page": "Sasmit Patra",
 "state": "Odisha",
 "party": "Biju Janata Dal",
 "start": "02-Jul-2022",
@@ -4670,6 +5333,7 @@ window.CURRENT = {
 },
 {
 "name": "Manas Mangaraj",
+"page": "Manas Mangaraj",
 "state": "Odisha",
 "party": "Biju Janata Dal",
 "start": "02-Jul-2022",
@@ -4677,6 +5341,7 @@ window.CURRENT = {
 },
 {
 "name": "Sulata Deo",
+"page": "Sulata Deo",
 "state": "Odisha",
 "party": "Biju Janata Dal",
 "start": "02-Jul-2022",
@@ -4684,6 +5349,7 @@ window.CURRENT = {
 },
 {
 "name": "Manmohan Samal",
+"page": "Manmohan Samal",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2026",
@@ -4691,6 +5357,7 @@ window.CURRENT = {
 },
 {
 "name": "Sujeet Kumar",
+"page": "Sujeet Kumar (politician)",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2026",
@@ -4698,6 +5365,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashwini Vaishnaw",
+"page": "Ashwini Vaishnaw",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
 "start": "04-Apr-2024",
@@ -4705,6 +5373,7 @@ window.CURRENT = {
 },
 {
 "name": "Debashish Samantaray",
+"page": "Debashish Samantaray",
 "state": "Odisha",
 "party": "Bharatiya Janata Party",
 "start": "08-Jun-2026",
@@ -4712,6 +5381,7 @@ window.CURRENT = {
 },
 {
 "name": "Dilip Ray",
+"page": "Dilip Ray",
 "state": "Odisha",
 "party": "Independent",
 "start": "03-Apr-2026",
@@ -4719,6 +5389,7 @@ window.CURRENT = {
 },
 {
 "name": "Vikramjit Singh Sahney",
+"page": "Vikramjit Singh Sahney",
 "state": "Punjab",
 "party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
@@ -4726,6 +5397,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashok Mittal",
+"page": "Ashok Mittal",
 "state": "Punjab",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2022",
@@ -4733,6 +5405,7 @@ window.CURRENT = {
 },
 {
 "name": "Raghav Chadha",
+"page": "Raghav Chadha",
 "state": "Punjab",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2022",
@@ -4740,6 +5413,7 @@ window.CURRENT = {
 },
 {
 "name": "Sandeep Pathak",
+"page": "Sandeep Pathak",
 "state": "Punjab",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2022",
@@ -4747,6 +5421,7 @@ window.CURRENT = {
 },
 {
 "name": "Harbhajan Singh",
+"page": "Harbhajan Singh",
 "state": "Punjab",
 "party": "Bharatiya Janata Party",
 "start": "10-Apr-2022",
@@ -4754,6 +5429,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajinder Gupta",
+"page": "Rajinder Gupta",
 "state": "Punjab",
 "party": "Bharatiya Janata Party",
 "start": "24-Oct-2025",
@@ -4761,6 +5437,7 @@ window.CURRENT = {
 },
 {
 "name": "Balbir Singh Seechewal",
+"page": "Balbir Singh Seechewal",
 "state": "Punjab",
 "party": "Aam Aadmi Party",
 "start": "05-Jul-2022",
@@ -4768,6 +5445,7 @@ window.CURRENT = {
 },
 {
 "name": "Satish Poonia",
+"page": "Satish Poonia",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4775,6 +5453,7 @@ window.CURRENT = {
 },
 {
 "name": "Alka Gurjar",
+"page": "Alka Gurjar",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
 "start": "22-Jun-2026",
@@ -4782,6 +5461,7 @@ window.CURRENT = {
 },
 {
 "name": "Chunnilal Garasiya",
+"page": "Chunnilal Garasiya",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
 "start": "04-Apr-2024",
@@ -4789,6 +5469,7 @@ window.CURRENT = {
 },
 {
 "name": "Madan Rathore",
+"page": "Madan Rathore",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
 "start": "04-Apr-2024",
@@ -4796,6 +5477,7 @@ window.CURRENT = {
 },
 {
 "name": "Ghanshyam Tiwari",
+"page": "Ghanshyam Tiwari (politician, born 1947)",
 "state": "Rajasthan",
 "party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
@@ -4803,6 +5485,7 @@ window.CURRENT = {
 },
 {
 "name": "Neeraj Dangi",
+"page": "Neeraj Dangi",
 "state": "Rajasthan",
 "party": "Indian National Congress",
 "start": "22-Jun-2026",
@@ -4810,6 +5493,7 @@ window.CURRENT = {
 },
 {
 "name": "Sonia Gandhi",
+"page": "Sonia Gandhi",
 "state": "Rajasthan",
 "party": "Indian National Congress",
 "start": "04-Apr-2024",
@@ -4817,6 +5501,7 @@ window.CURRENT = {
 },
 {
 "name": "Randeep Surjewala",
+"page": "Randeep Surjewala",
 "state": "Rajasthan",
 "party": "Indian National Congress",
 "start": "05-Jul-2022",
@@ -4824,6 +5509,7 @@ window.CURRENT = {
 },
 {
 "name": "Mukul Wasnik",
+"page": "Mukul Wasnik",
 "state": "Rajasthan",
 "party": "Indian National Congress",
 "start": "05-Jul-2022",
@@ -4831,6 +5517,7 @@ window.CURRENT = {
 },
 {
 "name": "Pramod Tiwari",
+"page": "Pramod Tiwari",
 "state": "Rajasthan",
 "party": "Indian National Congress",
 "start": "05-Jul-2022",
@@ -4838,6 +5525,7 @@ window.CURRENT = {
 },
 {
 "name": "Dorjee Tshering Lepcha",
+"page": "Dorjee Tshering Lepcha",
 "state": "Sikkim",
 "party": "Bharatiya Janata Party",
 "start": "24-Feb-2024",
@@ -4845,6 +5533,7 @@ window.CURRENT = {
 },
 {
 "name": "Tiruchi Siva",
+"page": "Tiruchi Siva",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "03-Apr-2026",
@@ -4852,6 +5541,7 @@ window.CURRENT = {
 },
 {
 "name": "Constandine Ravindran",
+"page": "Constandine Ravindran",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "03-Apr-2026",
@@ -4859,6 +5549,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajathi",
+"page": "Rakkiaiah",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "25-Jul-2025",
@@ -4866,6 +5557,7 @@ window.CURRENT = {
 },
 {
 "name": "S. R. Sivalingam",
+"page": "S. R. Sivalingam",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "25-Jul-2025",
@@ -4873,6 +5565,7 @@ window.CURRENT = {
 },
 {
 "name": "P. Wilson",
+"page": "P. Wilson",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "25-Jul-2025",
@@ -4880,6 +5573,7 @@ window.CURRENT = {
 },
 {
 "name": "K. R. N. Rajeshkumar",
+"page": "K. R. N. Rajeshkumar",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "30-Jun-2022",
@@ -4887,6 +5581,7 @@ window.CURRENT = {
 },
 {
 "name": "R. Girirajan",
+"page": "R. Girirajan",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "30-Jun-2022",
@@ -4894,6 +5589,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Kalyanasundaram",
+"page": "S. Kalyanasundaram",
 "state": "Tamil Nadu",
 "party": "Dravida Munnetra Kazhagam",
 "start": "30-Jun-2022",
@@ -4901,6 +5597,7 @@ window.CURRENT = {
 },
 {
 "name": "M. Thambidurai",
+"page": "M. Thambidurai",
 "state": "Tamil Nadu",
 "party": "All India Anna Dravida Munnetra Kazhagam",
 "start": "03-Apr-2026",
@@ -4908,6 +5605,7 @@ window.CURRENT = {
 },
 {
 "name": "M. Dhanapal",
+"page": "M. Dhanapal",
 "state": "Tamil Nadu",
 "party": "All India Anna Dravida Munnetra Kazhagam",
 "start": "25-Jul-2025",
@@ -4915,6 +5613,7 @@ window.CURRENT = {
 },
 {
 "name": "I. S. Inbadurai",
+"page": "I. S. Inbadurai",
 "state": "Tamil Nadu",
 "party": "All India Anna Dravida Munnetra Kazhagam",
 "start": "25-Jul-2025",
@@ -4922,6 +5621,7 @@ window.CURRENT = {
 },
 {
 "name": "R. Dharmar",
+"page": "R. Dharmar",
 "state": "Tamil Nadu",
 "party": "All India Anna Dravida Munnetra Kazhagam",
 "start": "30-Jun-2022",
@@ -4929,6 +5629,7 @@ window.CURRENT = {
 },
 {
 "name": "Christopher Tilak",
+"page": "Christopher Tilak",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
 "start": "03-Apr-2026",
@@ -4936,6 +5637,7 @@ window.CURRENT = {
 },
 {
 "name": "P. Chidambaram",
+"page": "P. Chidambaram",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
 "start": "30-Jun-2022",
@@ -4943,6 +5645,7 @@ window.CURRENT = {
 },
 {
 "name": "Praveen Chakravarty",
+"page": "Praveen Chakravarty",
 "state": "Tamil Nadu",
 "party": "Indian National Congress",
 "start": "08-Jun-2026",
@@ -4950,6 +5653,7 @@ window.CURRENT = {
 },
 {
 "name": "Anbumani Ramadoss",
+"page": "Anbumani Ramadoss",
 "state": "Tamil Nadu",
 "party": "Pattali Makkal Katchi",
 "start": "03-Apr-2026",
@@ -4957,6 +5661,7 @@ window.CURRENT = {
 },
 {
 "name": "L.K. Sudhish",
+"page": "L.K. Sudhish",
 "state": "Tamil Nadu",
 "party": "Desiya Murpokku Dravida Kazhagam",
 "start": "03-Apr-2026",
@@ -4964,6 +5669,7 @@ window.CURRENT = {
 },
 {
 "name": "Kamal Haasan",
+"page": "Kamal Haasan",
 "state": "Tamil Nadu",
 "party": "Makkal Needhi Maiam",
 "start": "25-Jul-2025",
@@ -4971,6 +5677,7 @@ window.CURRENT = {
 },
 {
 "name": "Vem Narender Reddy",
+"page": "Vem Narender Reddy",
 "state": "Telangana",
 "party": "Indian National Congress",
 "start": "10-Apr-2026",
@@ -4978,6 +5685,7 @@ window.CURRENT = {
 },
 {
 "name": "Abhishek Singhvi",
+"page": "Abhishek Singhvi",
 "state": "Telangana",
 "party": "Indian National Congress",
 "start": "10-Apr-2026",
@@ -4985,6 +5693,7 @@ window.CURRENT = {
 },
 {
 "name": "M. Anil Kumar Yadav",
+"page": "M. Anil Kumar Yadav",
 "state": "Telangana",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4992,6 +5701,7 @@ window.CURRENT = {
 },
 {
 "name": "Renuka Chowdhury",
+"page": "Renuka Chowdhury",
 "state": "Telangana",
 "party": "Indian National Congress",
 "start": "03-Apr-2024",
@@ -4999,6 +5709,7 @@ window.CURRENT = {
 },
 {
 "name": "Vaddiraju Ravichandra",
+"page": "Vaddiraju Ravichandra",
 "state": "Telangana",
 "party": "Bharat Rashtra Samithi",
 "start": "03-Apr-2024",
@@ -5006,6 +5717,7 @@ window.CURRENT = {
 },
 {
 "name": "B. Parthasaradhi Reddy",
+"page": "B. Parthasaradhi Reddy",
 "state": "Telangana",
 "party": "Bharat Rashtra Samithi",
 "start": "22-Jun-2022",
@@ -5013,6 +5725,7 @@ window.CURRENT = {
 },
 {
 "name": "D. Damodar Rao",
+"page": "D. Damodar Rao",
 "state": "Telangana",
 "party": "Bharat Rashtra Samithi",
 "start": "22-Jun-2022",
@@ -5020,6 +5733,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajib Bhattacharjee",
+"page": "Rajib Bhattacharjee",
 "state": "Tripura",
 "party": "Bharatiya Janata Party",
 "start": "04-Sep-2024",
@@ -5027,6 +5741,7 @@ window.CURRENT = {
 },
 {
 "name": "Dharmpal Singh",
+"page": "Dharmpal Singh",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5034,6 +5749,7 @@ window.CURRENT = {
 },
 {
 "name": "Radha Kant Ojha",
+"page": "Radha Kant Ojha",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5041,6 +5757,7 @@ window.CURRENT = {
 },
 {
 "name": "Prakash Pal",
+"page": "Prakash Pal",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5048,6 +5765,7 @@ window.CURRENT = {
 },
 {
 "name": "Vidyasagar Sonkar",
+"page": "Vidyasagar Sonkar",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5055,6 +5773,7 @@ window.CURRENT = {
 },
 {
 "name": "Gopi Krishna Pandey",
+"page": "Gopi Krishna Pandey",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5062,6 +5781,7 @@ window.CURRENT = {
 },
 {
 "name": "Priyanka Singh Rawat",
+"page": "Priyanka Singh Rawat",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5069,6 +5789,7 @@ window.CURRENT = {
 },
 {
 "name": "Ram Pratap Singh Chauhan",
+"page": "Ram Pratap Singh",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5076,6 +5797,7 @@ window.CURRENT = {
 },
 {
 "name": "Shruti Gangwar",
+"page": "Shruti Gangwar",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "26-Nov-2026",
@@ -5083,6 +5805,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudhanshu Trivedi",
+"page": "Sudhanshu Trivedi",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5090,6 +5813,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Seth",
+"page": "Sanjay Seth (Uttar Pradesh politician)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5097,6 +5821,7 @@ window.CURRENT = {
 },
 {
 "name": "Naveen Jain",
+"page": "Naveen Jain (politician)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5104,6 +5829,7 @@ window.CURRENT = {
 },
 {
 "name": "Sadhana Singh",
+"page": "Sadhana Singh (politician)",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5111,6 +5837,7 @@ window.CURRENT = {
 },
 {
 "name": "Sangeeta Balwant",
+"page": "Sangeeta Balwant",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5118,6 +5845,7 @@ window.CURRENT = {
 },
 {
 "name": "Ratanjit Pratap Narain Singh",
+"page": "Ratanjit Pratap Narain Singh",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5125,6 +5853,7 @@ window.CURRENT = {
 },
 {
 "name": "Chaudhary Tejveer Singh",
+"page": "Chaudhary Tejveer Singh",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5132,6 +5861,7 @@ window.CURRENT = {
 },
 {
 "name": "Amarpal Maurya",
+"page": "Amarpal Maurya",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "03-Apr-2024",
@@ -5139,6 +5869,7 @@ window.CURRENT = {
 },
 {
 "name": "Laxmikant Bajpai",
+"page": "Laxmikant Bajpai",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5146,6 +5877,7 @@ window.CURRENT = {
 },
 {
 "name": "Radha Mohan Das Agarwal",
+"page": "Radha Mohan Das Agarwal",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5153,6 +5885,7 @@ window.CURRENT = {
 },
 {
 "name": "Surendra Singh Nagar",
+"page": "Surendra Singh Nagar",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5160,6 +5893,7 @@ window.CURRENT = {
 },
 {
 "name": "Sangeeta Yadav",
+"page": "Sangeeta Yadav",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5167,6 +5901,7 @@ window.CURRENT = {
 },
 {
 "name": "Darshana Singh",
+"page": "Darshana Singh",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5174,6 +5909,7 @@ window.CURRENT = {
 },
 {
 "name": "Baburam Nishad",
+"page": "Baburam Nishad",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5181,6 +5917,7 @@ window.CURRENT = {
 },
 {
 "name": "K. Laxman",
+"page": "K. Laxman",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5188,6 +5925,7 @@ window.CURRENT = {
 },
 {
 "name": "Mithlesh Kumar",
+"page": "Mithlesh Kumar",
 "state": "Uttar Pradesh",
 "party": "Bharatiya Janta Party",
 "start": "05-Jul-2022",
@@ -5195,6 +5933,7 @@ window.CURRENT = {
 },
 {
 "name": "Ram Gopal Yadav",
+"page": "Ram Gopal Yadav",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
 "start": "26-Nov-2026",
@@ -5202,6 +5941,7 @@ window.CURRENT = {
 },
 {
 "name": "Dhanraj Nathwani",
+"page": "",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
 "start": "26-Nov-2026",
@@ -5209,6 +5949,7 @@ window.CURRENT = {
 },
 {
 "name": "Jaya Bachchan",
+"page": "Jaya Bachchan",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
 "start": "03-Apr-2024",
@@ -5216,6 +5957,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramji Lal Suman",
+"page": "Ramji Lal Suman",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
 "start": "03-Apr-2024",
@@ -5223,6 +5965,7 @@ window.CURRENT = {
 },
 {
 "name": "Javed Ali Khan",
+"page": "Javed Ali Khan",
 "state": "Uttar Pradesh",
 "party": "Samajwadi Party",
 "start": "05-Jul-2022",
@@ -5230,6 +5973,7 @@ window.CURRENT = {
 },
 {
 "name": "Jayant Chaudhary",
+"page": "Jayant Chaudhary",
 "state": "Uttar Pradesh",
 "party": "Rashtriya Lok Dal",
 "start": "05-Jul-2022",
@@ -5237,6 +5981,7 @@ window.CURRENT = {
 },
 {
 "name": "Kapil Sibal",
+"page": "Kapil Sibal",
 "state": "Uttar Pradesh",
 "party": "Independent",
 "start": "05-Jul-2022",
@@ -5244,6 +5989,7 @@ window.CURRENT = {
 },
 {
 "name": "Dinesh Arya",
+"page": "",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
 "start": "26-Nov-2026",
@@ -5251,6 +5997,7 @@ window.CURRENT = {
 },
 {
 "name": "Mahendra Bhatt",
+"page": "Mahendra Bhatt",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -5258,6 +6005,7 @@ window.CURRENT = {
 },
 {
 "name": "Kalpana Saini",
+"page": "Kalpana Saini",
 "state": "Uttarakhand",
 "party": "Bharatiya Janata Party",
 "start": "05-Jul-2022",
@@ -5265,6 +6013,7 @@ window.CURRENT = {
 },
 {
 "name": "Babul Supriyo",
+"page": "Babul Supriyo",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "03-Apr-2026",
@@ -5272,6 +6021,7 @@ window.CURRENT = {
 },
 {
 "name": "Menaka Guruswamy",
+"page": "Menaka Guruswamy",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "03-Apr-2026",
@@ -5279,6 +6029,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajeev Kumar",
+"page": "Rajeev Kumar (IPS)",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "03-Apr-2026",
@@ -5286,6 +6037,7 @@ window.CURRENT = {
 },
 {
 "name": "Sagarika Ghose",
+"page": "Sagarika Ghose",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "03-Apr-2024",
@@ -5293,6 +6045,7 @@ window.CURRENT = {
 },
 {
 "name": "Mamata Bala Thakur",
+"page": "Mamata Bala Thakur",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "03-Apr-2024",
@@ -5300,6 +6053,7 @@ window.CURRENT = {
 },
 {
 "name": "Nadimul Haque",
+"page": "Nadimul Haque",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "03-Apr-2024",
@@ -5307,6 +6061,7 @@ window.CURRENT = {
 },
 {
 "name": "Derek O'Brien",
+"page": "Derek O'Brien (politician)",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "19-Aug-2023",
@@ -5314,6 +6069,7 @@ window.CURRENT = {
 },
 {
 "name": "Dola Sen",
+"page": "Dola Sen",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "19-Aug-2023",
@@ -5321,6 +6077,7 @@ window.CURRENT = {
 },
 {
 "name": "Samirul Islam",
+"page": "Samirul Islam",
 "state": "West Bengal",
 "party": "Mamata All India Trinamool Congress",
 "start": "19-Aug-2023",
@@ -5328,6 +6085,7 @@ window.CURRENT = {
 },
 {
 "name": "Rahul Sinha",
+"page": "Rahul Sinha",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2026",
@@ -5335,6 +6093,7 @@ window.CURRENT = {
 },
 {
 "name": "Koel Mallick",
+"page": "Koel Mallick",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "10-Oct-2026",
@@ -5342,6 +6101,7 @@ window.CURRENT = {
 },
 {
 "name": "Samik Bhattacharya",
+"page": "Samik Bhattacharya",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "03-Apr-2024",
@@ -5349,6 +6109,7 @@ window.CURRENT = {
 },
 {
 "name": "Sushmita Dev",
+"page": "Sushmita Dev",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "17-Jul-2026",
@@ -5356,6 +6117,7 @@ window.CURRENT = {
 },
 {
 "name": "Nagendra Ray",
+"page": "Anant Maharaj",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "19-Aug-2023",
@@ -5363,6 +6125,7 @@ window.CURRENT = {
 },
 {
 "name": "Sukhendu Sekhar Roy",
+"page": "Sukhendu Sekhar Roy",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "17-Jul-2026",
@@ -5370,6 +6133,7 @@ window.CURRENT = {
 },
 {
 "name": "Prakash Chik Baraik",
+"page": "Prakash Chik Baraik",
 "state": "West Bengal",
 "party": "Bharatiya Janata Party",
 "start": "17-Jul-2026",
@@ -5377,6 +6141,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Singh",
+"page": "Sanjay Singh (Uttar Pradesh politician)",
 "state": "Delhi",
 "party": "Aam Aadmi Party",
 "start": "28-Jan-2024",
@@ -5384,6 +6149,7 @@ window.CURRENT = {
 },
 {
 "name": "Narain Dass Gupta",
+"page": "N. D. Gupta",
 "state": "Delhi",
 "party": "Aam Aadmi Party",
 "start": "28-Jan-2024",
@@ -5391,6 +6157,7 @@ window.CURRENT = {
 },
 {
 "name": "Swati Maliwal",
+"page": "Swati Maliwal",
 "state": "Delhi",
 "party": "Bharatiya Janata Party",
 "start": "28-Jan-2024",
@@ -5398,6 +6165,7 @@ window.CURRENT = {
 },
 {
 "name": "Sajjad Ahmad Kichloo",
+"page": "Sajjad Ahmad Kichloo",
 "state": "Jammu and Kashmir",
 "party": "Jammu & Kashmir National Conference",
 "start": "25-Oct-2025",
@@ -5405,6 +6173,7 @@ window.CURRENT = {
 },
 {
 "name": "Chowdry Mohammad Ramzan",
+"page": "Chowdry Mohammad Ramzan",
 "state": "Jammu and Kashmir",
 "party": "Jammu & Kashmir National Conference",
 "start": "25-Oct-2025",
@@ -5412,6 +6181,7 @@ window.CURRENT = {
 },
 {
 "name": "Gurwinder Singh Oberoi",
+"page": "Gurwinder Singh Oberoi",
 "state": "Jammu and Kashmir",
 "party": "Jammu & Kashmir National Conference",
 "start": "25-Oct-2025",
@@ -5419,6 +6189,7 @@ window.CURRENT = {
 },
 {
 "name": "Sat Paul Sharma",
+"page": "Sat Paul Sharma",
 "state": "Jammu and Kashmir",
 "party": "Bharatiya Janata Party",
 "start": "25-Oct-2025",
@@ -5426,6 +6197,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Selvaganapathy",
+"page": "S. Selvaganapathy",
 "state": "Puducherry",
 "party": "Bharatiya Janata Party",
 "start": "07-Oct-2021",
@@ -5433,6 +6205,7 @@ window.CURRENT = {
 },
 {
 "name": "Harivansh Narayan Singh",
+"page": "Harivansh Narayan Singh",
 "state": "Nominated",
 "party": "Nominated",
 "start": "10-Apr-2026",
@@ -5440,6 +6213,7 @@ window.CURRENT = {
 },
 {
 "name": "Meenakshi Jain",
+"page": "Meenakshi Jain",
 "state": "Nominated",
 "party": "Nominated",
 "start": "13-Jul-2025",
@@ -5447,6 +6221,7 @@ window.CURRENT = {
 },
 {
 "name": "Sudha Murty",
+"page": "Sudha Murty",
 "state": "Nominated",
 "party": "Nominated",
 "start": "08-Mar-2024",
@@ -5454,6 +6229,7 @@ window.CURRENT = {
 },
 {
 "name": "Veerendra Heggade",
+"page": "Veerendra Heggade",
 "state": "Nominated",
 "party": "Nominated",
 "start": "07-Jul-2022",
@@ -5461,6 +6237,7 @@ window.CURRENT = {
 },
 {
 "name": "Ilaiyaraaja",
+"page": "Ilaiyaraaja",
 "state": "Nominated",
 "party": "Nominated",
 "start": "07-Jul-2022",
@@ -5468,6 +6245,7 @@ window.CURRENT = {
 },
 {
 "name": "V. Vijayendra Prasad",
+"page": "V. Vijayendra Prasad",
 "state": "Nominated",
 "party": "Nominated",
 "start": "07-Jul-2022",
@@ -5475,6 +6253,7 @@ window.CURRENT = {
 },
 {
 "name": "P. T. Usha",
+"page": "P. T. Usha",
 "state": "Nominated",
 "party": "Nominated",
 "start": "07-Jul-2022",
@@ -5482,6 +6261,7 @@ window.CURRENT = {
 },
 {
 "name": "Harsh Vardhan Shringla",
+"page": "Harsh Vardhan Shringla",
 "state": "Nominated",
 "party": "Bharatiya Janata Party",
 "start": "13-Jul-2025",
@@ -5489,6 +6269,7 @@ window.CURRENT = {
 },
 {
 "name": "Ujjwal Nikam",
+"page": "Ujjwal Nikam",
 "state": "Nominated",
 "party": "Bharatiya Janata Party",
 "start": "13-Jul-2025",
@@ -5496,6 +6277,7 @@ window.CURRENT = {
 },
 {
 "name": "C. Sadanandan Master",
+"page": "C. Sadanandan Master",
 "state": "Nominated",
 "party": "Bharatiya Janata Party",
 "start": "13-Jul-2025",
@@ -5503,6 +6285,7 @@ window.CURRENT = {
 },
 {
 "name": "Satnam Singh Sandhu",
+"page": "Satnam Singh Sandhu",
 "state": "Nominated",
 "party": "Bharatiya Janata Party",
 "start": "30-Jan-2024",
@@ -5510,6 +6293,7 @@ window.CURRENT = {
 },
 {
 "name": "Ghulam Ali Khatana",
+"page": "Ghulam Ali Khatana",
 "state": "Nominated",
 "party": "Bharatiya Janata Party",
 "start": "14-Sep-2022",
@@ -5519,6 +6303,7 @@ window.CURRENT = {
 "ministers": [
 {
 "name": "Narendra Modi",
+"page": "Narendra Modi",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "9 June 2024",
@@ -5534,6 +6319,7 @@ window.CURRENT = {
 },
 {
 "name": "Rajnath Singh",
+"page": "Rajnath Singh",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5545,6 +6331,7 @@ window.CURRENT = {
 },
 {
 "name": "Amit Shah",
+"page": "Amit Shah",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5557,6 +6344,7 @@ window.CURRENT = {
 },
 {
 "name": "Nitin Gadkari",
+"page": "Nitin Gadkari",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5568,6 +6356,7 @@ window.CURRENT = {
 },
 {
 "name": "Jagat Prakash Nadda",
+"page": "Jagat Prakash Nadda",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5580,6 +6369,7 @@ window.CURRENT = {
 },
 {
 "name": "Shivraj Singh Chouhan",
+"page": "Shivraj Singh Chouhan",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5592,6 +6382,7 @@ window.CURRENT = {
 },
 {
 "name": "Nirmala Sitharaman",
+"page": "Nirmala Sitharaman",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5604,6 +6395,7 @@ window.CURRENT = {
 },
 {
 "name": "S. Jaishankar",
+"page": "S. Jaishankar",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5615,6 +6407,7 @@ window.CURRENT = {
 },
 {
 "name": "Manohar Lal Khattar",
+"page": "Manohar Lal Khattar",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5627,6 +6420,7 @@ window.CURRENT = {
 },
 {
 "name": "H. D. Kumaraswamy",
+"page": "H. D. Kumaraswamy",
 "rank": "Cabinet Minister",
 "party": "Janata Dal (Secular)",
 "since": "10 June 2024",
@@ -5639,6 +6433,7 @@ window.CURRENT = {
 },
 {
 "name": "Piyush Goyal",
+"page": "Piyush Goyal",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5650,6 +6445,7 @@ window.CURRENT = {
 },
 {
 "name": "Pralhad Joshi",
+"page": "Pralhad Joshi",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "25 July 2026",
@@ -5661,6 +6457,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitan Ram Manjhi",
+"page": "Jitan Ram Manjhi",
 "rank": "Cabinet Minister",
 "party": "Hindustani Awam Morcha",
 "since": "10 June 2024",
@@ -5672,6 +6469,7 @@ window.CURRENT = {
 },
 {
 "name": "Lalan Singh",
+"page": "Lalan Singh",
 "rank": "Cabinet Minister",
 "party": "Janata Dal (United)",
 "since": "10 June 2024",
@@ -5684,6 +6482,7 @@ window.CURRENT = {
 },
 {
 "name": "Sarbananda Sonowal",
+"page": "Sarbananda Sonowal",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5695,6 +6494,7 @@ window.CURRENT = {
 },
 {
 "name": "Virendra Kumar Khatik",
+"page": "Virendra Kumar Khatik",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5706,6 +6506,7 @@ window.CURRENT = {
 },
 {
 "name": "Kinjarapu Ram Mohan Naidu",
+"page": "Kinjarapu Ram Mohan Naidu",
 "rank": "Cabinet Minister",
 "party": "Telugu Desam Party",
 "since": "10 June 2024",
@@ -5717,6 +6518,7 @@ window.CURRENT = {
 },
 {
 "name": "Prahlad Joshi",
+"page": "Prahlad Joshi",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5729,6 +6531,7 @@ window.CURRENT = {
 },
 {
 "name": "Jual Oram",
+"page": "Jual Oram",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5740,6 +6543,7 @@ window.CURRENT = {
 },
 {
 "name": "Giriraj Singh",
+"page": "Giriraj Singh",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5751,6 +6555,7 @@ window.CURRENT = {
 },
 {
 "name": "Ashwini Vaishnaw",
+"page": "Ashwini Vaishnaw",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5764,6 +6569,7 @@ window.CURRENT = {
 },
 {
 "name": "Jyotiraditya Scindia",
+"page": "Jyotiraditya Scindia",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5776,6 +6582,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhupender Yadav",
+"page": "Bhupender Yadav",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5787,6 +6594,7 @@ window.CURRENT = {
 },
 {
 "name": "Gajendra Singh Shekhawat",
+"page": "Gajendra Singh Shekhawat",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5799,6 +6607,7 @@ window.CURRENT = {
 },
 {
 "name": "Annpurna Devi",
+"page": "Annpurna Devi",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5810,6 +6619,7 @@ window.CURRENT = {
 },
 {
 "name": "Kiren Rijiju",
+"page": "Kiren Rijiju",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5822,6 +6632,7 @@ window.CURRENT = {
 },
 {
 "name": "Hardeep Singh Puri",
+"page": "Hardeep Singh Puri",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5833,6 +6644,7 @@ window.CURRENT = {
 },
 {
 "name": "Mansukh L. Mandaviya",
+"page": "Mansukh L. Mandaviya",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5845,6 +6657,7 @@ window.CURRENT = {
 },
 {
 "name": "G. Kishan Reddy",
+"page": "G. Kishan Reddy",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5857,6 +6670,7 @@ window.CURRENT = {
 },
 {
 "name": "Chirag Paswan",
+"page": "Chirag Paswan",
 "rank": "Cabinet Minister",
 "party": "Lok Janshakti Party (Ram Vilas)",
 "since": "10 June 2024",
@@ -5868,6 +6682,7 @@ window.CURRENT = {
 },
 {
 "name": "C. R. Patil",
+"page": "C. R. Patil",
 "rank": "Cabinet Minister",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5879,6 +6694,7 @@ window.CURRENT = {
 },
 {
 "name": "Rao Inderjit Singh",
+"page": "Rao Inderjit Singh",
 "rank": "Minister of State (Independent Charge)",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5892,6 +6708,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitendra Singh",
+"page": "Jitendra Singh Rana",
 "rank": "Minister of State (Independent Charge)",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5908,6 +6725,7 @@ window.CURRENT = {
 },
 {
 "name": "Arjun Ram Meghwal",
+"page": "Arjun Ram Meghwal",
 "rank": "Minister of State (Independent Charge)",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5920,6 +6738,7 @@ window.CURRENT = {
 },
 {
 "name": "Prataprao Ganpatrao Jadhav",
+"page": "Prataprao Ganpatrao Jadhav",
 "rank": "Minister of State (Independent Charge)",
 "party": "Shiv Sena (2022–present)",
 "since": "10 June 2024",
@@ -5932,6 +6751,7 @@ window.CURRENT = {
 },
 {
 "name": "Jayant Chaudhary",
+"page": "Jayant Chaudhary",
 "rank": "Minister of State (Independent Charge)",
 "party": "Rashtriya Lok Dal",
 "since": "10 June 2024",
@@ -5944,6 +6764,7 @@ window.CURRENT = {
 },
 {
 "name": "Anupriya Patel",
+"page": "Anupriya Patel",
 "rank": "Minister of State",
 "party": "Apna Dal (Sonelal)",
 "since": "10 June 2024",
@@ -5956,6 +6777,7 @@ window.CURRENT = {
 },
 {
 "name": "Sukanta Majumdar",
+"page": "Sukanta Majumdar",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5968,6 +6790,7 @@ window.CURRENT = {
 },
 {
 "name": "Jitin Prasada",
+"page": "Jitin Prasada",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5980,6 +6803,7 @@ window.CURRENT = {
 },
 {
 "name": "Shripad Yesso Naik",
+"page": "Shripad Yesso Naik",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -5992,6 +6816,7 @@ window.CURRENT = {
 },
 {
 "name": "Pankaj Chaudhary",
+"page": "Pankaj Chaudhary",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6003,6 +6828,7 @@ window.CURRENT = {
 },
 {
 "name": "Krishan Pal Gurjar",
+"page": "Krishan Pal Gurjar",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6014,6 +6840,7 @@ window.CURRENT = {
 },
 {
 "name": "Murlidhar Mohol",
+"page": "Murlidhar Mohol",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6026,6 +6853,7 @@ window.CURRENT = {
 },
 {
 "name": "Ramdas Athawale",
+"page": "Ramdas Athawale",
 "rank": "Minister of State",
 "party": "Republican Party of India (Athawale)",
 "since": "10 June 2024",
@@ -6037,6 +6865,7 @@ window.CURRENT = {
 },
 {
 "name": "Ram Nath Thakur",
+"page": "Ram Nath Thakur",
 "rank": "Minister of State",
 "party": "Janata Dal (United)",
 "since": "10 June 2024",
@@ -6048,6 +6877,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhagirath Choudhary",
+"page": "Bhagirath Choudhary",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6059,6 +6889,7 @@ window.CURRENT = {
 },
 {
 "name": "Nityanand Rai",
+"page": "Nityanand Rai",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6070,6 +6901,7 @@ window.CURRENT = {
 },
 {
 "name": "Bandi Sanjay Kumar",
+"page": "Bandi Sanjay Kumar",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6081,6 +6913,7 @@ window.CURRENT = {
 },
 {
 "name": "V. Somanna",
+"page": "V. Somanna",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6093,6 +6926,7 @@ window.CURRENT = {
 },
 {
 "name": "Raj Bhushan Choudhary",
+"page": "Raj Bhushan Choudhary",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6104,6 +6938,7 @@ window.CURRENT = {
 },
 {
 "name": "Pemmasani Chandra Sekhar",
+"page": "Chandra Sekhar Pemmasani",
 "rank": "Minister of State",
 "party": "Telugu Desam Party",
 "since": "10 June 2024",
@@ -6116,6 +6951,7 @@ window.CURRENT = {
 },
 {
 "name": "Kamlesh Paswan",
+"page": "Kamlesh Paswan",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6127,6 +6963,7 @@ window.CURRENT = {
 },
 {
 "name": "S. P. Singh Baghel",
+"page": "S. P. Singh Baghel",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6139,6 +6976,7 @@ window.CURRENT = {
 },
 {
 "name": "Shobha Karandlaje",
+"page": "Shobha Karandlaje",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6151,6 +6989,7 @@ window.CURRENT = {
 },
 {
 "name": "Kirti Vardhan Singh",
+"page": "Kirti Vardhan Singh",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6163,6 +7002,7 @@ window.CURRENT = {
 },
 {
 "name": "Pabitra Margherita",
+"page": "Pabitra Margherita",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6175,6 +7015,7 @@ window.CURRENT = {
 },
 {
 "name": "Nimuben Bambhaniya",
+"page": "Nimuben Bambhaniya",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6186,6 +7027,7 @@ window.CURRENT = {
 },
 {
 "name": "Shantanu Thakur",
+"page": "Shantanu Thakur",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6197,6 +7039,7 @@ window.CURRENT = {
 },
 {
 "name": "Suresh Gopi",
+"page": "Suresh Gopi",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6209,6 +7052,7 @@ window.CURRENT = {
 },
 {
 "name": "Ajay Tamta",
+"page": "Ajay Tamta",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6220,6 +7064,7 @@ window.CURRENT = {
 },
 {
 "name": "Harsh Malhotra",
+"page": "Harsh Malhotra",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6232,6 +7077,7 @@ window.CURRENT = {
 },
 {
 "name": "Satish Chandra Dubey",
+"page": "Satish Chandra Dubey",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6244,6 +7090,7 @@ window.CURRENT = {
 },
 {
 "name": "Sanjay Seth",
+"page": "Sanjay Seth (Jharkhand politician)",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6255,6 +7102,7 @@ window.CURRENT = {
 },
 {
 "name": "Durga Das Uikey",
+"page": "Durga Das Uikey",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6266,6 +7114,7 @@ window.CURRENT = {
 },
 {
 "name": "Raksha Khadse",
+"page": "Raksha Khadse",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6277,6 +7126,7 @@ window.CURRENT = {
 },
 {
 "name": "Savitri Thakur",
+"page": "Savitri Thakur",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6288,6 +7138,7 @@ window.CURRENT = {
 },
 {
 "name": "Tokhan Sahu",
+"page": "Tokhan Sahu",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",
@@ -6299,6 +7150,7 @@ window.CURRENT = {
 },
 {
 "name": "Bhupathi Raju Srinivasa Varma",
+"page": "Bhupathi Raju Srinivasa Varma",
 "rank": "Minister of State",
 "party": "Bharatiya Janata Party",
 "since": "10 June 2024",

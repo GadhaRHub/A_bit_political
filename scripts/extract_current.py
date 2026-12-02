@@ -14,7 +14,7 @@ from urllib.parse import unquote
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(__file__))
-from extract_mps import extract, party_any, grid, clean  # noqa: E402
+from extract_mps import extract, party_any, grid, clean, article_of  # noqa: E402
 
 EXIT = re.compile(r"died|resign|disqualif|expelled|unseated", re.I)
 PARTY_RENAME = {"Independent (politician)": "Independent", "Trinamool Congress": "All India Trinamool Congress"}
@@ -65,7 +65,7 @@ def lok_sabha(path):
             continue
         if EXIT.search(r["note"]):
             continue
-        members.append({"name": r["name"], "constituency": r["constituency"], "state": r["state"],
+        members.append({"name": r["name"], "page": r.get("page", ""), "constituency": r["constituency"], "state": r["state"],
                         "party": PARTY_RENAME.get(r["party"], r["party"]),
                         "note": r["note"] if r["byElection"] else ""})
     seated = {m["constituency"] for m in members}
@@ -96,7 +96,7 @@ def rajya_sabha(path):
             if not name or name.isdigit() or name.lower().startswith("vacant"):
                 continue
             party = "Nominated" if nominated and not c_party else next((party_any(r[i]) for i in c_party if i < len(r) and party_any(r[i])), "")
-            out.append({"name": name, "state": "Nominated" if nominated else state, "party": PARTY_RENAME.get(party, party),
+            out.append({"name": name, "page": article_of(r[c_name[0]]), "state": "Nominated" if nominated else state, "party": PARTY_RENAME.get(party, party),
                         "start": clean(r[c_start[0]].get_text(" ")), "end": clean(r[c_end[0]].get_text(" ")) if c_end else ""})
     return out
 
@@ -134,7 +134,7 @@ def ministers(path):
             ports = joined
             party = next((party_any(r[i]) for i in c_party if i < len(r) and party_any(r[i])), "")
             key = (rank, name)
-            p = people.setdefault(key, {"name": name, "rank": rank, "party": party, "since": clean(r[c_took[0]].get_text(" ")), "portfolios": []})
+            p = people.setdefault(key, {"name": name, "page": article_of(r[c_min[0]]), "rank": rank, "party": party, "since": clean(r[c_took[0]].get_text(" ")), "portfolios": []})
             for port in ports:
                 if port not in p["portfolios"]:
                     p["portfolios"].append(port)

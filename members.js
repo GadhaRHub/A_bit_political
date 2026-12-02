@@ -21,13 +21,23 @@
     [/^Independent$/, "var(--series-ind)"],
   ];
   const color = (p) => (COLORS.find(([re]) => re.test(p)) || [null, "var(--series-other)"])[1];
+  const PHOTOS = window.PHOTOS || {};
+  const initials = (n) => n.replace(/\(.*?\)/g, "").split(/\s+/).filter((w) => /^[A-Za-z]/.test(w)).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
+  function photo(m, size = 36) {
+    const ph = m.page && PHOTOS[m.page];
+    if (!ph) return `<span class="avatar none" style="width:${size}px;height:${size}px" aria-hidden="true">${esc(initials(m.name))}</span>`;
+    const [src, file, author, lic] = ph;
+    const credit = `Photo${author ? ": " + author : ""}${lic ? " (" + lic + ")" : ""}, via Wikimedia Commons. Click for details.`;
+    return `<a class="avatar" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, "_"))}" target="_blank" rel="noopener" title="${esc(credit)}">
+      <img src="${esc(src)}" alt="" loading="lazy" width="${size}" height="${size}" style="width:${size}px;height:${size}px"></a>`;
+  }
   const party = (p) => `<span class="pty"><span class="swatch" style="background:${color(p)}"></span>${esc(p || "—")}</span>`;
 
   const VIEWS = {
     ls: {
       rows: C.lokSabha, stateKey: "state",
-      cols: [["Name", "name"], ["Constituency", "constituency"], ["State", "state"], ["Party", "party"]],
-      cell: (m, k) => (k === "party" ? party(m.party) : k === "name" ? `${esc(m.name)}${m.note ? ` <span class="tag">by-election</span>` : ""}` : esc(m[k])),
+      cols: [["", "photo"], ["Name", "name"], ["Constituency", "constituency"], ["State", "state"], ["Party", "party"]],
+      cell: (m, k) => k === "photo" ? photo(m) : (k === "party" ? party(m.party) : k === "name" ? `${esc(m.name)}${m.note ? ` <span class="tag">by-election</span>` : ""}` : esc(m[k])),
       search: (m) => `${m.name} ${m.constituency} ${m.state} ${m.party}`,
       summary: () => tiles(C.lokSabha, 543, `${C.lokSabha.length} sitting members, ${C.vacant.filter((v) => !v.conflict).length} vacant seats`),
       notes: () => {
@@ -38,16 +48,16 @@
     },
     rs: {
       rows: C.rajyaSabha, stateKey: "state",
-      cols: [["Name", "name"], ["State", "state"], ["Party", "party"], ["Term", "term"]],
-      cell: (m, k) => (k === "party" ? party(m.party) : k === "term" ? `${esc(m.start)} – ${esc(m.end)}` : esc(m[k])),
+      cols: [["", "photo"], ["Name", "name"], ["State", "state"], ["Party", "party"], ["Term", "term"]],
+      cell: (m, k) => k === "photo" ? photo(m) : (k === "party" ? party(m.party) : k === "term" ? `${esc(m.start)} – ${esc(m.end)}` : esc(m[k])),
       search: (m) => `${m.name} ${m.state} ${m.party}`,
       summary: () => tiles(C.rajyaSabha, 245, `${C.rajyaSabha.length} members of 245 seats, including 12 nominated by the President`),
       notes: () => `<p>Rajya Sabha members are elected by state legislators for six-year terms (about a third retire every two years); "Nominated" members are chosen by the President.</p>`,
     },
     ministers: {
       rows: C.ministers, stateKey: null,
-      cols: [["Name", "name"], ["Rank", "rank"], ["Portfolio", "portfolios"], ["Party", "party"], ["House", "house"]],
-      cell: (m, k) => k === "party" ? party(m.party)
+      cols: [["", "photo"], ["Name", "name"], ["Rank", "rank"], ["Portfolio", "portfolios"], ["Party", "party"], ["House", "house"]],
+      cell: (m, k) => k === "photo" ? photo(m) : k === "party" ? party(m.party)
         : k === "portfolios" ? `<ul class="ports">${m.portfolios.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>`
         : k === "house" ? (m.house ? `${esc(m.house)}<br><span class="muted">${esc(m.seat)}</span>` : "—")
         : k === "rank" ? `<span class="rank r${["Cabinet Minister", "Minister of State (Independent Charge)", "Minister of State"].indexOf(m.rank)}">${esc(m.rank)}</span>`
@@ -76,6 +86,7 @@
       <ul class="legend legend-wrap">${shown.map(([p, n]) => `<li><span class="swatch" style="background:${color(p)}"></span>${esc(p)} <b>${n}</b></li>`).join("")}${rest ? `<li><span class="swatch" style="background:var(--series-other)"></span>${top.length - 8} other parties <b>${rest}</b></li>` : ""}</ul>`;
   }
 
+  const HOUSE = { ls: "Lok Sabha", rs: "Rajya Sabha", ministers: "Council of Ministers" };
   let view = "ls", sortKey = null, sortDir = 1;
 
   function options() {
@@ -98,8 +109,13 @@
     if (sortKey) {
       rows = rows.slice().sort((a, b) => String(a[sortKey] || "").localeCompare(String(b[sortKey] || "")) * sortDir);
     }
-    table.innerHTML = `<thead><tr>${v.cols.map(([label, k]) => `<th><button type="button" data-k="${k}" class="${sortKey === k ? (sortDir > 0 ? "asc" : "desc") : ""}">${label}</button></th>`).join("")}</tr></thead>
-      <tbody>${rows.map((m) => `<tr>${v.cols.map(([, k]) => `<td>${v.cell(m, k)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+    let empty = "";
+    if (!rows.length) {
+      const where = term ? Object.entries(VIEWS).filter(([id, o]) => id !== view && o.rows.some((m) => o.search(m).toLowerCase().includes(term))).map(([id]) => `<a href="#${id}">${HOUSE[id]}</a>`) : [];
+      empty = `<tr><td colspan="${v.cols.length}" class="empty">${term ? `No one matching “${esc(q.value.trim())}” in the ${HOUSE[view]}${fState.value || fParty.value ? " with these filters" : ""}.` : "No members with these filters."}${where.length ? ` Found in the ${where.join(" and the ")}.` : term ? " They are not part of the current Lok Sabha or Rajya Sabha, or a minister." : ""}</td></tr>`;
+    }
+    table.innerHTML = `<thead><tr>${v.cols.map(([label, k]) => k === "photo" ? `<th class="ph"><span class="sr">Photo</span></th>` : `<th><button type="button" data-k="${k}" class="${sortKey === k ? (sortDir > 0 ? "asc" : "desc") : ""}">${label}</button></th>`).join("")}</tr></thead>
+      <tbody>${rows.map((m) => `<tr>${v.cols.map(([, k]) => `<td${k === "photo" ? ' class="ph"' : ""}>${v.cell(m, k)}</td>`).join("")}</tr>`).join("")}${empty}</tbody>`;
     count.textContent = `${rows.length} of ${v.rows.length}`;
     for (const b of table.querySelectorAll("th button")) {
       b.addEventListener("click", () => {
@@ -118,6 +134,64 @@
     options();
     render();
   }
+
+  // ---------- "Who's in Parliament?" search across all three lists ----------
+  const fold = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
+  const people = new Map(); // one entry per person (an MP can also be a minister)
+  const keyOf = (m) => m.page || fold(m.name);
+  const add = (m, role) => {
+    const k = keyOf(m);
+    const p = people.get(k) || { name: m.name, page: m.page, party: m.party, roles: [] };
+    p.roles.push(role);
+    people.set(k, p);
+  };
+  C.lokSabha.forEach((m) => add(m, { house: "Lok Sabha", text: `MP for ${m.constituency}, ${m.state}${m.note ? " (by-election)" : ""}` }));
+  C.rajyaSabha.forEach((m) => add(m, { house: "Rajya Sabha", text: m.state === "Nominated" ? "Nominated member" : `Member from ${m.state}, term ${m.start} – ${m.end}` }));
+  // A minister joins the card of the MP in the same seat (their articles can be titled differently, e.g. "J. P. Nadda").
+  const surname = (n) => fold(n).split(" ").pop();
+  C.ministers.forEach((m) => {
+    const same = m.house === "Lok Sabha" ? C.lokSabha.find((x) => x.constituency === m.seat && surname(x.name) === surname(m.name))
+      : m.house === "Rajya Sabha" ? C.rajyaSabha.find((x) => x.state === m.seat && surname(x.name) === surname(m.name)) : null;
+    const role = { house: "Minister", text: `${m.rank}: ${m.portfolios.join("; ")}` };
+    if (same) { people.get(keyOf(same)).roles.push(role); if (!people.get(keyOf(same)).page && m.page) people.get(keyOf(same)).page = m.page; }
+    else add(m, role);
+  });
+  const index = [...people.values()].map((p) => ({ p, words: fold(`${p.name} ${p.page || ""}`).split(" ") }));
+
+  function lev(a, b) {
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[a.length][b.length];
+  }
+  const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
+
+  const who = document.getElementById("who"), whoOut = document.getElementById("who-results");
+  function card(p) {
+    return `<div class="who-card">${photo(p, 56)}<div><b>${esc(p.name)}</b> ${party(p.party)}
+      <ul>${p.roles.map((r) => `<li><span class="role ${r.house === "Minister" ? "min" : ""}">${r.house}</span> ${esc(r.text)}</li>`).join("")}</ul></div></div>`;
+  }
+  function searchWho() {
+    const qq = fold(who.value);
+    if (qq.length < 2) { whoOut.innerHTML = ""; return; }
+    const qt = qq.split(" ");
+    const hits = index.filter(({ words }) => qt.every((t) => words.some((w) => w.startsWith(t)))).map((x) => x.p);
+    if (hits.length) {
+      whoOut.innerHTML = `<p class="who-yes">✓ ${hits.length === 1 ? "Found" : `${hits.length} people found`} in the current Parliament${hits.length > 12 ? " (showing 12; type more of the name)" : ""}:</p>` + hits.slice(0, 12).map(card).join("");
+      return;
+    }
+    // Not found: suggest close spellings.
+    const scored = index.map(({ p, words }) => {
+      const full = fold(p.name);
+      const best = Math.max(sim(qq, full), ...qt.map((t) => Math.max(...words.map((w) => sim(t, w)))) .map((x) => x * (qt.length === 1 ? 1 : 0.9)));
+      return { p, s: best };
+    }).filter((x) => x.s >= 0.72).sort((a, b) => b.s - a.s).slice(0, 4);
+    whoOut.innerHTML = `<p class="who-no">✗ No one named “${esc(who.value.trim())}” is part of the current Lok Sabha or Rajya Sabha, or the Council of Ministers.</p>`
+      + (scored.length ? `<p class="hint">Did you mean: ${scored.map(({ p }) => `<button type="button" class="link-btn suggest" data-name="${esc(p.name)}">${esc(p.name)}</button>`).join(", ")}?</p>` : "");
+    for (const b of whoOut.querySelectorAll(".suggest")) b.addEventListener("click", () => { who.value = b.dataset.name; searchWho(); });
+  }
+  who.addEventListener("input", searchWho);
 
   q.addEventListener("input", render);
   fState.addEventListener("change", render);

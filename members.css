@@ -33,3 +33,25 @@ table.list tbody tr:hover { background: var(--hover); }
 .rank.r1, .rank.r2 { color: var(--text-secondary); }
 .muted { color: var(--text-secondary); font-size: 12px; }
 .notes p { font-size: 13px; color: var(--text-secondary); margin: 12px 0 0; }
+
+/* Photos */
+.avatar { display: inline-block; border-radius: 50%; overflow: hidden; flex: none; background: var(--grid); vertical-align: middle; }
+.avatar img { display: block; object-fit: cover; object-position: 50% 20%; }
+.avatar.none { display: inline-grid; place-items: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); }
+table.list th.ph, table.list td.ph { width: 44px; padding-right: 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+table.list td.empty { padding: 18px 12px; color: var(--text-secondary); }
+table.list td.empty a { color: inherit; font-weight: 600; }
+
+/* Who's in Parliament? */
+.who h2 { font-size: 17px; margin: 0 0 2px; }
+.who input { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); margin-top: 6px; }
+.who-yes { color: #0a7a1e; font-weight: 600; margin: 12px 0 8px; }
+.who-no { color: #c0392b; font-weight: 600; margin: 12px 0 4px; }
+@media (prefers-color-scheme: dark) { .who-yes { color: #4cc463; } .who-no { color: #f07a6e; } }
+.who-card { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--border); }
+.who-card ul { list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px; }
+.who-card li { margin-bottom: 3px; }
+.role { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--border); margin-right: 4px; color: var(--text-secondary); }
+.role.min { border-color: var(--text-primary); color: var(--text-primary); }
+.link-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
