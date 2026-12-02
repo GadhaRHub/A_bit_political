@@ -18,6 +18,10 @@ It is a static site with no build step and no dependencies. Open `index.html` in
 python3 -m http.server 8000
 ```
 
+## Live site
+
+https://gadharhub.github.io/A_bit_political/ (GitHub Pages, served from the repository root of the default branch).
+
 ## Files
 
 | File | Purpose |
