@@ -12,7 +12,7 @@
   const MENU_OPTIONS = [
     { id: "summary", label: "Election summary", ready: true },
     { id: "mps", label: "MPs elected", ready: true },
-    { id: "events", label: "Notable events", ready: false },
+    { id: "events", label: "Notable events", ready: true },
   ];
   const ANNOTATIONS = [{ year: 1964, label: "1964: CPI splits, CPI(M) formed" }];
 
@@ -241,8 +241,8 @@
       body = `<dl class="stats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
     } else if (optionId === "mps") {
       body = renderMps(series, row);
-    } else if (optionId === "events" && extra.events && extra.events.length) {
-      body = `<ul>${extra.events.map((e) => `<li>${e}</li>`).join("")}</ul>`;
+    } else if (optionId === "events") {
+      body = renderEvents(row, extra.events || []);
     } else {
       body = `<p class="placeholder">Not added yet. This section will be filled in later (see <code>data/details.js</code>).</p>`;
     }
@@ -255,6 +255,28 @@
 
   function escapeHtml(str) {
     return String(str).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  }
+
+  function wikiUrl(title) {
+    return "https://en.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_")).replace(/%2C/g, ",").replace(/%28/g, "(").replace(/%29/g, ")");
+  }
+
+  function renderEvents(row, events) {
+    if (!events.length) {
+      return `<p class="placeholder">No events recorded yet for this election. Add them in <code>data/details.js</code>.</p>`;
+    }
+    const items = events.map((e) => {
+      const text = typeof e === "string" ? e : e.text;
+      const src = typeof e === "string" ? "" : e.src;
+      const link = src ? ` <a class="src" href="${wikiUrl(src)}" target="_blank" rel="noopener">${escapeHtml(src)}</a>` : "";
+      return `<li>${escapeHtml(text)}${link}</li>`;
+    }).join("");
+    return `<p class="summary">Around the ${row.label} election and during the ${ordinal(row.lokSabha)} Lok Sabha's term.</p><ul class="events">${items}</ul>`;
+  }
+
+  function ordinal(n) {
+    const s = ["th", "st", "nd", "rd"], v = n % 100;
+    return n + (s[(v - 20) % 10] || s[v] || s[0]);
   }
 
   function renderMps(series, row) {
