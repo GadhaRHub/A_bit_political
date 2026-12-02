@@ -6,7 +6,10 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
 - **Seats won** (`seats.html`): interactive line chart of seats per election. Hover to compare; click a marker for an election summary, the MPs elected and notable events. Where the two parties' markers overlap, the menu first asks which party you mean.
 - **Seats by state** (`states.html`): grid of MPs elected per state and election, for CPI, CPI(M) or both. Hover or tap a cell to see the MPs. Built from the MP lists, counting general-election winners only. States keep their names from the time, except that Orissa is shown as Odisha and "Madras"/"Madras State" are merged.
 - **Vote share** (`votes.html`): the same chart for share of the national vote.
-- **Delimitation** (`delimitation.html`): every state's and UT's Lok Sabha seats today and after delimitation, under the 2026 bill (+50%, 824 seats) or shared by 2011 population (an illustration). Sort by seats, seats added or % increase; hover a state for its share of the house and people per MP.
+- **Delimitation** (`delimitation.html`), as of 2 December 2026, in three sub-tabs:
+  - *Theory*: what delimitation is, the 1976 freeze and its extension, the 2026 bills, and the debate.
+  - *The game*: draw-the-lines, the parliament game, the state-by-state seat table and three check-yourself questions, with their own revision cards.
+  - *Seats per state*: every state's and UT's seats today and after delimitation, under the 2026 bill (+50%, 824 seats) or shared by 2011 population (an illustration). Sort by seats, seats added or % increase; hover a state for its share of the house and people per MP.
 - **How Parliament works** (`learn.html`): the card game, described below.
 
 ## How Parliament works (card game)
@@ -16,10 +19,9 @@ A small site about the **CPI** and the **CPI(M)** in India's Lok Sabha, from 195
 - **Five chapters**: your vote, forming a government (with a build-a-majority mini-game using the real 2024 results), who's who, how a law is made, and holding the government to account. Read cards, flip cards, quizzes and an ordering puzzle.
 - **Revision cards**: each finished chapter unlocks five flip cards in a side panel (below the game on phones).
 - **Final test**: unlocked after all five chapters. 12 new, harder questions, with answers and explanations shown at the end.
-- **Special chapter: Delimitation** (as of 2 December 2026): what delimitation is, the 1976 freeze, and the 2026 bills, plus three activities:
-  - *Draw the lines*: split a district into four constituencies within ±10% of equal population.
-  - *The parliament game*: group the states four ways (South vs the rest; Northeast vs the rest; South vs UP + Bihar vs the rest; South vs UP + Bihar vs Northeast vs the rest), where South is Andhra Pradesh, Karnataka, Kerala, Tamil Nadu and Telangana, and Northeast is the Seven Sisters (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura), then place the seats on a parliament board, before delimitation and after it (under the bill, or shared by 2011 population). Reveal the result, see your score and compare versions.
-  - *Share the seats*: a state-by-state table of seats and people per MP under each rule.
+The delimitation activities (draw the lines, the parliament game, share the seats) live on the Delimitation tab, using the same game engine in single-chapter mode (`<body data-chapter="delimitation">`), so this page stays about how Parliament works.
+
+Parliament game groupings: South (Andhra Pradesh, Karnataka, Kerala, Tamil Nadu, Telangana) vs the rest; Northeast, the Seven Sisters (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura), vs the rest; South vs UP + Bihar vs the rest; South vs UP + Bihar vs Northeast vs the rest.
 
 Progress is saved in the browser. All content is in `data/learn.js` (card types are explained at the top); state seats, 2011 populations and the region groupings are in `data/delimitation.js`. The "by 2011 population" split is this site's own illustration (largest remainder, at least one seat per state/UT), not an official proposal.
 
@@ -43,7 +45,7 @@ https://gadharhub.github.io/A_bit_political/ (GitHub Pages, served from the repo
 | `nav.js` | The shared tab bar: add or rename tabs here |
 | `seats.html`, `votes.html`, `app.js` | The two line charts (one engine; `data-metric` picks seats or vote share) |
 | `states.html`, `states.js`, `states.css` | The seats-by-state grid |
-| `delimitation.html`, `delim.js`, `delim.css` | The Delimitation tab |
+| `delimitation.html`, `delim.js`, `delim.css` | The Delimitation tab (theory, game and seats per state) |
 | `style.css` | Shared styles |
 | `data/lok_sabha.js` | Seats, votes and vote share per election, generated from Wikipedia |
 | `data/mps.js` | MPs per party and Lok Sabha, generated from Wikipedia |

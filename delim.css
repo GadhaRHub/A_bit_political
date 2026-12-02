@@ -1,3 +1,8 @@
+.subtabs { display: flex; gap: 8px; margin: 0 auto 18px; }
+.subtabs a { padding: 7px 16px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-secondary); text-decoration: none; font-size: 14px; font-weight: 600; background: var(--surface-1); }
+.subtabs a[aria-selected="true"] { background: var(--text-primary); color: var(--surface-1); border-color: var(--text-primary); }
+@media (min-width: 1000px) { .viz-root > .subtabs, .viz-root > .subview { max-width: 1120px; } }
+.subview > .card { margin-bottom: 16px; }
 .viz-root { --today: #b8b8b4; }
 @media (prefers-color-scheme: dark) { .viz-root { --today: #5a5a5a; } }
 
@@ -44,3 +49,15 @@
 .d-row.loss .d-gain { color: #c0392b; }
 .d-row.flat .d-gain { color: var(--text-secondary); }
 .d-legend i.lost { background: repeating-linear-gradient(135deg, var(--today) 0 3px, transparent 3px 6px); border: 1px solid var(--today); }
+
+/* Theory article */
+.card.theory { padding: 28px 32px; max-width: 760px; }
+.theory-kicker { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--series-cpim); font-weight: 600; margin: 0 0 10px; }
+.theory section { margin-bottom: 22px; }
+.theory h2 { font-size: 20px; margin: 0 0 8px; display: flex; align-items: center; gap: 10px; }
+.theory h2 span { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; background: var(--text-primary); color: var(--surface-1); }
+.theory p { font-size: 16px; line-height: 1.65; margin: 0; }
+.theory-next { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0 14px; }
+.theory-next .btn { text-decoration: none; display: inline-block; }
+.theory-sources { font-size: 12px !important; color: var(--text-secondary); }
+.theory-sources a { color: inherit; }

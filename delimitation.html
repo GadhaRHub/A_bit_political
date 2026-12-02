@@ -5,16 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Delimitation: seats per state before and after</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="learn.css">
   <link rel="stylesheet" href="delim.css">
 </head>
-<body>
+<body data-chapter="delimitation" data-after="See seats per state" data-after-href="#numbers">
   <main class="viz-root">
     <nav id="tabs"></nav>
 
     <header>
-      <h1>Delimitation: who gets how many seats</h1>
-      <p class="subtitle">Lok Sabha seats for every state and union territory today, and after delimitation. As of 2 December 2026, the bill has passed the Lok Sabha and awaits the Rajya Sabha.</p>
+      <h1>Delimitation</h1>
+      <p class="subtitle">Who gets how many Lok Sabha seats, and where the lines are drawn. As of 2 December 2026, the delimitation bill has passed the Lok Sabha and awaits the Rajya Sabha.</p>
     </header>
+
+    <div class="subtabs" role="tablist" aria-label="Delimitation views">
+      <a href="#theory" role="tab" data-view="theory">Theory</a>
+      <a href="#game" role="tab" data-view="game">The game</a>
+      <a href="#numbers" role="tab" data-view="numbers">Seats per state</a>
+    </div>
+
+    <section id="view-theory" class="subview">
+      <article class="card theory" id="theory"></article>
+    </section>
+
+    <section id="view-game" class="subview" hidden>
+      <div class="learn-layout">
+        <div class="learn-main">
+          <section id="home" hidden></section>
+          <section id="deck"></section>
+        </div>
+        <aside id="revision" class="revision" aria-label="Revision cards"></aside>
+      </div>
+    </section>
+
+    <section id="view-numbers" class="subview" hidden>
 
     <section class="card">
       <div class="card-head">
@@ -50,7 +73,10 @@
       <div id="d-table"></div>
     </details>
 
+    </section>
+
     <footer>
+      Game content: Wikipedia ("Delimitation in India", "Delimitation Commission of India") and PRS; each card lists its sources at the end.
       Seats today: Wikipedia, "Lok Sabha" (fixed on the 1971 census since 1976). The 2026 bill's rule (every state's seats × 1.5,
       odd numbers rounded up, 824 in total) is from <a href="https://prsindia.org/billtrack/the-delimitation-second-bill-2026">PRS Legislative Research</a>.
       "By 2011 population" is this site's illustration: the same 824 seats shared by 2011 census population (Wikipedia, "List of states and
@@ -60,6 +86,8 @@
 
   <script src="nav.js"></script>
   <script src="data/delimitation.js"></script>
+  <script src="data/learn.js"></script>
+  <script src="learn.js"></script>
   <script src="delim.js"></script>
 </body>
 </html>

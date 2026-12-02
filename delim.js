@@ -116,4 +116,29 @@
   }
   sortSel.addEventListener("change", () => { tip.hidden = true; render(); });
   render();
+
+  // Theory: the chapter's explainer sections, as a readable article
+  const ch = (window.LEARN.chapters || []).find((c) => c.id === "delimitation");
+  if (ch && ch.theory) {
+    const wiki = (t) => "https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g, "_")).replace(/%28/g, "(").replace(/%29/g, ")").replace(/%2C/g, ",");
+    const src = ch.sources.map((x) => typeof x === "string"
+      ? `<a href="${wiki(x)}" target="_blank" rel="noopener">${esc(x)}</a>`
+      : `<a href="${x.url}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join(" · ");
+    document.getElementById("theory").innerHTML =
+      `<p class="theory-kicker">${esc(ch.special)}</p>` +
+      ch.theory.map((t, i) => `<section><h2><span>${i + 1}</span>${t.title}</h2><p>${t.body}</p></section>`).join("") +
+      `<div class="theory-next"><a class="btn primary" href="#game">Now play the game →</a><a class="btn secondary" href="#numbers">See seats per state</a></div>
+       <p class="theory-sources">Sources: ${src}</p>`;
+  }
+
+  // Sub-tabs: #theory (default), #game and #numbers
+  const VIEWS = ["theory", "game", "numbers"];
+  function showView() {
+    const view = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "theory";
+    for (const a of document.querySelectorAll(".subtabs a")) a.setAttribute("aria-selected", String(a.dataset.view === view));
+    for (const v of VIEWS) document.getElementById("view-" + v).hidden = v !== view;
+    tip.hidden = true;
+  }
+  window.addEventListener("hashchange", () => { showView(); window.scrollTo({ top: 0 }); });
+  showView();
 })();

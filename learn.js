@@ -12,6 +12,9 @@
   const aside = document.getElementById("revision");
 
   const core = chapters.filter((c) => !c.special);
+  // A page can host a single chapter: <body data-chapter="delimitation">. Otherwise it shows the core chapters.
+  const SINGLE = chapters.find((c) => c.id === document.body.dataset.chapter) || null;
+  const pageChapters = SINGLE ? [SINGLE] : core;
 
   // Seat rules shared by the delimitation cards (defined in data/delimitation.js).
   const SEAT_RULES = window.DELIMITATION_RULES;
@@ -44,6 +47,7 @@
 
   // ---------- Home ----------
   function renderHome() {
+    if (SINGLE) { start(SINGLE, false); return; }
     state = null;
     deck.hidden = true;
     home.hidden = false;
@@ -65,17 +69,10 @@
        <span class="chapter-blurb">${test.length} new, harder questions on everything in the five chapters. No hints: answers are revealed at the end.</span>
        <span class="chapter-meta">${unlocked ? (t ? `Best score: ${t.best}/${test.length}` : "Ready when you are") : `Finish all ${core.length} chapters to unlock (${done}/${core.length})`}</span>`));
 
-    // Special chapters
-    const specials = chapters.filter((c) => c.special);
-    if (specials.length) {
-      const sg = h("div", { class: "chapter-grid special-grid" });
-      specials.forEach((ch) => sg.appendChild(chapterCard(ch, ch.special, true)));
-      home.appendChild(sg);
-    }
-
-    if (Object.keys(progress).length) {
+    if (core.some((c) => progress[c.id]) || progress.__test) {
       home.appendChild(h("button", { type: "button", class: "link-btn", onclick: () => {
-        for (const k in progress) delete progress[k];
+        for (const c of core) delete progress[c.id];
+        delete progress.__test;
         save(); rev.index = 0; renderHome(); renderRevision();
       } }, "Reset progress"));
     }
@@ -91,9 +88,9 @@
   }
 
   // ---------- Deck ----------
-  function start(ch) {
+  function start(ch, scroll = true) {
     state = { chapter: ch, cards: ch.cards, index: 0, correct: 0, answered: {}, test: false };
-    openDeck();
+    openDeck(scroll);
   }
   function startTest() {
     if (!coreDone()) return;
@@ -101,11 +98,11 @@
     state = { chapter: { id: "__test", title: "Final test" }, cards, index: 0, correct: 0, answered: {}, test: true };
     openDeck();
   }
-  function openDeck() {
+  function openDeck(scroll = true) {
     home.hidden = true;
     deck.hidden = false;
     renderCard();
-    window.scrollTo({ top: 0 });
+    if (scroll) deck.scrollIntoView({ block: "start" });
   }
 
   function renderCard() {
@@ -113,7 +110,9 @@
     deck.innerHTML = "";
 
     const top = h("div", { class: "deck-top" });
-    top.appendChild(h("button", { type: "button", class: "link-btn", onclick: renderHome }, "← All chapters"));
+    top.appendChild(SINGLE
+      ? h("button", { type: "button", class: "link-btn", onclick: () => start(SINGLE) }, "↺ Start again")
+      : h("button", { type: "button", class: "link-btn", onclick: renderHome }, "← All chapters"));
     const num = core.indexOf(ch);
     top.appendChild(h("span", { class: "deck-title" }, state.test ? "Final test" : num >= 0 ? `Chapter ${num + 1}: ${ch.title}` : ch.title));
     deck.appendChild(top);
@@ -673,6 +672,7 @@
     row.appendChild(h("button", { type: "button", class: "btn secondary", onclick: () => start(ch) }, "Play again"));
     if (next) row.appendChild(h("button", { type: "button", class: "btn primary next", onclick: () => start(next) }, `Next: ${next.title}`));
     else if (i >= 0 && coreDone()) row.appendChild(h("button", { type: "button", class: "btn primary next", onclick: startTest }, "Take the final test"));
+    else if (SINGLE && document.body.dataset.after) row.appendChild(h("a", { class: "btn primary next", href: document.body.dataset.afterHref || "#" }, document.body.dataset.after));
     else row.appendChild(h("button", { type: "button", class: "btn primary next", onclick: renderHome }, "All chapters"));
     card.appendChild(row);
     return card;
@@ -701,7 +701,7 @@
   // ---------- Revision panel ----------
   function renderRevision() {
     if (!aside) return;
-    const unlocked = chapters.filter((c) => progress[c.id] && c.review);
+    const unlocked = pageChapters.filter((c) => progress[c.id] && c.review);
     aside.innerHTML = `<h2>Revision cards</h2>`;
     if (!unlocked.length) {
       aside.appendChild(h("p", { class: "muted" }, "Finish a chapter to unlock its key questions here. Use them to check what you remember."));
